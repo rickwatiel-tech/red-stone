@@ -1,0 +1,5 @@
+
+************* Application Started at [15:37:27] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB

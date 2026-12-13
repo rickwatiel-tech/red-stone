@@ -1,0 +1,314 @@
+[105824] Success DB Connecting ... 
+
+
+[105824] Open Server addr = 192.168.1.184
+
+
+[105824] Start WorkerThread[1] ...
+
+[105824] Start WorkerThread[0] ...
+
+[105824] Start WorkerThread[2] ...
+
+[105824] Start WorkerThread[5] ...
+
+[105824] Start WorkerThread[4] ...
+
+[105824] Start WorkerThread[13] ...
+
+[105824] Start WorkerThread[9] ...
+
+[105824] Start WorkerThread[3] ...
+
+[105824] Start WorkerThread[6] ...
+
+[105824] Start WorkerThread[8] ...
+
+[105824] Start WorkerThread[10] ...
+
+[105824] Start WorkerThread[18] ...
+
+[105824] Start WorkerThread[7] ...
+
+[105824] Start WorkerThread[12] ...
+
+[105824] Start WorkerThread[14] ...
+
+[105824] Start WorkerThread[22] ...
+
+[105824] Start WorkerThread[19] ...
+
+[105824] Start WorkerThread[28] ...
+
+[105824] Start WorkerThread[31] ...
+
+[105824] Start WorkerThread[16] ...
+
+[105824] Start WorkerThread[26] ...
+
+[105824] Start WorkerThread[27] ...
+
+[105824] Start WorkerThread[11] ...
+
+[105824] Start CommandThread ...
+
+[105824] Start WorkerThread[21] ...
+
+[105824] Start WorkerThread[17] ...
+
+[105824] Start WorkerThread[29] ...
+
+[105824] Start WorkerThread[30] ...
+
+[105824] Start WorkerThread[20] ...
+
+[105824] Start WorkerThread[32] ...
+
+[105824] Start WorkerThread[15] ...
+
+[105824] Start WorkerThread[24] ...
+
+[105824] Start EventMngThread ...
+
+[105824] Start WorkerThread[25] ...
+
+[105824] Start WorkerThread[23] ...
+
+[105824] Add User  = 1 , 127.0.0.1 
+
+
+[105824] Connect Server : [#login] [192.168.1.184] 0 0 idx 65535
+
+
+[105826] Add User  = 2 , 127.0.0.1 
+
+
+[105826]  SendCarrotShop to user []
+
+[105826]  Send CarrotShop Info : count 0 (0)
+
+[105826] Start AdditionThread ...
+
+[105826]  Carrot Shop Item Count at First = 19
+
+[105826] Start USER DB Cache Server ... day : 20261206 - time : 105826 
+
+
+[105828] ()1 is Exit!!
+
+
+[105902] Add User  = 2 , 127.0.0.1 
+
+
+[105902]  SendCarrotShop to user []
+
+[105902]  Send CarrotShop Info : count 19 (19)
+
+[112902] Add User  = 3 , 127.0.0.1 
+
+
+[112902] ()2 is Exit!!
+
+
+[113448] (#login)0 is Exit!!
+
+
+[113450] Add User  = 2 , 127.0.0.1 
+
+
+[113450] Connect Server : [#login] [192.168.1.184] 0 0 idx 65535
+
+
+[120223] Connect Server : [ê‘Ç™çƒåªÇ∑ÇÈ] [192.168.1.184] 0 0 idx 0
+
+
+[120223]  Add Server : ê‘Ç™çƒåªÇ∑ÇÈ , 192.168.1.184, 1 
+
+[121813]  Login Error : [-2] 
+[121813] login strResult = 1 
+
+
+[122217] LOGIN ERROR : id [predict], pw [T8sfgtrR!], sv [#login], why [] , isDis [0]
+
+[122217] 
+  
+ Error: -2147217833 
+ Msg: IDispatch error #3159 
+ Description: String or binary data would be truncated. Line: 214  File d:\red stone\japan_110322_0.0538_1220_new_20110915\server\redstone_user_dbserver\cado_user.cpp Microsoft OLE DB Provider for SQL Server 
+
+
+[122217]  Login Error : [-5] 
+[122217] login strResult = 1 
+
+
+[122345] LOGIN ERROR : id [predict], pw [T8sfgtrR!], sv [#login], why [] , isDis [0]
+
+[122345] 
+  
+ Error: -2147217833 
+ Msg: IDispatch error #3159 
+ Description: String or binary data would be truncated. Line: 214  File d:\red stone\japan_110322_0.0538_1220_new_20110915\server\redstone_user_dbserver\cado_user.cpp Microsoft OLE DB Provider for SQL Server 
+
+
+[122345]  Login Error : [-5] 
+[122345] login strResult = 1 
+
+
+[122657] login strResult = 6 
+
+
+[123207]  GetPvPData : [predict] 
+
+[123533] login strResult = 6 
+
+
+[123944]  GetPvPData : [predict] 
+
+[130112] login strResult = 6 
+
+
+[130351] login strResult = 6 
+
+
+[130809]  GetPvPData : [predict] 
+
+[131021] login strResult = 6 
+
+
+[131032] login strResult = 6 
+
+
+[131820] login strResult = 6 
+
+
+[132329]  GetPvPData : [predict] 
+
+[133145]  Login Error : [-2] 
+[133145] login strResult = 1 
+
+
+[133150] login strResult = 6 
+
+
+[133339]  GetPvPData : [predict] 
+
+[141134] login strResult = 6 
+
+
+[150742] login strResult = 6 
+
+
+[154532]  GetPvPData : [predict] 
+
+[165023] login strResult = 6 
+
+
+[165238] login strResult = 6 
+
+
+[170829]  GetPvPData : [predict] 
+
+[171136] (ê‘Ç™çƒåªÇ∑ÇÈ)1 is Exit!!
+
+
+[171702] Success DB Connecting ... 
+
+
+[171702] Open Server addr = 192.168.1.184
+
+
+[171702] Start WorkerThread[2] ...
+
+[171702] Start WorkerThread[0] ...
+
+[171702] Start WorkerThread[1] ...
+
+[171702] Start WorkerThread[4] ...
+
+[171702] Start WorkerThread[5] ...
+
+[171702] Start WorkerThread[7] ...
+
+[171702] Start WorkerThread[9] ...
+
+[171702] Start WorkerThread[11] ...
+
+[171702] Start WorkerThread[10] ...
+
+[171702] Start WorkerThread[18] ...
+
+[171702] Start WorkerThread[6] ...
+
+[171702] Start WorkerThread[8] ...
+
+[171702] Start WorkerThread[14] ...
+
+[171702] Start WorkerThread[15] ...
+
+[171702] Start WorkerThread[17] ...
+
+[171702] Start WorkerThread[3] ...
+
+[171702] Start WorkerThread[13] ...
+
+[171702] Start WorkerThread[25] ...
+
+[171702] Start WorkerThread[27] ...
+
+[171702] Start WorkerThread[30] ...
+
+[171702] Start WorkerThread[23] ...
+
+[171702] Start WorkerThread[16] ...
+
+[171702] Start WorkerThread[28] ...
+
+[171702] Start WorkerThread[24] ...
+
+[171702] Start WorkerThread[12] ...
+
+[171702] Start WorkerThread[26] ...
+
+[171702] Start WorkerThread[31] ...
+
+[171702] Start WorkerThread[32] ...
+
+[171702] Start WorkerThread[20] ...
+
+[171702] Start WorkerThread[29] ...
+
+[171702] Start WorkerThread[21] ...
+
+[171702] Start WorkerThread[19] ...
+
+[171702] Start CommandThread ...
+
+[171702] Start WorkerThread[22] ...
+
+[171702] Start EventMngThread ...
+
+[171703] Start AdditionThread ...
+
+[171703]  Carrot Shop Item Count at First = 19
+
+[171703] Start USER DB Cache Server ... day : 20261206 - time : 171703 
+
+
+[171720] Add User  = 1 , 127.0.0.1 
+
+
+[171720] Connect Server : [#login] [192.168.1.184] 0 0 idx 65535
+
+
+[171758] Add User  = 2 , 127.0.0.1 
+
+
+[171758]  SendCarrotShop to user []
+
+[171758]  Send CarrotShop Info : count 19 (19)
+
+[171920] Connect Server : [ê‘Ç™çƒåªÇ∑ÇÈ] [192.168.1.184] 0 0 idx 0
+
+
+[171920]  Add Server : ê‘Ç™çƒåªÇ∑ÇÈ , 192.168.1.184, 1 
+

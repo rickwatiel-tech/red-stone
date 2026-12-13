@@ -1,0 +1,4 @@
+MAINDIR = "c:/ADMIN LOG";
+LOGIP  = "127.0.0.1";
+LOGPORT = 59641;
+END;

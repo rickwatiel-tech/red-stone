@@ -1,0 +1,300 @@
+[214935] 
+  
+ Error: -2147467259 
+ Msg: Niet nader omschreven fout 
+ Description: Cannot open database "REDSTONE_ID_SOURCE" requested by the login. The login failed. Line: 413  File d:\red stone\japan_110322_0.0538_1220_new_20110915\common\common\cado_base.cpp Microsoft OLE DB Provider for SQL Server 
+
+
+[214937] USER DB Connect Error !!
+
+
+[214937] Error InitSocket 
+
+
+[215430] 
+  
+ Error: -2147467259 
+ Msg: Niet nader omschreven fout 
+ Description: Cannot open database "REDSTONE_ID_SOURCE" requested by the login. The login failed. Line: 413  File d:\red stone\japan_110322_0.0538_1220_new_20110915\common\common\cado_base.cpp Microsoft OLE DB Provider for SQL Server 
+
+
+[215431] USER DB Connect Error !!
+
+
+[215431] Error InitSocket 
+
+
+[215942] 
+  
+ Error: -2147467259 
+ Msg: Niet nader omschreven fout 
+ Description: Cannot open database "REDSTONE_ID_SOURCE" requested by the login. The login failed. Line: 413  File d:\red stone\japan_110322_0.0538_1220_new_20110915\common\common\cado_base.cpp Microsoft OLE DB Provider for SQL Server 
+
+
+[215943] USER DB Connect Error !!
+
+
+[215943] Error InitSocket 
+
+
+[220245] Success DB Connecting ... 
+
+
+[220245] Open Server addr = 192.168.1.184
+
+
+[220245] Start WorkerThread[0] ...
+
+[220245] Start WorkerThread[26] ...
+
+[220245] Start WorkerThread[3] ...
+
+[220245] Start WorkerThread[2] ...
+
+[220245] Start WorkerThread[4] ...
+
+[220245] Start WorkerThread[5] ...
+
+[220245] Start WorkerThread[10] ...
+
+[220245] Start WorkerThread[8] ...
+
+[220245] Start WorkerThread[12] ...
+
+[220245] Start WorkerThread[9] ...
+
+[220245] Start WorkerThread[6] ...
+
+[220245] Start WorkerThread[15] ...
+
+[220245] Start WorkerThread[14] ...
+
+[220245] Start WorkerThread[7] ...
+
+[220245] Start WorkerThread[13] ...
+
+[220245] Start WorkerThread[18] ...
+
+[220245] Start WorkerThread[22] ...
+
+[220245] Start WorkerThread[24] ...
+
+[220245] Start WorkerThread[11] ...
+
+[220245] Start WorkerThread[23] ...
+
+[220245] Start WorkerThread[25] ...
+
+[220245] Start WorkerThread[20] ...
+
+[220245] Start WorkerThread[32] ...
+
+[220245] Start WorkerThread[27] ...
+
+[220245] Start WorkerThread[28] ...
+
+[220245] Start WorkerThread[29] ...
+
+[220245] Start WorkerThread[31] ...
+
+[220245] Start WorkerThread[21] ...
+
+[220245] Start WorkerThread[19] ...
+
+[220245] Start CommandThread ...
+
+[220245] Start EventMngThread ...
+
+[220245] Start WorkerThread[30] ...
+
+[220245] Start WorkerThread[16] ...
+
+[220245] Start WorkerThread[1] ...
+
+[220245] Start WorkerThread[17] ...
+
+[220246]  Carrot Shop Item Count at First = 19
+
+[220246] Start USER DB Cache Server ... day : 20261205 - time : 220246 
+
+
+[220246] Start AdditionThread ...
+
+[220311] Add User  = 1 , 127.0.0.1 
+
+
+[220311]  SendCarrotShop to user []
+
+[220311]  Send CarrotShop Info : count 19 (19)
+
+[220313] ()0 is Exit!!
+
+
+[220343] Add User  = 1 , 127.0.0.1 
+
+
+[220343]  SendCarrotShop to user []
+
+[220343]  Send CarrotShop Info : count 19 (19)
+
+[220345] ()0 is Exit!!
+
+
+[220349] Add User  = 1 , 127.0.0.1 
+
+
+[220349] Connect Server : [#login] [192.168.1.184] 0 0 idx 65535
+
+
+[220524] Add User  = 2 , 127.0.0.1 
+
+
+[220524]  SendCarrotShop to user []
+
+[220524]  Send CarrotShop Info : count 19 (19)
+
+[220615] (#login)0 is Exit!!
+
+
+[220616] Add User  = 2 , 127.0.0.1 
+
+
+[220616] Connect Server : [#login] [192.168.1.184] 0 0 idx 65535
+
+
+[220909] ()1 is Exit!!
+
+
+[220913] Add User  = 2 , 127.0.0.1 
+
+
+[220913]  SendCarrotShop to user []
+
+[220913]  Send CarrotShop Info : count 19 (19)
+
+[232417] (#login)0 is Exit!!
+
+
+[232840] Success DB Connecting ... 
+
+
+[232840] Open Server addr = 192.168.1.184
+
+
+[232840] Start WorkerThread[0] ...
+
+[232840] Start WorkerThread[4] ...
+
+[232840] Start WorkerThread[3] ...
+
+[232840] Start WorkerThread[2] ...
+
+[232840] Start WorkerThread[1] ...
+
+[232840] Start WorkerThread[5] ...
+
+[232840] Start WorkerThread[7] ...
+
+[232840] Start WorkerThread[6] ...
+
+[232840] Start WorkerThread[8] ...
+
+[232840] Start WorkerThread[9] ...
+
+[232840] Start WorkerThread[10] ...
+
+[232840] Start WorkerThread[11] ...
+
+[232840] Start WorkerThread[12] ...
+
+[232840] Start WorkerThread[16] ...
+
+[232840] Start WorkerThread[14] ...
+
+[232840] Start WorkerThread[13] ...
+
+[232840] Start WorkerThread[15] ...
+
+[232840] Start WorkerThread[17] ...
+
+[232840] Start WorkerThread[19] ...
+
+[232840] Start WorkerThread[18] ...
+
+[232840] Start WorkerThread[21] ...
+
+[232840] Start WorkerThread[22] ...
+
+[232840] Start WorkerThread[23] ...
+
+[232840] Start WorkerThread[24] ...
+
+[232840] Start WorkerThread[26] ...
+
+[232840] Start WorkerThread[27] ...
+
+[232840] Start WorkerThread[29] ...
+
+[232840] Start WorkerThread[20] ...
+
+[232840] Start WorkerThread[28] ...
+
+[232840] Start WorkerThread[30] ...
+
+[232840] Start WorkerThread[32] ...
+
+[232840] Start WorkerThread[31] ...
+
+[232840] Start WorkerThread[25] ...
+
+[232840] Start EventMngThread ...
+
+[232840] Start CommandThread ...
+
+[232842] Add User  = 1 , 127.0.0.1 
+
+
+[232842]  SendCarrotShop to user []
+
+[232842]  Send CarrotShop Info : count 0 (0)
+
+[232844] ()0 is Exit!!
+
+
+[232845]  Carrot Shop Item Count at First = 19
+
+[232845] Start USER DB Cache Server ... day : 20261205 - time : 232845 
+
+
+[232846] Start AdditionThread ...
+
+[233001] Add User  = 1 , 127.0.0.1 
+
+
+[233001] Connect Server : [#login] [192.168.1.184] 0 0 idx 65535
+
+
+[233053] Add User  = 2 , 127.0.0.1 
+
+
+[233053]  SendCarrotShop to user []
+
+[233053]  Send CarrotShop Info : count 19 (19)
+
+[000320] Add User  = 3 , 127.0.0.1 
+
+
+[000320] ()2 is Exit!!
+
+
+[010330] Connect Server : [ê‘Ç™çƒåªÇ∑ÇÈ] [192.168.1.184] 0 0 idx 0
+
+
+[010330]  Add Server : ê‘Ç™çƒåªÇ∑ÇÈ , 192.168.1.184, 1 
+
+[022835] (#login)0 is Exit!!
+
+
+[022836] (ê‘Ç™çƒåªÇ∑ÇÈ)1 is Exit!!
+
+

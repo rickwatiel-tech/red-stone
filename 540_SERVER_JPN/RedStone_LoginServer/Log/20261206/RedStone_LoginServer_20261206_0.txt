@@ -1,0 +1,204 @@
+[105823] Open addr  [1] = 192.168.1.184,55661
+
+
+[105823] Start WorkerThread[0]...
+
+[105823] Start WorkerThread[1]...
+
+[105823] Start WorkerThread[3]...
+
+[105823] Start WorkerThread[2]...
+
+[105823] Start WorkerThread[10]...
+
+[105823] Start WorkerThread[5]...
+
+[105823] Start WorkerThread[6]...
+
+[105823] Start WorkerThread[8]...
+
+[105823] Start WorkerThread[9]...
+
+[105823] Start WorkerThread[11]...
+
+[105823] Start WorkerThread[12]...
+
+[105823] Start WorkerThread[13]...
+
+[105823] Start WorkerThread[14]...
+
+[105823] Start WorkerThread[15]...
+
+[105823] Start WorkerThread[4]...
+
+[105823] Start WorkerThread[7]...
+
+[105824] Start AcceptLoop ...
+
+[105824] START USERDBCtlThread
+
+[105824] Start Login Server ... day : 20261206 - time : 105824 
+
+
+[105825] START AdditionThread ...
+
+[105908] Open addr  [1] = 192.168.1.184,55661
+
+
+[105908] Fail bind !!
+
+[105908] Error InitSocket
+
+[113450] Open addr  [1] = 192.168.1.184,55661
+
+
+[113450] Start WorkerThread[0]...
+
+[113450] Start WorkerThread[1]...
+
+[113450] Start WorkerThread[2]...
+
+[113450] Start WorkerThread[3]...
+
+[113450] Start WorkerThread[5]...
+
+[113450] Start WorkerThread[8]...
+
+[113450] Start WorkerThread[4]...
+
+[113450] Start WorkerThread[7]...
+
+[113450] Start WorkerThread[6]...
+
+[113450] Start WorkerThread[11]...
+
+[113450] Start WorkerThread[12]...
+
+[113450] Start WorkerThread[13]...
+
+[113450] Start WorkerThread[14]...
+
+[113450] Start WorkerThread[9]...
+
+[113450] Start WorkerThread[10]...
+
+[113450] Start WorkerThread[15]...
+
+[113450] Start AcceptLoop ...
+
+[113450] START USERDBCtlThread
+
+[113450] Start Login Server ... day : 20261206 - time : 113450 
+
+
+[113451] START AdditionThread ...
+
+[120223] START connect world sock name = [ê‘Ç™çƒåªÇ∑ÇÈ(0)]
+
+[121817] LIL : id[rickwa] , login time [121813] , SPType [0X1401, 121813] , RPType [0X1501, 121813]
+
+[121817] Uncompotable User ... rickwa, why[Read = 0]
+
+[122351] LIL : id[predict] , login time [122345] , SPType [0X1401, 122345] , RPType [0X1501, 122345]
+
+[122351] Uncompotable User ... predict, why[Read = 0]
+
+[131022] LIL : id[predict] , login time [131020] , SPType [0X8002, 131021] , RPType [0X8702, 131021]
+
+[131022] Uncompotable User ... predict, why[Read = 0]
+
+[150736] LIL : id[predict] , login time [141134] , SPType [0X8002, 141134] , RPType [0X8702, 141134]
+
+[150736] Uncompotable User ... predict, why[Read = 0]
+
+[165233] LIL : id[predict] , login time [165023] , SPType [0X8002, 165023] , RPType [0X8702, 165023]
+
+[165233] Uncompotable User ... predict, why[Read = 0]
+
+[171136] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[171136] END world sock name = [ê‘Ç™çƒåªÇ∑ÇÈ(0)]
+
+[171144] ERROR ReallySend :[USER DBC]  size 6, type 1000(LT 1000) ,ERROR 10054
+
+[171144] END USERDBCtlThread
+
+[171144] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[171146] ERROR : connect [51601,127.0.0.1] Error 10061
+
+
+[171146] RECONNECT : Fail Reconnect User db !!
+
+
+[171148] ERROR : connect [51601,127.0.0.1] Error 10061
+
+
+[171148] RECONNECT : Fail Reconnect User db !!
+
+
+[171150] ERROR : connect [51601,127.0.0.1] Error 10061
+
+
+[171150] RECONNECT : Fail Reconnect User db !!
+
+
+[171152] ERROR : connect [51601,127.0.0.1] Error 10061
+
+
+[171152] RECONNECT : Fail Reconnect User db !!
+
+
+[171154] Login Server is Exit!!
+
+[171154] ERROR : connect [51601,127.0.0.1] Error 10061
+
+
+[171720] Open addr  [1] = 192.168.1.184,55661
+
+
+[171720] Start WorkerThread[0]...
+
+[171720] Start WorkerThread[1]...
+
+[171720] Start WorkerThread[3]...
+
+[171720] Start WorkerThread[11]...
+
+[171720] Start WorkerThread[5]...
+
+[171720] Start WorkerThread[6]...
+
+[171720] Start WorkerThread[2]...
+
+[171720] Start WorkerThread[9]...
+
+[171720] Start WorkerThread[7]...
+
+[171720] Start WorkerThread[10]...
+
+[171720] Start WorkerThread[13]...
+
+[171720] Start WorkerThread[15]...
+
+[171720] Start WorkerThread[14]...
+
+[171720] Start WorkerThread[8]...
+
+[171720] Start WorkerThread[12]...
+
+[171720] Start WorkerThread[4]...
+
+[171720] START USERDBCtlThread
+
+[171720] Start Login Server ... day : 20261206 - time : 171720 
+
+
+[171720] Start AcceptLoop ...
+
+[171721] START AdditionThread ...
+
+[171920] START connect world sock name = [ê‘Ç™çƒåªÇ∑ÇÈ(0)]
+

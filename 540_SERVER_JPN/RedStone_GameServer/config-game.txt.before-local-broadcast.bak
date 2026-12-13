@@ -1,0 +1,20 @@
+SERVER_NAME	=	GAME 1;
+WORLDIP = 127.0.0.1;
+WORLDPORT = 53621;
+DBCACHEIP = 127.0.0.1;
+DBCACHEPORT = 52611;
+LOGIP = 127.0.0.1;
+LOGPORT = 59641;
+BROADCASTIP = 192.168.1.184;
+OPENFORLOCAL = 1;
+
+max_actor_count		20000
+experience_factor	20
+item_factor		8
+server_index		0
+server_info_file	"type01.gsd"
+
+//	server_index 중요합니다. 서버의 물리적인 순서를 나타냅니다. 0,1,2,3,4,5....
+//	server_info_file 역시 중요합니다. type02는 서퉩E두큱EⅨ? type03은 세큱EⅨ?.. type01엉氷구
+
+END;

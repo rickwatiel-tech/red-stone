@@ -1,0 +1,474 @@
+[152142] START WorkerThread[0] ...
+
+[152142] START WorkerThread[1] ...
+
+[152142] START WorkerThread[22] ...
+
+[152142] Start LOG Server ... day : 20261213 - time : 152142 
+
+
+[152142] START WorkerThread[26] ...
+
+[152142] START WorkerThread[4] ...
+
+[152142] START WorkerThread[5] ...
+
+[152142] START WorkerThread[6] ...
+
+[152142] START WorkerThread[7] ...
+
+[152142] START WorkerThread[8] ...
+
+[152142] START WorkerThread[9] ...
+
+[152142] START WorkerThread[11] ...
+
+[152142] START WorkerThread[10] ...
+
+[152142] START WorkerThread[12] ...
+
+[152142] START WorkerThread[13] ...
+
+[152142] START WorkerThread[14] ...
+
+[152142] START WorkerThread[15] ...
+
+[152142] START WorkerThread[16] ...
+
+[152142] START WorkerThread[17] ...
+
+[152142] START WorkerThread[18] ...
+
+[152142] START WorkerThread[19] ...
+
+[152142] START WorkerThread[21] ...
+
+[152142] START WorkerThread[20] ...
+
+[152142] START WorkerThread[2] ...
+
+[152142] START WorkerThread[23] ...
+
+[152142] START WorkerThread[24] ...
+
+[152142] START WorkerThread[25] ...
+
+[152142] START WorkerThread[3] ...
+
+[152142] START WorkerThread[27] ...
+
+[152142] START WorkerThread[28] ...
+
+[152142] START WorkerThread[29] ...
+
+[152142] START WorkerThread[30] ...
+
+[152142] START WorkerThread[32] ...
+
+[152142] START WorkerThread[31] ...
+
+[152142] START PressThread ...
+
+[152142] End RecvThread... 
+
+[152143] START AdditionThread ...
+
+[152608] START WorkerThread[0] ...
+
+[152608] START WorkerThread[1] ...
+
+[152608] Start LOG Server ... day : 20261213 - time : 152608 
+
+
+[152608] START WorkerThread[16] ...
+
+[152608] START WorkerThread[3] ...
+
+[152608] START WorkerThread[4] ...
+
+[152608] START WorkerThread[5] ...
+
+[152608] START WorkerThread[6] ...
+
+[152608] START WorkerThread[7] ...
+
+[152608] START WorkerThread[8] ...
+
+[152608] START WorkerThread[9] ...
+
+[152608] START WorkerThread[10] ...
+
+[152608] START WorkerThread[11] ...
+
+[152608] START WorkerThread[12] ...
+
+[152608] START WorkerThread[13] ...
+
+[152608] START WorkerThread[14] ...
+
+[152608] START WorkerThread[15] ...
+
+[152608] START WorkerThread[2] ...
+
+[152608] START WorkerThread[17] ...
+
+[152608] START WorkerThread[18] ...
+
+[152608] START WorkerThread[19] ...
+
+[152608] START WorkerThread[21] ...
+
+[152608] START WorkerThread[20] ...
+
+[152608] START WorkerThread[22] ...
+
+[152608] START WorkerThread[23] ...
+
+[152608] START WorkerThread[24] ...
+
+[152608] START WorkerThread[25] ...
+
+[152608] START WorkerThread[27] ...
+
+[152608] START WorkerThread[26] ...
+
+[152608] START WorkerThread[28] ...
+
+[152608] START WorkerThread[29] ...
+
+[152608] START WorkerThread[30] ...
+
+[152608] START WorkerThread[31] ...
+
+[152608] START WorkerThread[32] ...
+
+[152608] START PressThread ...
+
+[152608] End RecvThread... 
+
+[152608] START AdditionThread ...
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+
+[160800] Logger::write
+
+[160800] START - Make new log
+
+[160800] path : C:/LOG SERVER/LOG/
+
+[160800] m_strLogFileName = C:/LOG SERVER/LOG/\20261213.log
+
+[160800]  ERROR FILE CREATE [C:/LOG SERVER/LOG/\20261213.log]
+

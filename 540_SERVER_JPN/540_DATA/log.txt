@@ -1,0 +1,30 @@
+//========================================================================================================
+Application Begin Time 2012/ 1/15 17:52:28
+Current Time           2012/ 1/15 17:53: 4
+
+[version 0.0540] [date:Fri Feb 25 17:56:03 2011] [rev:1216]
+************* Application Started at [17:52:28] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+List file was not found
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+can not find item 'ドリューの日記帳' in [quest 313 失踪した生態学者]
+LoadData - g_am.close
+winsock closed
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+
+************* Application Closed  at [17:53:04] ************* 
+
+//========================================================================================================

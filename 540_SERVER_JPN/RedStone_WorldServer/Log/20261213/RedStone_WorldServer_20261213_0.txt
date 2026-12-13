@@ -1,0 +1,1217 @@
+[152243] Start WorkerThread[0]...
+
+[152243] Start WorkerThread[2]...
+
+[152243] Start WorkerThread[4]...
+
+[152243] Start WorkerThread[1]...
+
+[152243] Start WorkerThread[5]...
+
+[152243] Start WorkerThread[3]...
+
+[152243] Start WorkerThread[7]...
+
+[152243] Start WorkerThread[6]...
+
+[152243] Start USERDBCtlThread ... 
+
+[152243] g_MaxUserCount = 4000
+
+[152243] Start AcceptLoop ...
+
+[152243] Start WORLD Server ... day  - Not Ready 
+
+[152243] Start DBCtlThread ... 
+
+[152244] Start AdditionThread ... 
+
+[152245]  isReady = 1 
+
+[152245]  Request Guild Infomation of Sql DB ... 
+
+[152245] SancKingdom - incorrect guild pet info
+
+[152245] SancKingdom - incorrect guild guardian info
+
+[152248]  [0 : あはい]GUILD  44(44)persons .. [6/1] 
+[152248]  [1 : コンソメスープ]GUILD  170(170)persons .. [10/1] 
+[152248]  [2 : 熱海八雲幻楽団]GUILD  148(148)persons .. [7/1] 
+[152248]  [3 : 宇宙大]GUILD  9(9)persons .. [7/1] 
+[152248]  [4 : Under_Zenith]GUILD  81(81)persons .. [10/1] 
+[152249]  [5 : redstone]GUILD  5(5)persons .. [4/1] 
+[152249]  [6 : ymmkr]GUILD  3(3)persons .. [2/1] 
+[152249]  [7 : feketerigo]GUILD  89(89)persons .. [8/1] 
+[152249]  [8 : 至福]GUILD  17(17)persons .. [9/1] 
+[152249]  [9 : 伏木さんペロペロ！]GUILD  12(12)persons .. [7/1] 
+[152249]  [10 : ドリームラッシュ！]GUILD  20(20)persons .. [8/1] 
+[152249]  [11 : WORLD]GUILD  12(12)persons .. [5/1] 
+[152249]  [12 : HardCore]GUILD  7(7)persons .. [2/1] 
+[152249]  [13 : TimeParadox]GUILD  4(4)persons .. [3/1] 
+[152249]  [14 : 天使の憩い場]GUILD  17(17)persons .. [1/1] 
+[152249]  [15 : First]GUILD  18(18)persons .. [1/1] 
+[152249]  [16 : 危機管理委員会]GUILD  3(3)persons .. [2/1] 
+[152249]  [17 : 萌え萌えきゅんっ☆彡]GUILD  4(4)persons .. [3/1] 
+[152249]  [18 : 個人用です！！]GUILD  2(2)persons .. [1/1] 
+[152249]  [19 : 紅蓮]GUILD  3(3)persons .. [1/1] 
+[152249]  [20 : YOU_and_ME]GUILD  8(8)persons .. [7/1] 
+[152249]  [21 : SancKingdom]GUILD  184(184)persons .. [7/1] 
+[152249]  [22 : VOCALOID]GUILD  7(7)persons .. [4/1] 
+[152250]  [23 : DeathMasters]GUILD  3(3)persons .. [2/1] 
+[152250]  [24 : ばよえ～ん]GUILD  25(25)persons .. [10/1] 
+[152250]  [25 : アインクラッド]GUILD  16(16)persons .. [8/1] 
+[152250]  [26 : ルギド]GUILD  39(39)persons .. [9/1] 
+[152250]  [27 : ENDRESS]GUILD  11(11)persons .. [3/1] 
+[152250]  [28 : MITSUYACIDER]GUILD  5(5)persons .. [1/1] 
+[152250]  [29 : 隣人部]GUILD  19(19)persons .. [10/1] 
+[152250]  [30 : SummerTriangle]GUILD  40(40)persons .. [6/1] 
+[152250]  [31 : 爻獅子繚乱爻]GUILD  31(31)persons .. [10/1] 
+[152250]  [32 : だんご大家族]GUILD  9(9)persons .. [1/1] 
+[152250]  [33 : GodsofDeath]GUILD  41(41)persons .. [9/1] 
+[152250]  [34 : X_Clan]GUILD  8(8)persons .. [4/1] 
+[152250]  [35 : abinmild]GUILD  3(3)persons .. [2/1] 
+[152250]  [36 : Sevens]GUILD  11(11)persons .. [10/1] 
+[152250]  [37 : 萬屋]GUILD  25(25)persons .. [9/1] 
+[152250]  [38 : がちむちの遊び場]GUILD  2(2)persons .. [1/1] 
+[152251]  [39 : жBlack_Rose_Gardenж]GUILD  5(5)persons .. [2/1] 
+[152251]  [40 : ブラックキャット]GUILD  5(5)persons .. [3/1] 
+[152251]  [41 : フリースタイル]GUILD  8(8)persons .. [7/1] 
+[152251]  [42 : ＝☆オメガ☆＝]GUILD  26(26)persons .. [7/1] 
+[152251]  [43 : UNKG]GUILD  19(19)persons .. [6/1] 
+[152251]  [44 : Second]GUILD  10(10)persons .. [5/1] 
+[152251]  [45 : GreenField]GUILD  9(9)persons .. [1/1] 
+[152251]  [46 : スフィア咒式事務所]GUILD  5(5)persons .. [2/1] 
+[152251]  [47 : Ownage]GUILD  22(22)persons .. [5/1] 
+[152251]  [48 : DarkAngel]GUILD  4(4)persons .. [2/1] 
+[152251]  [49 : 千本桜]GUILD  20(20)persons .. [9/1] 
+[152251]  [50 : FREEDOM]GUILD  15(15)persons .. [9/1] 
+[152251]  [51 : Cuperat]GUILD  13(13)persons .. [0/1] 
+[152251]  [52 : 股下1m]GUILD  3(3)persons .. [1/1] 
+[152251]  [53 : まくらー]GUILD  39(39)persons .. [10/1] 
+[152251]  [54 : FourLeafClover]GUILD  4(4)persons .. [1/1] 
+[152251]  [55 : 肥後もっこす＠]GUILD  8(8)persons .. [2/1] 
+[152252]  [56 : Dragon]GUILD  4(4)persons .. [3/1] 
+[152252]  [57 : 葵学園2年B組]GUILD  6(6)persons .. [3/1] 
+[152252]  [58 : おっぱ芋]GUILD  12(12)persons .. [9/1] 
+[152252]  [59 : SweetCrown]GUILD  24(24)persons .. [10/1] 
+[152252]  [60 : 〆ECO〆]GUILD  11(11)persons .. [8/1] 
+[152252]  [61 : unknown]GUILD  47(47)persons .. [9/1] 
+[152252]  [62 : LOVE]GUILD  3(3)persons .. [2/1] 
+[152252]  [63 : 匠たちとの戯れ]GUILD  5(5)persons .. [1/1] 
+[152252]  [64 : Sleeping_Leo]GUILD  26(26)persons .. [4/1] 
+[152252]  [65 : SSSers]GUILD  6(6)persons .. [4/1] 
+[152252]  [66 : Twitter]GUILD  16(16)persons .. [5/1] 
+[152252]  [67 : チキンハートさん]GUILD  12(12)persons .. [8/1] 
+[152252]  [68 : ええんやで]GUILD  5(5)persons .. [1/1] 
+[152252]  [69 : 可樂果尚酥]GUILD  8(8)persons .. [1/1] 
+[152252]  [70 : 超平和バスターズ]GUILD  8(8)persons .. [3/1] 
+[152252]  [71 : 紅の夕日]GUILD  5(5)persons .. [3/1] 
+[152252]  [72 : ブラタモリ倶楽部]GUILD  32(32)persons .. [5/1] 
+[152252]  [73 : 24会館]GUILD  8(8)persons .. [1/1] 
+[152253]  [74 : AssassinsCreed]GUILD  43(43)persons .. [7/1] 
+[152253]  [75 : 綾武大学]GUILD  4(4)persons .. [3/1] 
+[152253]  [76 : よし行け！しゅんすけ！]GUILD  13(13)persons .. [7/1] 
+[152253]  [77 : Burning_Rage]GUILD  31(31)persons .. [3/1] 
+[152253]  [78 : デッたん♪ムったん♪]GUILD  4(4)persons .. [2/1] 
+[152253]  [79 : オマンチェ]GUILD  6(6)persons .. [2/1] 
+[152253]  [80 : てにぬ部]GUILD  11(11)persons .. [8/1] 
+[152253]  [81 : 梓桜蘭]GUILD  4(4)persons .. [1/1] 
+[152253]  [82 : Sweet_Box]GUILD  8(8)persons .. [4/1] 
+[152253]  [83 : MungChung]GUILD  6(6)persons .. [1/1] 
+[152253]  [84 : サッソロッソ]GUILD  3(3)persons .. [2/1] 
+[152253]  [85 : 付喪堂骨董店]GUILD  7(7)persons .. [3/1] 
+[152253]  [86 : もりんどる]GUILD  14(14)persons .. [8/1] 
+[152253]  [87 : コツコツ整形外科]GUILD  18(18)persons .. [10/1] 
+[152253]  [88 : 黒狐の宿]GUILD  13(13)persons .. [10/1] 
+[152253]  [89 : Baskerville]GUILD  16(16)persons .. [7/1] 
+[152253]  [90 : 花宵道中]GUILD  162(162)persons .. [9/1] 
+[152254]  [91 : 元素記号]GUILD  10(10)persons .. [4/1] 
+[152254]  [92 : ΔΩΔΕΚΑΘΕΟΝ]GUILD  8(8)persons .. [2/1] 
+[152254]  [93 : True_Fantasy]GUILD  8(8)persons .. [2/1] 
+[152254]  [94 : 夢幻の月]GUILD  19(19)persons .. [3/1] 
+[152254]  [95 : BlackFlower]GUILD  3(3)persons .. [1/1] 
+[152254]  [96 : エルモア]GUILD  3(3)persons .. [1/1] 
+[152254]  [97 : 晴嵐の空]GUILD  5(5)persons .. [4/1] 
+[152254]  [98 : ARIAカンパニー]GUILD  15(15)persons .. [10/1] 
+[152254]  [99 : セブンウェイズ]GUILD  20(20)persons .. [10/1] 
+[152254]  [100 : PrettyCure]GUILD  16(16)persons .. [10/1] 
+[152254]  [101 : RedWing]GUILD  1(1)persons .. [0/1] 
+[152254]  [102 : Mission]GUILD  45(45)persons .. [10/1] 
+[152254]  [103 : うちは]GUILD  3(3)persons .. [2/1] 
+[152254]  [104 : 放課後ティータイム]GUILD  16(16)persons .. [3/1] 
+[152254]  [105 : ぼっち専用]GUILD  6(6)persons .. [4/1] 
+[152254]  [106 : ウンチ]GUILD  14(14)persons .. [10/1] 
+[152254]  [107 : チルノ倉庫]GUILD  4(4)persons .. [3/1] 
+[152255]  [108 : よろづ屋]GUILD  4(4)persons .. [2/1] 
+[152255]  [109 : とむさん家]GUILD  26(26)persons .. [5/1] 
+[152255]  [110 : ファルファルファ]GUILD  5(5)persons .. [4/1] 
+[152255]  [111 : ぬるぽ]GUILD  10(10)persons .. [9/1] 
+[152255]  [112 : 太陽の騎士団]GUILD  5(5)persons .. [2/1] 
+[152255]  [113 : HOST_LOVE]GUILD  36(36)persons .. [3/1] 
+[152255]  [114 : 味の素愛好家]GUILD  34(34)persons .. [8/1] 
+[152255]  [115 : KnightsLhiver]GUILD  11(11)persons .. [3/1] 
+[152255]  [116 : 涼風]GUILD  18(18)persons .. [6/1] 
+[152255]  [117 : 烙印]GUILD  20(20)persons .. [10/1] 
+[152255]  [118 : ドンキーコング]GUILD  3(3)persons .. [2/1] 
+[152255]  [119 : ソラ]GUILD  10(10)persons .. [8/1] 
+[152255]  [120 : 町のクレープ屋さん]GUILD  13(13)persons .. [5/1] 
+[152255]  [121 : ※カニ道楽※]GUILD  10(10)persons .. [9/1] 
+[152255]  [122 : 肉じゃが]GUILD  6(6)persons .. [1/1] 
+[152255]  [123 : PROGRAM_HACKER]GUILD  7(7)persons .. [1/1] 
+[152255]  [124 : 無限ループって怖くね？]GUILD  15(15)persons .. [10/1] 
+[152255]  [125 : 悪宇商会]GUILD  6(6)persons .. [5/1] 
+[152256]  [126 : 気分屋さん]GUILD  8(8)persons .. [4/1] 
+[152256]  [127 : ゴリダン]GUILD  4(4)persons .. [2/1] 
+[152256]  [128 : マカロフなギルド]GUILD  7(7)persons .. [2/1] 
+[152256]  [129 : Magic]GUILD  12(12)persons .. [5/1] 
+[152256]  [130 : 祈る以上]GUILD  7(7)persons .. [6/1] 
+[152256]  [131 : Angle]GUILD  12(12)persons .. [7/1] 
+[152256]  [132 : 新撰組～萌えよ剣～]GUILD  6(6)persons .. [5/1] 
+[152256]  [133 : おれん家]GUILD  17(17)persons .. [10/1] 
+[152256]  [134 : 天馬の幻想]GUILD  10(10)persons .. [8/1] 
+[152256]  [135 : 任せるわ]GUILD  17(17)persons .. [9/1] 
+[152256]  [136 : 傾奇者]GUILD  9(9)persons .. [1/1] 
+[152256]  [137 : わふわふ]GUILD  4(4)persons .. [3/1] 
+[152256]  [138 : HolyLand]GUILD  95(95)persons .. [10/1] 
+[152256]  [139 : のんべんだらり]GUILD  5(5)persons .. [3/1] 
+[152256]  [140 : COSMOS]GUILD  9(9)persons .. [6/1] 
+[152256]  [141 : MichelleGunElephant]GUILD  94(94)persons .. [9/1] 
+[152256]  [142 : Mizerable～2012～]GUILD  2(2)persons .. [1/1] 
+[152256]  [143 : KOREA]GUILD  6(6)persons .. [5/1] 
+[152257]  [144 : ベイパーボルト]GUILD  9(9)persons .. [7/1] 
+[152257]  [145 : ファミファミリー]GUILD  10(10)persons .. [9/1] 
+[152257]  [146 : 一群害虫]GUILD  108(108)persons .. [10/1] 
+[152257]  [147 : 大戦略]GUILD  7(7)persons .. [6/1] 
+[152257]  [148 : BetterDay]GUILD  8(8)persons .. [1/1] 
+[152257]  [149 : Best]GUILD  111(111)persons .. [10/1] 
+[152257]  [150 : ☆RedStone☆]GUILD  6(6)persons .. [1/1] 
+[152257]  [151 : DT～鉄壁の要塞～]GUILD  18(18)persons .. [6/1] 
+[152257]  [152 : 大日本蝦夷帝國]GUILD  8(8)persons .. [6/1] 
+[152257]  [153 : Echo]GUILD  6(6)persons .. [4/1] 
+[152257]  [154 : 神は細部に宿る]GUILD  10(10)persons .. [9/1] 
+[152257]  [155 : Crisis_Core]GUILD  10(10)persons .. [5/1] 
+[152257]  [156 : 秘密の花園]GUILD  4(4)persons .. [1/1] 
+[152257]  [157 : Rosso]GUILD  2(2)persons .. [0/1] 
+[152257]  [158 : 熱海八雲倉庫団]GUILD  2(2)persons .. [1/1] 
+[152257]  [159 : てぽどん]GUILD  26(26)persons .. [5/1] 
+[152257]  [160 : RuBiC†CuBe]GUILD  8(8)persons .. [4/1] 
+[152258]  [161 : プルメリア]GUILD  2(2)persons .. [0/1] 
+[152258]  [162 : Reincarnation]GUILD  17(17)persons .. [9/1] 
+[152258]  [163 : ギャラクシー]GUILD  8(8)persons .. [5/1] 
+[152258]  [164 : ～運河～]GUILD  19(19)persons .. [5/1] 
+[152258]  [165 : カピバラさんと仲間たち]GUILD  1(1)persons .. [0/1] 
+[152258]  [166 : THE_HIGHBALLM＠STER]GUILD  4(4)persons .. [3/1] 
+[152258]  [167 : フルメタル・パニック！]GUILD  6(6)persons .. [4/1] 
+[152258]  [168 : NERVエミュ支部]GUILD  5(5)persons .. [2/1] 
+[152258]  [169 : オルガ]GUILD  10(10)persons .. [3/1] 
+[152258]  [170 : チョコボ隊]GUILD  5(5)persons .. [1/1] 
+[152258]  [171 : もこたんインしたお！]GUILD  10(10)persons .. [2/1] 
+[152258]  [172 : Q_M_A]GUILD  6(6)persons .. [5/1] 
+[152258]  [173 : 泥沼会]GUILD  9(9)persons .. [3/1] 
+[152258]  [174 : ずっと俺のターン！]GUILD  3(3)persons .. [0/1] 
+[152258]  [175 : 夢鯖前線基地]GUILD  3(3)persons .. [1/1] 
+[152258]  [176 : ｼﾒｱﾝﾀﾎﾇ・ｳｷｳ]GUILD  8(8)persons .. [7/1] 
+[152258]  [177 : ｶｰｿ・ｷ]GUILD  1(1)persons .. [0/1] 
+[152259]  [178 : しろたんの国]GUILD  7(7)persons .. [4/1] 
+[152259]  [179 : MoneyKingdom]GUILD  1(1)persons .. [0/1] 
+[152259]  [180 : 飛翔界]GUILD  1(1)persons .. [0/1] 
+[152259]  Recv Guild Member Info ....  Complete ............
+
+[152259]  isReady = 2 
+
+[152929] Start WorkerThread[1]...
+
+[152929] Start WorkerThread[3]...
+
+[152929] Start WorkerThread[2]...
+
+[152929] Start WorkerThread[0]...
+
+[152929] Start WorkerThread[4]...
+
+[152929] Start WorkerThread[5]...
+
+[152929] Start WorkerThread[7]...
+
+[152929] Start WorkerThread[6]...
+
+[152929] Start USERDBCtlThread ... 
+
+[152929] g_MaxUserCount = 4000
+
+[152929] Start WORLD Server ... day  - Not Ready 
+
+[152929] Start AcceptLoop ...
+
+[152929] Start DBCtlThread ... 
+
+[152930] Start AdditionThread ... 
+
+[152931]  isReady = 1 
+
+[152931]  Request Guild Infomation of Sql DB ... 
+
+[152932] SancKingdom - incorrect guild pet info
+
+[152932] SancKingdom - incorrect guild guardian info
+
+[152935]  [0 : あはい]GUILD  44(44)persons .. [6/1] 
+[152935]  [1 : コンソメスープ]GUILD  170(170)persons .. [10/1] 
+[152935]  [2 : 熱海八雲幻楽団]GUILD  148(148)persons .. [7/1] 
+[152935]  [3 : 宇宙大]GUILD  9(9)persons .. [7/1] 
+[152935]  [4 : Under_Zenith]GUILD  81(81)persons .. [10/1] 
+[152935]  [5 : redstone]GUILD  5(5)persons .. [4/1] 
+[152935]  [6 : ymmkr]GUILD  3(3)persons .. [2/1] 
+[152935]  [7 : feketerigo]GUILD  89(89)persons .. [8/1] 
+[152935]  [8 : 至福]GUILD  17(17)persons .. [9/1] 
+[152935]  [9 : 伏木さんペロペロ！]GUILD  12(12)persons .. [7/1] 
+[152935]  [10 : ドリームラッシュ！]GUILD  20(20)persons .. [8/1] 
+[152935]  [11 : WORLD]GUILD  12(12)persons .. [5/1] 
+[152935]  [12 : HardCore]GUILD  7(7)persons .. [2/1] 
+[152935]  [13 : TimeParadox]GUILD  4(4)persons .. [3/1] 
+[152935]  [14 : 天使の憩い場]GUILD  17(17)persons .. [1/1] 
+[152935]  [15 : First]GUILD  18(18)persons .. [1/1] 
+[152936]  [16 : 危機管理委員会]GUILD  3(3)persons .. [2/1] 
+[152936]  [17 : 萌え萌えきゅんっ☆彡]GUILD  4(4)persons .. [3/1] 
+[152936]  [18 : 個人用です！！]GUILD  2(2)persons .. [1/1] 
+[152936]  [19 : 紅蓮]GUILD  3(3)persons .. [1/1] 
+[152936]  [20 : YOU_and_ME]GUILD  8(8)persons .. [7/1] 
+[152936]  [21 : SancKingdom]GUILD  184(184)persons .. [7/1] 
+[152936]  [22 : VOCALOID]GUILD  7(7)persons .. [4/1] 
+[152936]  [23 : DeathMasters]GUILD  3(3)persons .. [2/1] 
+[152936]  [24 : ばよえ～ん]GUILD  25(25)persons .. [10/1] 
+[152936]  [25 : アインクラッド]GUILD  16(16)persons .. [8/1] 
+[152936]  [26 : ルギド]GUILD  39(39)persons .. [9/1] 
+[152936]  [27 : ENDRESS]GUILD  11(11)persons .. [3/1] 
+[152936]  [28 : MITSUYACIDER]GUILD  5(5)persons .. [1/1] 
+[152936]  [29 : 隣人部]GUILD  19(19)persons .. [10/1] 
+[152936]  [30 : SummerTriangle]GUILD  40(40)persons .. [6/1] 
+[152936]  [31 : 爻獅子繚乱爻]GUILD  31(31)persons .. [10/1] 
+[152936]  [32 : だんご大家族]GUILD  9(9)persons .. [1/1] 
+[152937]  [33 : GodsofDeath]GUILD  41(41)persons .. [9/1] 
+[152937]  [34 : X_Clan]GUILD  8(8)persons .. [4/1] 
+[152937]  [35 : abinmild]GUILD  3(3)persons .. [2/1] 
+[152937]  [36 : Sevens]GUILD  11(11)persons .. [10/1] 
+[152937]  [37 : 萬屋]GUILD  25(25)persons .. [9/1] 
+[152937]  [38 : がちむちの遊び場]GUILD  2(2)persons .. [1/1] 
+[152937]  [39 : жBlack_Rose_Gardenж]GUILD  5(5)persons .. [2/1] 
+[152937]  [40 : ブラックキャット]GUILD  5(5)persons .. [3/1] 
+[152937]  [41 : フリースタイル]GUILD  8(8)persons .. [7/1] 
+[152937]  [42 : ＝☆オメガ☆＝]GUILD  26(26)persons .. [7/1] 
+[152937]  [43 : UNKG]GUILD  19(19)persons .. [6/1] 
+[152937]  [44 : Second]GUILD  10(10)persons .. [5/1] 
+[152937]  [45 : GreenField]GUILD  9(9)persons .. [1/1] 
+[152937]  [46 : スフィア咒式事務所]GUILD  5(5)persons .. [2/1] 
+[152937]  [47 : Ownage]GUILD  22(22)persons .. [5/1] 
+[152937]  [48 : DarkAngel]GUILD  4(4)persons .. [2/1] 
+[152937]  [49 : 千本桜]GUILD  20(20)persons .. [9/1] 
+[152938]  [50 : FREEDOM]GUILD  15(15)persons .. [9/1] 
+[152938]  [51 : Cuperat]GUILD  13(13)persons .. [0/1] 
+[152938]  [52 : 股下1m]GUILD  3(3)persons .. [1/1] 
+[152938]  [53 : まくらー]GUILD  39(39)persons .. [10/1] 
+[152938]  [54 : FourLeafClover]GUILD  4(4)persons .. [1/1] 
+[152938]  [55 : 肥後もっこす＠]GUILD  8(8)persons .. [2/1] 
+[152938]  [56 : Dragon]GUILD  4(4)persons .. [3/1] 
+[152938]  [57 : 葵学園2年B組]GUILD  6(6)persons .. [3/1] 
+[152938]  [58 : おっぱ芋]GUILD  12(12)persons .. [9/1] 
+[152938]  [59 : SweetCrown]GUILD  24(24)persons .. [10/1] 
+[152938]  [60 : 〆ECO〆]GUILD  11(11)persons .. [8/1] 
+[152938]  [61 : unknown]GUILD  47(47)persons .. [9/1] 
+[152938]  [62 : LOVE]GUILD  3(3)persons .. [2/1] 
+[152938]  [63 : 匠たちとの戯れ]GUILD  5(5)persons .. [1/1] 
+[152938]  [64 : Sleeping_Leo]GUILD  26(26)persons .. [4/1] 
+[152938]  [65 : SSSers]GUILD  6(6)persons .. [4/1] 
+[152939]  [66 : Twitter]GUILD  16(16)persons .. [5/1] 
+[152939]  [67 : チキンハートさん]GUILD  12(12)persons .. [8/1] 
+[152939]  [68 : ええんやで]GUILD  5(5)persons .. [1/1] 
+[152939]  [69 : 可樂果尚酥]GUILD  8(8)persons .. [1/1] 
+[152939]  [70 : 超平和バスターズ]GUILD  8(8)persons .. [3/1] 
+[152939]  [71 : 紅の夕日]GUILD  5(5)persons .. [3/1] 
+[152939]  [72 : ブラタモリ倶楽部]GUILD  32(32)persons .. [5/1] 
+[152939]  [73 : 24会館]GUILD  8(8)persons .. [1/1] 
+[152939]  [74 : AssassinsCreed]GUILD  43(43)persons .. [7/1] 
+[152939]  [75 : 綾武大学]GUILD  4(4)persons .. [3/1] 
+[152939]  [76 : よし行け！しゅんすけ！]GUILD  13(13)persons .. [7/1] 
+[152939]  [77 : Burning_Rage]GUILD  31(31)persons .. [3/1] 
+[152939]  [78 : デッたん♪ムったん♪]GUILD  4(4)persons .. [2/1] 
+[152939]  [79 : オマンチェ]GUILD  6(6)persons .. [2/1] 
+[152939]  [80 : てにぬ部]GUILD  11(11)persons .. [8/1] 
+[152939]  [81 : 梓桜蘭]GUILD  4(4)persons .. [1/1] 
+[152939]  [82 : Sweet_Box]GUILD  8(8)persons .. [4/1] 
+[152939]  [83 : MungChung]GUILD  6(6)persons .. [1/1] 
+[152940]  [84 : サッソロッソ]GUILD  3(3)persons .. [2/1] 
+[152940]  [85 : 付喪堂骨董店]GUILD  7(7)persons .. [3/1] 
+[152940]  [86 : もりんどる]GUILD  14(14)persons .. [8/1] 
+[152940]  [87 : コツコツ整形外科]GUILD  18(18)persons .. [10/1] 
+[152940]  [88 : 黒狐の宿]GUILD  13(13)persons .. [10/1] 
+[152940]  [89 : Baskerville]GUILD  16(16)persons .. [7/1] 
+[152940]  [90 : 花宵道中]GUILD  162(162)persons .. [9/1] 
+[152940]  [91 : 元素記号]GUILD  10(10)persons .. [4/1] 
+[152940]  [92 : ΔΩΔΕΚΑΘΕΟΝ]GUILD  8(8)persons .. [2/1] 
+[152940]  [93 : True_Fantasy]GUILD  8(8)persons .. [2/1] 
+[152940]  [94 : 夢幻の月]GUILD  19(19)persons .. [3/1] 
+[152940]  [95 : BlackFlower]GUILD  3(3)persons .. [1/1] 
+[152940]  [96 : エルモア]GUILD  3(3)persons .. [1/1] 
+[152940]  [97 : 晴嵐の空]GUILD  5(5)persons .. [4/1] 
+[152940]  [98 : ARIAカンパニー]GUILD  15(15)persons .. [10/1] 
+[152940]  [99 : セブンウェイズ]GUILD  20(20)persons .. [10/1] 
+[152941]  [100 : PrettyCure]GUILD  16(16)persons .. [10/1] 
+[152941]  [101 : RedWing]GUILD  1(1)persons .. [0/1] 
+[152941]  [102 : Mission]GUILD  45(45)persons .. [10/1] 
+[152941]  [103 : うちは]GUILD  3(3)persons .. [2/1] 
+[152941]  [104 : 放課後ティータイム]GUILD  16(16)persons .. [3/1] 
+[152941]  [105 : ぼっち専用]GUILD  6(6)persons .. [4/1] 
+[152941]  [106 : ウンチ]GUILD  14(14)persons .. [10/1] 
+[152941]  [107 : チルノ倉庫]GUILD  4(4)persons .. [3/1] 
+[152941]  [108 : よろづ屋]GUILD  4(4)persons .. [2/1] 
+[152941]  [109 : とむさん家]GUILD  26(26)persons .. [5/1] 
+[152941]  [110 : ファルファルファ]GUILD  5(5)persons .. [4/1] 
+[152941]  [111 : ぬるぽ]GUILD  10(10)persons .. [9/1] 
+[152941]  [112 : 太陽の騎士団]GUILD  5(5)persons .. [2/1] 
+[152941]  [113 : HOST_LOVE]GUILD  36(36)persons .. [3/1] 
+[152942]  [114 : 味の素愛好家]GUILD  34(34)persons .. [8/1] 
+[152942]  [115 : KnightsLhiver]GUILD  11(11)persons .. [3/1] 
+[152942]  [116 : 涼風]GUILD  18(18)persons .. [6/1] 
+[152942]  [117 : 烙印]GUILD  20(20)persons .. [10/1] 
+[152942]  [118 : ドンキーコング]GUILD  3(3)persons .. [2/1] 
+[152942]  [119 : ソラ]GUILD  10(10)persons .. [8/1] 
+[152942]  [120 : 町のクレープ屋さん]GUILD  13(13)persons .. [5/1] 
+[152942]  [121 : ※カニ道楽※]GUILD  10(10)persons .. [9/1] 
+[152943]  [122 : 肉じゃが]GUILD  6(6)persons .. [1/1] 
+[152943]  [123 : PROGRAM_HACKER]GUILD  7(7)persons .. [1/1] 
+[152943]  [124 : 無限ループって怖くね？]GUILD  15(15)persons .. [10/1] 
+[152943]  [125 : 悪宇商会]GUILD  6(6)persons .. [5/1] 
+[152943]  [126 : 気分屋さん]GUILD  8(8)persons .. [4/1] 
+[152943]  [127 : ゴリダン]GUILD  4(4)persons .. [2/1] 
+[152943]  [128 : マカロフなギルド]GUILD  7(7)persons .. [2/1] 
+[152943]  [129 : Magic]GUILD  12(12)persons .. [5/1] 
+[152943]  [130 : 祈る以上]GUILD  7(7)persons .. [6/1] 
+[152943]  [131 : Angle]GUILD  12(12)persons .. [7/1] 
+[152943]  [132 : 新撰組～萌えよ剣～]GUILD  6(6)persons .. [5/1] 
+[152943]  [133 : おれん家]GUILD  17(17)persons .. [10/1] 
+[152943]  [134 : 天馬の幻想]GUILD  10(10)persons .. [8/1] 
+[152943]  [135 : 任せるわ]GUILD  17(17)persons .. [9/1] 
+[152943]  [136 : 傾奇者]GUILD  9(9)persons .. [1/1] 
+[152943]  [137 : わふわふ]GUILD  4(4)persons .. [3/1] 
+[152943]  [138 : HolyLand]GUILD  95(95)persons .. [10/1] 
+[152944]  [139 : のんべんだらり]GUILD  5(5)persons .. [3/1] 
+[152944]  [140 : COSMOS]GUILD  9(9)persons .. [6/1] 
+[152944] Connected Server's IP Address is [127.0.0.1] 
+
+
+[152944]  [141 : MichelleGunElephant]GUILD  94(94)persons .. [9/1] 
+[152944]  [142 : Mizerable～2012～]GUILD  2(2)persons .. [1/1] 
+[152944]  [143 : KOREA]GUILD  6(6)persons .. [5/1] 
+[152944]  [144 : ベイパーボルト]GUILD  9(9)persons .. [7/1] 
+[152944]  [145 : ファミファミリー]GUILD  10(10)persons .. [9/1] 
+[152944]  [146 : 一群害虫]GUILD  108(108)persons .. [10/1] 
+[152944]  [147 : 大戦略]GUILD  7(7)persons .. [6/1] 
+[152944]  [148 : BetterDay]GUILD  8(8)persons .. [1/1] 
+[152944]  [149 : Best]GUILD  111(111)persons .. [10/1] 
+[152944]  [150 : ☆RedStone☆]GUILD  6(6)persons .. [1/1] 
+[152944]  [151 : DT～鉄壁の要塞～]GUILD  18(18)persons .. [6/1] 
+[152944]  [152 : 大日本蝦夷帝國]GUILD  8(8)persons .. [6/1] 
+[152944]  [153 : Echo]GUILD  6(6)persons .. [4/1] 
+[152944]  [154 : 神は細部に宿る]GUILD  10(10)persons .. [9/1] 
+[152944]  [155 : Crisis_Core]GUILD  10(10)persons .. [5/1] 
+[152945]  [156 : 秘密の花園]GUILD  4(4)persons .. [1/1] 
+[152945]  [157 : Rosso]GUILD  2(2)persons .. [0/1] 
+[152945]  [158 : 熱海八雲倉庫団]GUILD  2(2)persons .. [1/1] 
+[152945]  [159 : てぽどん]GUILD  26(26)persons .. [5/1] 
+[152945]  [160 : RuBiC†CuBe]GUILD  8(8)persons .. [4/1] 
+[152945]  [161 : プルメリア]GUILD  2(2)persons .. [0/1] 
+[152945]  [162 : Reincarnation]GUILD  17(17)persons .. [9/1] 
+[152945]  [163 : ギャラクシー]GUILD  8(8)persons .. [5/1] 
+[152945]  [164 : ～運河～]GUILD  19(19)persons .. [5/1] 
+[152945]  [165 : カピバラさんと仲間たち]GUILD  1(1)persons .. [0/1] 
+[152945]  [166 : THE_HIGHBALLM＠STER]GUILD  4(4)persons .. [3/1] 
+[152945]  [167 : フルメタル・パニック！]GUILD  6(6)persons .. [4/1] 
+[152945]  [168 : NERVエミュ支部]GUILD  5(5)persons .. [2/1] 
+[152945]  [169 : オルガ]GUILD  10(10)persons .. [3/1] 
+[152945]  [170 : チョコボ隊]GUILD  5(5)persons .. [1/1] 
+[152945]  [171 : もこたんインしたお！]GUILD  10(10)persons .. [2/1] 
+[152945]  [172 : Q_M_A]GUILD  6(6)persons .. [5/1] 
+[152945]  [173 : 泥沼会]GUILD  9(9)persons .. [3/1] 
+[152946]  [174 : ずっと俺のターン！]GUILD  3(3)persons .. [0/1] 
+[152946]  [175 : 夢鯖前線基地]GUILD  3(3)persons .. [1/1] 
+[152946]  [176 : ｼﾒｱﾝﾀﾎﾇ・ｳｷｳ]GUILD  8(8)persons .. [7/1] 
+[152946]  [177 : ｶｰｿ・ｷ]GUILD  1(1)persons .. [0/1] 
+[152946]  [178 : しろたんの国]GUILD  7(7)persons .. [4/1] 
+[152946]  [179 : MoneyKingdom]GUILD  1(1)persons .. [0/1] 
+[152946]  [180 : 飛翔界]GUILD  1(1)persons .. [0/1] 
+[152946]  Recv Guild Member Info ....  Complete ............
+
+[152946]  isReady = 2 
+
+[153509] ===========>>>>>>>>>>		Dis User : 0 [read byte = 0]
+
+[153509] GAME SERVER QUIT [CS_SERVER]!!
+
+[153509] (CS_SERVER)0 is exit
+
+
+[153521] Connected Server's IP Address is [127.0.0.1] 
+
+
+[153612] Connected Server's IP Address is [127.0.0.1] 
+
+
+[153614]  Send sendAppointmentQuizEventInfo... 
+
+[153614]  This user is game server. isReconnect[0] 
+
+
+[153614] Success SendGameServerInitDataThread
+
+[153614] Send Guild Info (    comp) : [0] [あはい] [44]
+
+[153614] Send Guild Info (    comp) : [1] [コンソメスープ] [170]
+
+[153615] Send Guild Info (    comp) : [2] [熱海八雲幻楽団] [148]
+
+[153615] Send Guild Info (    comp) : [3] [宇宙大] [9]
+
+[153615] Send Guild Info (    comp) : [4] [Under_Zenith] [81]
+
+[153615] Send Guild Info (    comp) : [5] [redstone] [5]
+
+[153615] Send Guild Info (    comp) : [6] [ymmkr] [3]
+
+[153615] Send Guild Info (    comp) : [7] [feketerigo] [89]
+
+[153615] Send Guild Info (    comp) : [8] [至福] [17]
+
+[153615] Send Guild Info (    comp) : [9] [伏木さんペロペロ！] [12]
+
+[153615] Send Guild Info (    comp) : [10] [ドリームラッシュ！] [20]
+
+[153615] Send Guild Info (    comp) : [11] [WORLD] [12]
+
+[153615] Send Guild Info (    comp) : [12] [HardCore] [7]
+
+[153615] Send Guild Info (    comp) : [13] [TimeParadox] [4]
+
+[153615] Send Guild Info (    comp) : [14] [天使の憩い場] [17]
+
+[153615] Send Guild Info (    comp) : [15] [First] [18]
+
+[153615] Send Guild Info (    comp) : [16] [危機管理委員会] [3]
+
+[153615] Send Guild Info (    comp) : [17] [萌え萌えきゅんっ☆彡] [4]
+
+[153615] Send Guild Info (    comp) : [18] [個人用です！！] [2]
+
+[153615] Send Guild Info (    comp) : [19] [紅蓮] [3]
+
+[153616] Send Guild Info (    comp) : [20] [YOU_and_ME] [8]
+
+[153616] Send Guild Info (    comp) : [21] [SancKingdom] [184]
+
+[153616] Send Guild Info (    comp) : [22] [VOCALOID] [7]
+
+[153616] Send Guild Info (    comp) : [23] [DeathMasters] [3]
+
+[153616] Send Guild Info (    comp) : [24] [ばよえ～ん] [25]
+
+[153616] Send Guild Info (    comp) : [25] [アインクラッド] [16]
+
+[153616] Send Guild Info (    comp) : [26] [ルギド] [39]
+
+[153616] Send Guild Info (    comp) : [27] [ENDRESS] [11]
+
+[153616] Send Guild Info (    comp) : [28] [MITSUYACIDER] [5]
+
+[153616] Send Guild Info (    comp) : [29] [隣人部] [19]
+
+[153616] Send Guild Info (    comp) : [30] [SummerTriangle] [40]
+
+[153616] Send Guild Info (    comp) : [31] [爻獅子繚乱爻] [31]
+
+[153616] Send Guild Info (    comp) : [32] [だんご大家族] [9]
+
+[153616] Send Guild Info (    comp) : [33] [GodsofDeath] [41]
+
+[153616] Send Guild Info (    comp) : [34] [X_Clan] [8]
+
+[153616] Send Guild Info (    comp) : [35] [abinmild] [3]
+
+[153616] Send Guild Info (    comp) : [36] [Sevens] [11]
+
+[153616] Send Guild Info (    comp) : [37] [萬屋] [25]
+
+[153617] Send Guild Info (    comp) : [38] [がちむちの遊び場] [2]
+
+[153617] Send Guild Info (    comp) : [39] [жBlack_Rose_Gardenж] [5]
+
+[153617] Send Guild Info (    comp) : [40] [ブラックキャット] [5]
+
+[153617] Send Guild Info (    comp) : [41] [フリースタイル] [8]
+
+[153617] Send Guild Info (    comp) : [42] [＝☆オメガ☆＝] [26]
+
+[153617] Send Guild Info (    comp) : [43] [UNKG] [19]
+
+[153617] Send Guild Info (    comp) : [44] [Second] [10]
+
+[153617] Send Guild Info (    comp) : [45] [GreenField] [9]
+
+[153617] Send Guild Info (    comp) : [46] [スフィア咒式事務所] [5]
+
+[153617] Send Guild Info (    comp) : [47] [Ownage] [22]
+
+[153617] Send Guild Info (    comp) : [48] [DarkAngel] [4]
+
+[153617] Send Guild Info (    comp) : [49] [千本桜] [20]
+
+[153617] Send Guild Info (    comp) : [50] [FREEDOM] [15]
+
+[153617] Send Guild Info (    comp) : [51] [Cuperat] [13]
+
+[153617] Send Guild Info (    comp) : [52] [股下1m] [3]
+
+[153617] Send Guild Info (    comp) : [53] [まくらー] [39]
+
+[153617] Send Guild Info (    comp) : [54] [FourLeafClover] [4]
+
+[153618] Send Guild Info (    comp) : [55] [肥後もっこす＠] [8]
+
+[153618] Send Guild Info (    comp) : [56] [Dragon] [4]
+
+[153618] Send Guild Info (    comp) : [57] [葵学園2年B組] [6]
+
+[153618] Send Guild Info (    comp) : [58] [おっぱ芋] [12]
+
+[153618] Send Guild Info (    comp) : [59] [SweetCrown] [24]
+
+[153618] Send Guild Info (    comp) : [60] [〆ECO〆] [11]
+
+[153618] Send Guild Info (    comp) : [61] [unknown] [47]
+
+[153618] Send Guild Info (    comp) : [62] [LOVE] [3]
+
+[153618] Send Guild Info (    comp) : [63] [匠たちとの戯れ] [5]
+
+[153618] Send Guild Info (    comp) : [64] [Sleeping_Leo] [26]
+
+[153618] Send Guild Info (    comp) : [65] [SSSers] [6]
+
+[153618] Send Guild Info (    comp) : [66] [Twitter] [16]
+
+[153618] Send Guild Info (    comp) : [67] [チキンハートさん] [12]
+
+[153618] Send Guild Info (    comp) : [68] [ええんやで] [5]
+
+[153618] Send Guild Info (    comp) : [69] [可樂果尚酥] [8]
+
+[153618] Send Guild Info (    comp) : [70] [超平和バスターズ] [8]
+
+[153618] Send Guild Info (    comp) : [71] [紅の夕日] [5]
+
+[153618] Send Guild Info (    comp) : [72] [ブラタモリ倶楽部] [32]
+
+[153619] Send Guild Info (    comp) : [73] [24会館] [8]
+
+[153619] Send Guild Info (    comp) : [74] [AssassinsCreed] [43]
+
+[153619] Send Guild Info (    comp) : [75] [綾武大学] [4]
+
+[153619] Send Guild Info (    comp) : [76] [よし行け！しゅんすけ！] [13]
+
+[153619] Send Guild Info (    comp) : [77] [Burning_Rage] [31]
+
+[153619] Send Guild Info (    comp) : [78] [デッたん♪ムったん♪] [4]
+
+[153619] Send Guild Info (    comp) : [79] [オマンチェ] [6]
+
+[153619] Send Guild Info (    comp) : [80] [てにぬ部] [11]
+
+[153619] Send Guild Info (    comp) : [81] [梓桜蘭] [4]
+
+[153619] Send Guild Info (    comp) : [82] [Sweet_Box] [8]
+
+[153619] Send Guild Info (    comp) : [83] [MungChung] [6]
+
+[153619] Send Guild Info (    comp) : [84] [サッソロッソ] [3]
+
+[153619] Send Guild Info (    comp) : [85] [付喪堂骨董店] [7]
+
+[153619] Send Guild Info (    comp) : [86] [もりんどる] [14]
+
+[153619] Send Guild Info (    comp) : [87] [コツコツ整形外科] [18]
+
+[153619] Send Guild Info (    comp) : [88] [黒狐の宿] [13]
+
+[153619] Send Guild Info (    comp) : [89] [Baskerville] [16]
+
+[153619] Send Guild Info (    comp) : [90] [花宵道中] [162]
+
+[153620] Send Guild Info (    comp) : [91] [元素記号] [10]
+
+[153620] Send Guild Info (    comp) : [92] [ΔΩΔΕΚΑΘΕΟΝ] [8]
+
+[153620] Send Guild Info (    comp) : [93] [True_Fantasy] [8]
+
+[153620] Send Guild Info (    comp) : [94] [夢幻の月] [19]
+
+[153620] Send Guild Info (    comp) : [95] [BlackFlower] [3]
+
+[153620] Send Guild Info (    comp) : [96] [エルモア] [3]
+
+[153620] Send Guild Info (    comp) : [97] [晴嵐の空] [5]
+
+[153620] Send Guild Info (    comp) : [98] [ARIAカンパニー] [15]
+
+[153620] Send Guild Info (    comp) : [99] [セブンウェイズ] [20]
+
+[153620] Send Guild Info (    comp) : [100] [PrettyCure] [16]
+
+[153620] Send Guild Info (    comp) : [101] [RedWing] [1]
+
+[153620] Send Guild Info (    comp) : [102] [Mission] [45]
+
+[153620] Send Guild Info (    comp) : [103] [うちは] [3]
+
+[153620] Send Guild Info (    comp) : [104] [放課後ティータイム] [16]
+
+[153620] Send Guild Info (    comp) : [105] [ぼっち専用] [6]
+
+[153620] Send Guild Info (    comp) : [106] [ウンチ] [14]
+
+[153620] Send Guild Info (    comp) : [107] [チルノ倉庫] [4]
+
+[153620] Send Guild Info (    comp) : [108] [よろづ屋] [4]
+
+[153621] Send Guild Info (    comp) : [109] [とむさん家] [26]
+
+[153621] Send Guild Info (    comp) : [110] [ファルファルファ] [5]
+
+[153621] Send Guild Info (    comp) : [111] [ぬるぽ] [10]
+
+[153621] Send Guild Info (    comp) : [112] [太陽の騎士団] [5]
+
+[153621] Send Guild Info (    comp) : [113] [HOST_LOVE] [36]
+
+[153621] Send Guild Info (    comp) : [114] [味の素愛好家] [34]
+
+[153621] Send Guild Info (    comp) : [115] [KnightsLhiver] [11]
+
+[153621] Send Guild Info (    comp) : [116] [涼風] [18]
+
+[153621] Send Guild Info (    comp) : [117] [烙印] [20]
+
+[153621] Send Guild Info (    comp) : [118] [ドンキーコング] [3]
+
+[153621] Send Guild Info (    comp) : [119] [ソラ] [10]
+
+[153621] Send Guild Info (    comp) : [120] [町のクレープ屋さん] [13]
+
+[153621] Send Guild Info (    comp) : [121] [※カニ道楽※] [10]
+
+[153621] Send Guild Info (    comp) : [122] [肉じゃが] [6]
+
+[153621] Send Guild Info (    comp) : [123] [PROGRAM_HACKER] [7]
+
+[153621] Send Guild Info (    comp) : [124] [無限ループって怖くね？] [15]
+
+[153621] Send Guild Info (    comp) : [125] [悪宇商会] [6]
+
+[153621] Send Guild Info (    comp) : [126] [気分屋さん] [8]
+
+[153622] Send Guild Info (    comp) : [127] [ゴリダン] [4]
+
+[153622] Send Guild Info (    comp) : [128] [マカロフなギルド] [7]
+
+[153622] Send Guild Info (    comp) : [129] [Magic] [12]
+
+[153622] Send Guild Info (    comp) : [130] [祈る以上] [7]
+
+[153622] Send Guild Info (    comp) : [131] [Angle] [12]
+
+[153622] Send Guild Info (    comp) : [132] [新撰組～萌えよ剣～] [6]
+
+[153622] Send Guild Info (    comp) : [133] [おれん家] [17]
+
+[153622] Send Guild Info (    comp) : [134] [天馬の幻想] [10]
+
+[153622] Send Guild Info (    comp) : [135] [任せるわ] [17]
+
+[153622] Send Guild Info (    comp) : [136] [傾奇者] [9]
+
+[153622] Send Guild Info (    comp) : [137] [わふわふ] [4]
+
+[153622] Send Guild Info (    comp) : [138] [HolyLand] [95]
+
+[153622] Send Guild Info (    comp) : [139] [のんべんだらり] [5]
+
+[153622] Send Guild Info (    comp) : [140] [COSMOS] [9]
+
+[153622] Send Guild Info (    comp) : [141] [MichelleGunElephant] [94]
+
+[153622] Send Guild Info (    comp) : [142] [Mizerable～2012～] [2]
+
+[153622] Send Guild Info (    comp) : [143] [KOREA] [6]
+
+[153622] Send Guild Info (    comp) : [144] [ベイパーボルト] [9]
+
+[153623] Send Guild Info (    comp) : [145] [ファミファミリー] [10]
+
+[153623] Send Guild Info (    comp) : [146] [一群害虫] [108]
+
+[153623] Send Guild Info (    comp) : [147] [大戦略] [7]
+
+[153623] Send Guild Info (    comp) : [148] [BetterDay] [8]
+
+[153623] Send Guild Info (    comp) : [149] [Best] [111]
+
+[153623] Send Guild Info (    comp) : [150] [☆RedStone☆] [6]
+
+[153623] Send Guild Info (    comp) : [151] [DT～鉄壁の要塞～] [18]
+
+[153623] Send Guild Info (    comp) : [152] [大日本蝦夷帝國] [8]
+
+[153623] Send Guild Info (    comp) : [153] [Echo] [6]
+
+[153623] Send Guild Info (    comp) : [154] [神は細部に宿る] [10]
+
+[153623] Send Guild Info (    comp) : [155] [Crisis_Core] [10]
+
+[153623] Send Guild Info (    comp) : [156] [秘密の花園] [4]
+
+[153623] Send Guild Info (    comp) : [157] [Rosso] [2]
+
+[153623] Send Guild Info (    comp) : [158] [熱海八雲倉庫団] [2]
+
+[153623] Send Guild Info (    comp) : [159] [てぽどん] [26]
+
+[153623] Send Guild Info (    comp) : [160] [RuBiC†CuBe] [8]
+
+[153623] Send Guild Info (    comp) : [161] [プルメリア] [2]
+
+[153623] Send Guild Info (    comp) : [162] [Reincarnation] [17]
+
+[153624] Send Guild Info (    comp) : [163] [ギャラクシー] [8]
+
+[153624] Send Guild Info (    comp) : [164] [～運河～] [19]
+
+[153624] Send Guild Info (    comp) : [165] [カピバラさんと仲間たち] [1]
+
+[153624] Send Guild Info (    comp) : [166] [THE_HIGHBALLM＠STER] [4]
+
+[153624] Send Guild Info (    comp) : [167] [フルメタル・パニック！] [6]
+
+[153624] Send Guild Info (    comp) : [168] [NERVエミュ支部] [5]
+
+[153624] Send Guild Info (    comp) : [169] [オルガ] [10]
+
+[153624] Send Guild Info (    comp) : [170] [チョコボ隊] [5]
+
+[153624] Send Guild Info (    comp) : [171] [もこたんインしたお！] [10]
+
+[153624] Send Guild Info (    comp) : [172] [Q_M_A] [6]
+
+[153624] Send Guild Info (    comp) : [173] [泥沼会] [9]
+
+[153624] Send Guild Info (    comp) : [174] [ずっと俺のターン！] [3]
+
+[153624] Send Guild Info (    comp) : [175] [夢鯖前線基地] [3]
+
+[153624] Send Guild Info (    comp) : [176] [ｼﾒｱﾝﾀﾎﾇ・ｳｷｳ] [8]
+
+[153624] Send Guild Info (    comp) : [177] [ｶｰｿ・ｷ] [1]
+
+[153624] Send Guild Info (    comp) : [178] [しろたんの国] [7]
+
+[153624] Send Guild Info (    comp) : [179] [MoneyKingdom] [1]
+
+[153624] Send Guild Info (    comp) : [180] [飛翔界] [1]
+
+[153625] Send Guilder Info (    comp) : [0] [あはい] [44] [44]
+
+[153625] Send Guilder Info (    comp) : [1] [コンソメスープ] [170] [170]
+
+[153625] Send Guilder Info (    comp) : [2] [熱海八雲幻楽団] [148] [148]
+
+[153625] Send Guilder Info (    comp) : [3] [宇宙大] [9] [9]
+
+[153625] Send Guilder Info (    comp) : [4] [Under_Zenith] [81] [81]
+
+[153625] Send Guilder Info (    comp) : [5] [redstone] [5] [5]
+
+[153625] Send Guilder Info (    comp) : [6] [ymmkr] [3] [3]
+
+[153625] Send Guilder Info (    comp) : [7] [feketerigo] [89] [89]
+
+[153625] Send Guilder Info (    comp) : [8] [至福] [17] [17]
+
+[153625] Send Guilder Info (    comp) : [9] [伏木さんペロペロ！] [12] [12]
+
+[153625] Send Guilder Info (    comp) : [10] [ドリームラッシュ！] [20] [20]
+
+[153625] Send Guilder Info (    comp) : [11] [WORLD] [12] [12]
+
+[153625] Send Guilder Info (    comp) : [12] [HardCore] [7] [7]
+
+[153625] Send Guilder Info (    comp) : [13] [TimeParadox] [4] [4]
+
+[153625] Send Guilder Info (    comp) : [14] [天使の憩い場] [17] [17]
+
+[153625] Send Guilder Info (    comp) : [15] [First] [18] [18]
+
+[153625] Send Guilder Info (    comp) : [16] [危機管理委員会] [3] [3]
+
+[153626] Send Guilder Info (    comp) : [17] [萌え萌えきゅんっ☆彡] [4] [4]
+
+[153626] Send Guilder Info (    comp) : [18] [個人用です！！] [2] [2]
+
+[153626] Send Guilder Info (    comp) : [19] [紅蓮] [3] [3]
+
+[153626] Send Guilder Info (    comp) : [20] [YOU_and_ME] [8] [8]
+
+[153626] Send Guilder Info (    comp) : [21] [SancKingdom] [184] [184]
+
+[153626] Send Guilder Info (    comp) : [22] [VOCALOID] [7] [7]
+
+[153626] Send Guilder Info (    comp) : [23] [DeathMasters] [3] [3]
+
+[153626] Send Guilder Info (    comp) : [24] [ばよえ～ん] [25] [25]
+
+[153626] Send Guilder Info (    comp) : [25] [アインクラッド] [16] [16]
+
+[153626] Send Guilder Info (    comp) : [26] [ルギド] [39] [39]
+
+[153626] Send Guilder Info (    comp) : [27] [ENDRESS] [11] [11]
+
+[153626] Send Guilder Info (    comp) : [28] [MITSUYACIDER] [5] [5]
+
+[153626] Send Guilder Info (    comp) : [29] [隣人部] [19] [19]
+
+[153626] Send Guilder Info (    comp) : [30] [SummerTriangle] [40] [40]
+
+[153626] Send Guilder Info (    comp) : [31] [爻獅子繚乱爻] [31] [31]
+
+[153626] Send Guilder Info (    comp) : [32] [だんご大家族] [9] [9]
+
+[153626] Send Guilder Info (    comp) : [33] [GodsofDeath] [41] [41]
+
+[153626] Send Guilder Info (    comp) : [34] [X_Clan] [8] [8]
+
+[153627] Send Guilder Info (    comp) : [35] [abinmild] [3] [3]
+
+[153627] Send Guilder Info (    comp) : [36] [Sevens] [11] [11]
+
+[153627] Send Guilder Info (    comp) : [37] [萬屋] [25] [25]
+
+[153627] Send Guilder Info (    comp) : [38] [がちむちの遊び場] [2] [2]
+
+[153627] Send Guilder Info (    comp) : [39] [жBlack_Rose_Gardenж] [5] [5]
+
+[153627] Send Guilder Info (    comp) : [40] [ブラックキャット] [5] [5]
+
+[153627] Send Guilder Info (    comp) : [41] [フリースタイル] [8] [8]
+
+[153627] Send Guilder Info (    comp) : [42] [＝☆オメガ☆＝] [26] [26]
+
+[153627] Send Guilder Info (    comp) : [43] [UNKG] [19] [19]
+
+[153627] Send Guilder Info (    comp) : [44] [Second] [10] [10]
+
+[153627] Send Guilder Info (    comp) : [45] [GreenField] [9] [9]
+
+[153627] Send Guilder Info (    comp) : [46] [スフィア咒式事務所] [5] [5]
+
+[153627] Send Guilder Info (    comp) : [47] [Ownage] [22] [22]
+
+[153627] Send Guilder Info (    comp) : [48] [DarkAngel] [4] [4]
+
+[153627] Send Guilder Info (    comp) : [49] [千本桜] [20] [20]
+
+[153627] Send Guilder Info (    comp) : [50] [FREEDOM] [15] [15]
+
+[153627] Send Guilder Info (    comp) : [51] [Cuperat] [13] [13]
+
+[153627] Send Guilder Info (    comp) : [52] [股下1m] [3] [3]
+
+[153628] Send Guilder Info (    comp) : [53] [まくらー] [39] [39]
+
+[153628] Send Guilder Info (    comp) : [54] [FourLeafClover] [4] [4]
+
+[153628] Send Guilder Info (    comp) : [55] [肥後もっこす＠] [8] [8]
+
+[153628] Send Guilder Info (    comp) : [56] [Dragon] [4] [4]
+
+[153628] Send Guilder Info (    comp) : [57] [葵学園2年B組] [6] [6]
+
+[153628] Send Guilder Info (    comp) : [58] [おっぱ芋] [12] [12]
+
+[153628] Send Guilder Info (    comp) : [59] [SweetCrown] [24] [24]
+
+[153628] Send Guilder Info (    comp) : [60] [〆ECO〆] [11] [11]
+
+[153628] Send Guilder Info (    comp) : [61] [unknown] [47] [47]
+
+[153628] Send Guilder Info (    comp) : [62] [LOVE] [3] [3]
+
+[153628] Send Guilder Info (    comp) : [63] [匠たちとの戯れ] [5] [5]
+
+[153628] Send Guilder Info (    comp) : [64] [Sleeping_Leo] [26] [26]
+
+[153628] Send Guilder Info (    comp) : [65] [SSSers] [6] [6]
+
+[153628] Send Guilder Info (    comp) : [66] [Twitter] [16] [16]
+
+[153628] Send Guilder Info (    comp) : [67] [チキンハートさん] [12] [12]
+
+[153628] Send Guilder Info (    comp) : [68] [ええんやで] [5] [5]
+
+[153628] Send Guilder Info (    comp) : [69] [可樂果尚酥] [8] [8]
+
+[153628] Send Guilder Info (    comp) : [70] [超平和バスターズ] [8] [8]
+
+[153629] Send Guilder Info (    comp) : [71] [紅の夕日] [5] [5]
+
+[153629] Send Guilder Info (    comp) : [72] [ブラタモリ倶楽部] [32] [32]
+
+[153629] Send Guilder Info (    comp) : [73] [24会館] [8] [8]
+
+[153629] Send Guilder Info (    comp) : [74] [AssassinsCreed] [43] [43]
+
+[153629] Send Guilder Info (    comp) : [75] [綾武大学] [4] [4]
+
+[153629] Send Guilder Info (    comp) : [76] [よし行け！しゅんすけ！] [13] [13]
+
+[153629] Send Guilder Info (    comp) : [77] [Burning_Rage] [31] [31]
+
+[153629] Send Guilder Info (    comp) : [78] [デッたん♪ムったん♪] [4] [4]
+
+[153629] Send Guilder Info (    comp) : [79] [オマンチェ] [6] [6]
+
+[153629] Send Guilder Info (    comp) : [80] [てにぬ部] [11] [11]
+
+[153629] Send Guilder Info (    comp) : [81] [梓桜蘭] [4] [4]
+
+[153629] Send Guilder Info (    comp) : [82] [Sweet_Box] [8] [8]
+
+[153629] Send Guilder Info (    comp) : [83] [MungChung] [6] [6]
+
+[153629] Send Guilder Info (    comp) : [84] [サッソロッソ] [3] [3]
+
+[153629] Send Guilder Info (    comp) : [85] [付喪堂骨董店] [7] [7]
+
+[153629] Send Guilder Info (    comp) : [86] [もりんどる] [14] [14]
+
+[153629] Send Guilder Info (    comp) : [87] [コツコツ整形外科] [18] [18]
+
+[153629] Send Guilder Info (    comp) : [88] [黒狐の宿] [13] [13]
+
+[153630] Send Guilder Info (    comp) : [89] [Baskerville] [16] [16]
+
+[153630] Send Guilder Info (    comp) : [90] [花宵道中] [162] [162]
+
+[153630] Send Guilder Info (    comp) : [91] [元素記号] [10] [10]
+
+[153630] Send Guilder Info (    comp) : [92] [ΔΩΔΕΚΑΘΕΟΝ] [8] [8]
+
+[153630] Send Guilder Info (    comp) : [93] [True_Fantasy] [8] [8]
+
+[153630] Send Guilder Info (    comp) : [94] [夢幻の月] [19] [19]
+
+[153630] Send Guilder Info (    comp) : [95] [BlackFlower] [3] [3]
+
+[153630] Send Guilder Info (    comp) : [96] [エルモア] [3] [3]
+
+[153630] Send Guilder Info (    comp) : [97] [晴嵐の空] [5] [5]
+
+[153630] Send Guilder Info (    comp) : [98] [ARIAカンパニー] [15] [15]
+
+[153630] Send Guilder Info (    comp) : [99] [セブンウェイズ] [20] [20]
+
+[153630] Send Guilder Info (    comp) : [100] [PrettyCure] [16] [16]
+
+[153630] Send Guilder Info (    comp) : [101] [RedWing] [1] [1]
+
+[153630] Send Guilder Info (    comp) : [102] [Mission] [45] [45]
+
+[153630] Send Guilder Info (    comp) : [103] [うちは] [3] [3]
+
+[153630] Send Guilder Info (    comp) : [104] [放課後ティータイム] [16] [16]
+
+[153630] Send Guilder Info (    comp) : [105] [ぼっち専用] [6] [6]
+
+[153630] Send Guilder Info (    comp) : [106] [ウンチ] [14] [14]
+
+[153631] Send Guilder Info (    comp) : [107] [チルノ倉庫] [4] [4]
+
+[153631] Send Guilder Info (    comp) : [108] [よろづ屋] [4] [4]
+
+[153631] Send Guilder Info (    comp) : [109] [とむさん家] [26] [26]
+
+[153631] Send Guilder Info (    comp) : [110] [ファルファルファ] [5] [5]
+
+[153631] Send Guilder Info (    comp) : [111] [ぬるぽ] [10] [10]
+
+[153631] Send Guilder Info (    comp) : [112] [太陽の騎士団] [5] [5]
+
+[153631] Send Guilder Info (    comp) : [113] [HOST_LOVE] [36] [36]
+
+[153631] Send Guilder Info (    comp) : [114] [味の素愛好家] [34] [34]
+
+[153631] Send Guilder Info (    comp) : [115] [KnightsLhiver] [11] [11]
+
+[153631] Send Guilder Info (    comp) : [116] [涼風] [18] [18]
+
+[153631] Send Guilder Info (    comp) : [117] [烙印] [20] [20]
+
+[153631] Send Guilder Info (    comp) : [118] [ドンキーコング] [3] [3]
+
+[153631] Send Guilder Info (    comp) : [119] [ソラ] [10] [10]
+
+[153631] ===========>>>>>>>>>>		Dis User : 1 [read byte = 0]
+
+[153631] GAME SERVER QUIT [CS_SERVER]!!
+
+[153631] (CS_SERVER)1 is exit
+
+
+[153631] Send Guilder Info (    comp) : [120] [町のクレープ屋さん] [13] [13]
+
+[153631] Send Guilder Info (    comp) : [121] [※カニ道楽※] [10] [10]
+
+[153631] Send Guilder Info (    comp) : [122] [肉じゃが] [6] [6]
+
+[153631] Send Guilder Info (    comp) : [123] [PROGRAM_HACKER] [7] [7]
+
+[153631] Send Guilder Info (    comp) : [124] [無限ループって怖くね？] [15] [15]
+
+[153632] Send Guilder Info (    comp) : [125] [悪宇商会] [6] [6]
+
+[153632] Send Guilder Info (    comp) : [126] [気分屋さん] [8] [8]
+
+[153632] Send Guilder Info (    comp) : [127] [ゴリダン] [4] [4]
+
+[153632] Send Guilder Info (    comp) : [128] [マカロフなギルド] [7] [7]
+
+[153632] Send Guilder Info (    comp) : [129] [Magic] [12] [12]
+
+[153632] Send Guilder Info (    comp) : [130] [祈る以上] [7] [7]
+
+[153632] Send Guilder Info (    comp) : [131] [Angle] [12] [12]
+
+[153632] Send Guilder Info (    comp) : [132] [新撰組～萌えよ剣～] [6] [6]
+
+[153632] Send Guilder Info (    comp) : [133] [おれん家] [17] [17]
+
+[153632] Send Guilder Info (    comp) : [134] [天馬の幻想] [10] [10]
+
+[153632] Send Guilder Info (    comp) : [135] [任せるわ] [17] [17]
+
+[153632] Send Guilder Info (    comp) : [136] [傾奇者] [9] [9]
+
+[153632] Send Guilder Info (    comp) : [137] [わふわふ] [4] [4]
+
+[153632] Send Guilder Info (    comp) : [138] [HolyLand] [95] [95]
+
+[153632] Send Guilder Info (    comp) : [139] [のんべんだらり] [5] [5]
+
+[153632] Send Guilder Info (    comp) : [140] [COSMOS] [9] [9]
+
+[153632] Send Guilder Info (    comp) : [141] [MichelleGunElephant] [94] [94]
+
+[153633] Send Guilder Info (    comp) : [142] [Mizerable～2012～] [2] [2]
+
+[153633] Send Guilder Info (    comp) : [143] [KOREA] [6] [6]
+
+[153633] Send Guilder Info (    comp) : [144] [ベイパーボルト] [9] [9]
+
+[153633] Send Guilder Info (    comp) : [145] [ファミファミリー] [10] [10]
+
+[153633] Send Guilder Info (    comp) : [146] [一群害虫] [108] [108]
+
+[153633] Send Guilder Info (    comp) : [147] [大戦略] [7] [7]
+
+[153633] Send Guilder Info (    comp) : [148] [BetterDay] [8] [8]
+
+[153633] Send Guilder Info (    comp) : [149] [Best] [111] [111]
+
+[153633] Send Guilder Info (    comp) : [150] [☆RedStone☆] [6] [6]
+
+[153633] Send Guilder Info (    comp) : [151] [DT～鉄壁の要塞～] [18] [18]
+
+[153633] Send Guilder Info (    comp) : [152] [大日本蝦夷帝國] [8] [8]
+
+[153633] Send Guilder Info (    comp) : [153] [Echo] [6] [6]
+
+[153633] Send Guilder Info (    comp) : [154] [神は細部に宿る] [10] [10]
+
+[153633] Send Guilder Info (    comp) : [155] [Crisis_Core] [10] [10]
+
+[153633] Send Guilder Info (    comp) : [156] [秘密の花園] [4] [4]
+
+[153633] Send Guilder Info (    comp) : [157] [Rosso] [2] [2]
+
+[153633] Send Guilder Info (    comp) : [158] [熱海八雲倉庫団] [2] [2]
+
+[153633] Send Guilder Info (    comp) : [159] [てぽどん] [26] [26]
+
+[153634] Send Guilder Info (    comp) : [160] [RuBiC†CuBe] [8] [8]
+
+[153634] Send Guilder Info (    comp) : [161] [プルメリア] [2] [2]
+
+[153634] Send Guilder Info (    comp) : [162] [Reincarnation] [17] [17]
+
+[153634] Send Guilder Info (    comp) : [163] [ギャラクシー] [8] [8]
+
+[153634] Send Guilder Info (    comp) : [164] [～運河～] [19] [19]
+
+[153634] Send Guilder Info (    comp) : [165] [カピバラさんと仲間たち] [1] [1]
+
+[153634] Send Guilder Info (    comp) : [166] [THE_HIGHBALLM＠STER] [4] [4]
+
+[153634] Send Guilder Info (    comp) : [167] [フルメタル・パニック！] [6] [6]
+
+[153634] Send Guilder Info (    comp) : [168] [NERVエミュ支部] [5] [5]
+
+[153634] Send Guilder Info (    comp) : [169] [オルガ] [10] [10]
+
+[153634] Send Guilder Info (    comp) : [170] [チョコボ隊] [5] [5]
+
+[153634] Send Guilder Info (    comp) : [171] [もこたんインしたお！] [10] [10]
+
+[153634] Send Guilder Info (    comp) : [172] [Q_M_A] [6] [6]
+
+[153634] Send Guilder Info (    comp) : [173] [泥沼会] [9] [9]
+
+[153634] Send Guilder Info (    comp) : [174] [ずっと俺のターン！] [3] [3]
+
+[153634] Send Guilder Info (    comp) : [175] [夢鯖前線基地] [3] [3]
+
+[153634] Send Guilder Info (    comp) : [176] [ｼﾒｱﾝﾀﾎﾇ・ｳｷｳ] [8] [8]
+
+[153634] Send Guilder Info (    comp) : [177] [ｶｰｿ・ｷ] [1] [1]
+
+[153635] Send Guilder Info (    comp) : [178] [しろたんの国] [7] [7]
+
+[153635] Send Guilder Info (    comp) : [179] [MoneyKingdom] [1] [1]
+
+[153635] Send Guilder Info (    comp) : [180] [飛翔界] [1] [1]
+
+[153635]  Try CONNECT to ACCOUNT DB : 赤が再現する , 192.168.1.184 , idx 0
+
+[153635]  isReady = 3 
+
+[153635]  Let Start World Server...............!! 
+
+[153635] Connected Server's IP Address is [192.168.1.184] 
+
+
+[153635]  This user is not game server
+
+[153727] Connected Server's IP Address is [127.0.0.1] 
+
+
+[154245] ===========>>>>>>>>>>		Dis User : 4 [read byte = 0]
+
+[154245] GAME SERVER QUIT [CS_SERVER]!!
+
+[154245] (CS_SERVER)4 is exit
+
+

@@ -1,0 +1,42 @@
+//========================================================================================================
+Application Begin Time          2026/12/ 6 15: 7: 8
+Exception Handler Activate Time 2026/12/ 6 16:49:43
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  004ADED4 01:000ACED4 C:\RED STONE\540_SERVER_JPN\RSS_Agent\GameServerD.exe
+
+Registers:
+EAX:00000001
+EBX:3B3AD1D8
+ECX:00000000
+EDX:159D5044
+ESI:3E3E7300
+EDI:3E3EFA94
+CS:EIP:0023:004ADED4
+SS:ESP:002B:3E3E72FC  EBP:3E3EFAA0
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010246
+
+Call stack:
+Address   Frame
+004ADED4  3E3EFAA0  cField_OC::operateSpecialChat+784
+00408928  3E3EFDA4  ILT+0(?getMoveSpeedcACTORQAEHXZ)+7923
+004817F4  3E3EFE2C  cFIELD::operateStoredPacket+D14
+00757FA5  3E3EFE90  cGAME::updateGame+1B5
+00757237  3E3EFEE8  cGAME::update+37
+0045A877  3E3EFF3C  GameUpdateThread+37
+0082DCD7  3E3EFF74  _threadstart+A7
+761E5D49  3E3EFF84  BaseThreadInitThunk+19
+7778C88B  3E3EFFDC  RtlInitializeExceptionChain+6B
+7778C811  3E3EFFEC  RtlGetAppContainerNamedObjectPath+231
+
+//========================================================================================================
+Application Begin Time          2026/12/ 6 16:52: 5
+Exception Handler Activate Time 2026/12/ 6 17:11:39
+
+Exception code: C0000005 ACCESS_VIOLATION
+//========================================================================================================
+Application Begin Time          2026/12/ 6 17:18:29
+Exception Handler Activate Time 2026/12/ 6 20:54:11
+
+Exception code: C0000005 ACCESS_VIOLATION

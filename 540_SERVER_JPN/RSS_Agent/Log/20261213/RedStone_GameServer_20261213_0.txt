@@ -1,0 +1,3166 @@
+[153612] Open addr  [0] = 172.18.208.1
+
+
+[153612] Open addr  [1] = 192.168.1.184
+
+
+[153612] START WorkerThread[1] ...
+
+[153612] START WorkerThread[0] ...
+
+[153612] START WorkerThread[2] ...
+
+[153612] START WorkerThread[4] ...
+
+[153612] START WorkerThread[5] ...
+
+[153612] START WorkerThread[3] ...
+
+[153612] START AcceptLoop ...
+
+[153612] START AcceptLoop ...
+
+[153614] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153614] [type01] map count = 581 
+
+
+[153614] START AdditionThread ...
+
+[153614] Send Ip = 172.18.208.1
+
+[153614] Send Ip = 192.168.1.184
+
+[153614] START BCControlThread ...
+
+[153614] START WorldCtlThread ...
+
+[153614] 
+ Start Game Server ... day : 20261213 - time : 153614 
+
+
+[153614]  Request the list of provision ranking
+
+[153614]  Received provision ranking
+
+[153621] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153632] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153638] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153644] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153649] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153655] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153701] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153707] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153713] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153720] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153726] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153731] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153737] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153743] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153748] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153754] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153759] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153805] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153811] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153815] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153821] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153828] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153835] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153841] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153845] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153850] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153856] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153902] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153907] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153914] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153920] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153927] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153937] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153944] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153953] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[153959] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154005] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154010] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154016] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154022] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154028] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154034] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154040] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154046] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154051] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154057] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154104] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154112] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154121] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154131] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154141] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154147] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154154] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154200] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154206] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154212] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154217] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154224] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154230] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154236] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154241] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154247] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154253] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154259] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154305] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154310] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154316] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154320] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154326] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154331] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154336] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154341] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154348] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154356] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154401] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154407] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154412] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154417] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154422] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154428] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154434] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154439] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154445] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154451] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154456] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154502] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154510] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154516] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154520] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154527] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154532] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154537] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154542] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154546] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154551] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154557] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154602] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154609] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154618] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154624] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154629] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154635] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154640] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154646] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154652] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154658] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154708] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154718] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154728] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154738] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154748] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154758] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154808] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154818] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154828] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154838] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154848] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154858] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154908] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154918] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154929] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154935] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154940] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154945] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154951] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[154957] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155002] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155008] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155014] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155019] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155025] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155031] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155037] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155043] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155050] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155058] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155107] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155113] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155119] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155125] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155130] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155134] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155140] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155147] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155154] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155201] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155207] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155214] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155218] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155224] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155229] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155239] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155249] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155255] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155303] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155313] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155321] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155327] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155332] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155338] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155348] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155354] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155400] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155406] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155411] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155418] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155425] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155430] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155436] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155441] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155448] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155453] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155459] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155504] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155511] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155517] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155523] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155529] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155534] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155539] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155545] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155551] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155601] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155613] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155621] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155626] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155632] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155638] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155644] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155650] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155656] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155702] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155709] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155715] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155721] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155726] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155733] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155738] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155744] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155749] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155756] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155803] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155810] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155816] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155824] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155831] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155837] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155844] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155849] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155855] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155901] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155908] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155914] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155919] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155926] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155932] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155938] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155944] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155950] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[155956] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160002] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160008] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160014] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160020] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160026] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160032] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160038] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160044] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160049] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160055] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160101] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160107] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160113] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160119] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160125] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160131] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160137] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160143] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160148] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160155] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160200] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160206] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160212] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160218] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160224] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160230] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160236] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160242] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160248] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160253] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160259] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160305] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160311] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160317] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160323] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160330] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160336] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160342] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160347] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160354] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160359] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160406] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160412] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160418] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160424] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160430] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160436] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160442] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160448] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160454] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160459] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160505] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160511] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160517] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160523] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160529] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160536] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160541] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160548] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160554] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160600] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160614] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160624] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160633] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160642] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160649] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160658] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160707] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160716] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160723] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160733] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160743] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160750] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160756] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160802] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160808] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160814] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160820] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160826] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160832] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160838] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160844] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160853] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160901] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160908] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160913] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160920] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160928] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160935] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160943] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160952] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[160959] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161005] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161011] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161017] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161023] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161030] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161036] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161042] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161048] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161054] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161100] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161106] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161112] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161118] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161124] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161130] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161136] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161142] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161148] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161154] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161200] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161206] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161212] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161219] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161224] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161231] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161237] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161243] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161249] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161255] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161300] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161306] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161311] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161317] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161322] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161328] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161334] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161340] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161346] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161353] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161358] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161403] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161409] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161416] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161422] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161429] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161436] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161443] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161449] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161454] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161500] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161506] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161512] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161518] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161525] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161533] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161538] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161544] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161550] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161556] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161603] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161608] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161615] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161621] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161626] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161633] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161639] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161644] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161652] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161659] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161705] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161711] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161718] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161724] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161729] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161736] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161742] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161749] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161756] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161807] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161817] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161826] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161837] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161846] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161856] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161906] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161916] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161923] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161928] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161932] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161938] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161943] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[161951] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162001] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162007] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162014] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162020] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162027] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162033] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162043] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162052] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162058] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162106] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162112] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162118] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162124] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162129] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162135] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162143] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162149] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162155] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162201] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162207] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162213] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162219] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162224] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162230] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162236] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162242] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162248] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162254] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162300] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162306] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162312] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162318] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162323] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162329] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162336] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162341] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162348] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162353] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162359] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162405] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162411] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162417] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162423] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162429] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162435] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162441] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162446] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162452] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162458] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162505] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162510] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162516] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162522] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162529] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162535] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162541] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162551] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162557] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162612] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162618] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162625] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162631] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162637] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162642] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162648] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162654] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162700] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162709] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162716] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162722] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162731] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162740] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162746] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162752] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162757] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162804] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162813] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162820] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162827] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162833] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162839] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162847] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162856] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162904] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162910] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162919] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162925] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162931] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162937] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162945] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162951] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[162956] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163002] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163008] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163013] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163019] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163025] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163031] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163037] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163043] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163049] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163056] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163102] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163108] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163114] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163120] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163126] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163132] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163138] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163144] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163150] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163157] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163203] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163209] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163214] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163220] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163226] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163233] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163238] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163244] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163250] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163256] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163302] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163308] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163314] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163320] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163326] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163332] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163338] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163344] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163349] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163355] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163401] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163407] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163413] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163419] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163426] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163433] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163439] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163445] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163451] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163457] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163503] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163509] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163515] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163521] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163527] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163533] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163539] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163545] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163551] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163557] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163603] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163609] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163615] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163621] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163633] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163639] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163645] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163650] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163657] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163703] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163709] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163715] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163721] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163727] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163733] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163739] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163745] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163752] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163758] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163804] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163810] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163816] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163822] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163829] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163835] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163841] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163848] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163854] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163900] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163906] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163912] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163918] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163930] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163936] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163942] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163948] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163954] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[163959] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164006] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164011] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164017] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164023] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164029] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164035] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164040] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164046] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164053] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164059] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164105] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164111] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164118] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164125] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164132] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164138] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164144] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164152] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164159] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164207] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164214] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164220] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164227] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164236] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164243] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164249] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164256] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164305] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164315] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164324] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164333] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164342] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164351] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164400] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164409] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164419] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164428] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164437] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164447] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164456] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164505] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164514] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164523] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164532] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164541] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164551] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164600] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164609] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164618] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164637] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164646] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164655] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164705] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164714] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164723] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164730] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164735] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164740] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164744] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164753] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164801] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164806] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164812] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164818] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164823] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164833] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164839] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164844] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164849] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164854] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164858] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164904] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164914] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164933] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164944] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164948] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[164954] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165001] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165007] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165012] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165019] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165025] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165031] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165037] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165042] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165048] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165056] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165103] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165110] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165116] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165122] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165128] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165134] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165140] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165146] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165152] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165158] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165204] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165212] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165221] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165229] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165238] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165246] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165255] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165303] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165311] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165319] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165327] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165335] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165344] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165352] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165400] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165408] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165416] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165425] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165433] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165441] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165449] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165458] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165506] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165515] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165523] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165532] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165540] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165549] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165557] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165605] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165613] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165621] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165628] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165636] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165643] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165650] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165658] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165705] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165712] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165720] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165727] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165735] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165742] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165750] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165757] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165804] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165812] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165819] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165827] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165834] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165841] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165849] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165856] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165904] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165911] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165918] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165926] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165933] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165942] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165951] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[165959] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170006] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170014] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170021] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170029] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170036] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170044] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170051] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170058] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170105] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170112] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170122] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170131] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170139] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170148] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170158] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170207] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170217] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170226] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170235] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170244] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170253] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170302] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170311] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170321] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170330] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170337] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170346] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170354] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170402] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170410] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170419] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170427] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170436] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170445] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170454] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170503] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170511] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170519] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170529] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170539] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170548] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170556] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170605] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170615] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170624] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170633] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170643] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170653] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170701] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170709] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170718] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170726] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170735] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170743] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170752] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170801] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170809] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170817] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170826] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170834] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170843] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170851] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170900] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170908] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170917] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170925] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170934] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170943] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170951] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[170959] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171008] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171017] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171025] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171033] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171042] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171051] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171059] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171108] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171116] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171125] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171133] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171142] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171150] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171159] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171208] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171216] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171225] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171233] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171242] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171250] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171259] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171307] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171316] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171324] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171333] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171341] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171350] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171358] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171407] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171416] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171424] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171432] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171441] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171449] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171458] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171506] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171515] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171523] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171532] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171540] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171549] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171557] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171606] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171614] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171623] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171632] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171640] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171649] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171658] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171706] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171715] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171724] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171733] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171741] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171750] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171758] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171807] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171815] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171824] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171832] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171841] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171850] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171859] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171907] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171916] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171933] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171941] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171950] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[171958] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172007] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172016] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172024] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172033] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172042] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172050] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172059] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172107] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172116] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172124] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172133] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172141] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172150] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172158] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172207] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172216] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172224] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172233] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172242] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172250] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172259] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172307] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172316] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172324] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172333] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172341] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172350] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172358] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172407] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172415] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172424] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172432] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172441] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172449] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172458] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172507] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172515] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172523] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172532] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172541] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172550] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172558] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172616] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172624] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172633] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172642] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172650] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172659] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172707] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172716] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172725] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172733] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172741] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172750] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172759] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172807] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172816] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172824] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172833] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172841] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172850] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172858] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172907] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172915] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172933] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172941] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172949] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[172958] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173007] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173015] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173024] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173031] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173040] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173047] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173055] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173102] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173109] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173118] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173126] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173134] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173142] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173150] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173158] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173206] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173214] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173223] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173231] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173239] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173247] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173255] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173303] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173311] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173319] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173328] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173336] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173344] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173352] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173401] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173409] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173417] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173425] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173433] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173441] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173449] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173457] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173505] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173513] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173522] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173530] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173538] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173546] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173554] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173602] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173611] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173619] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173635] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173643] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173651] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173700] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173708] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173716] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173724] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173732] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173740] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173748] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173756] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173804] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173811] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173819] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173827] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173835] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173843] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173851] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173900] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173908] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[173916] ERROR : connect [56621,192.168.1.184] Error 10061
+
+

@@ -1,0 +1,1757 @@
+[010309] Open addr  [0] = 192.168.1.184
+
+
+[010309] START WorkerThread[0] ...
+
+[010309] START WorkerThread[2] ...
+
+[010309] START WorkerThread[1] ...
+
+[010309] START AcceptLoop ...
+
+[010309] BCTHREAD START : [127.0.0.1] [56621]
+
+[010309] [type01] map count = 581 
+
+
+[010309] START BCControlThread ...
+
+[010309] Send Ip = 192.168.1.184
+
+[010309] START WorldCtlThread ...
+
+[010309] 
+ Start Game Server ... day : 20261206 - time : 10309 
+
+
+[010309] START AdditionThread ...
+
+[010309]  Request the list of provision ranking
+
+[010309]  Received provision ranking
+
+[010319] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010319] BC SOCKET is disconnected!
+
+[010319] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010326] RECONNECT : [127.0.0.1] [56621]
+
+[010332] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010332] BC SOCKET is disconnected!
+
+[010332] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010339] RECONNECT : [127.0.0.1] [56621]
+
+[010346] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010346] BC SOCKET is disconnected!
+
+[010346] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010352] RECONNECT : [127.0.0.1] [56621]
+
+[010359] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010359] BC SOCKET is disconnected!
+
+[010359] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010405] RECONNECT : [127.0.0.1] [56621]
+
+[010411] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010411] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010411] BC SOCKET is disconnected!
+
+[010417] RECONNECT : [127.0.0.1] [56621]
+
+[010424] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010424] BC SOCKET is disconnected!
+
+[010424] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010429] RECONNECT : [127.0.0.1] [56621]
+
+[010434] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010434] BC SOCKET is disconnected!
+
+[010434] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010440] RECONNECT : [127.0.0.1] [56621]
+
+[010445] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010445] BC SOCKET is disconnected!
+
+[010445] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010451] RECONNECT : [127.0.0.1] [56621]
+
+[010457] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010457] BC SOCKET is disconnected!
+
+[010457] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010502] RECONNECT : [127.0.0.1] [56621]
+
+[010507] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010507] BC SOCKET is disconnected!
+
+[010507] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010513] RECONNECT : [127.0.0.1] [56621]
+
+[010519] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010519] BC SOCKET is disconnected!
+
+[010519] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010525] RECONNECT : [127.0.0.1] [56621]
+
+[010530] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010530] BC SOCKET is disconnected!
+
+[010530] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010535] RECONNECT : [127.0.0.1] [56621]
+
+[010541] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010541] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010541] BC SOCKET is disconnected!
+
+[010547] RECONNECT : [127.0.0.1] [56621]
+
+[010552] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010553] BC SOCKET is disconnected!
+
+[010553] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010558] RECONNECT : [127.0.0.1] [56621]
+
+[010604] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 7011) ,ERROR 10054
+
+[010604] BC SOCKET is disconnected!
+
+[010604] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[010610] RECONNECT : [127.0.0.1] [56621]
+
+[010621] Open addr  [0] = 192.168.1.184
+
+
+[010621] START WorkerThread[0] ...
+
+[010621] START WorkerThread[1] ...
+
+[010621] START WorkerThread[2] ...
+
+[010621] START AcceptLoop ...
+
+[010623] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010623] [type01] map count = 581 
+
+
+[010623] Send Ip = 192.168.1.184
+
+[010623] START AdditionThread ...
+
+[010623] 
+ Start Game Server ... day : 20261206 - time : 10623 
+
+
+[010623] START WorldCtlThread ...
+
+[010623] START BCControlThread ...
+
+[010623]  Request the list of provision ranking
+
+[010623]  Received provision ranking
+
+[010633] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010641] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010649] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010658] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010706] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010714] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010722] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010730] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010738] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010746] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010753] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010802] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010809] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010818] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010827] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010837] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010847] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010857] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010906] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010915] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010933] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010941] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010950] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[010959] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011007] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011016] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011025] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011035] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011045] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011054] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011104] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011114] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011124] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011133] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011143] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011153] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011203] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011212] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011222] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011232] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011242] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011250] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011300] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011309] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011318] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011327] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011337] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011345] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011353] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011401] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011410] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011418] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011425] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011434] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011441] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011449] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011457] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011506] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011514] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011522] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011530] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011538] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011547] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011555] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011603] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011611] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011619] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011635] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011643] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011651] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011659] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011707] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011715] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011723] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011731] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011740] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011748] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011756] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011803] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011811] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011820] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011829] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011837] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011846] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011855] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011903] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011911] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011919] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011927] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011935] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011943] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[011951] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012000] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012008] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012016] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012023] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012031] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012038] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012045] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012053] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012100] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012107] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012115] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012122] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012129] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012136] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012144] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012151] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012158] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012206] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012213] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012221] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012229] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012236] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012243] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012250] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012258] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012305] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012313] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012320] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012327] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012335] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012343] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012352] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012401] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012410] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012418] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012426] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012434] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012443] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012452] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012500] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012508] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012517] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012525] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012533] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012542] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012550] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012559] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012615] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012623] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012632] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012639] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012647] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012656] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012705] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012713] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[012721] RECONNECT : [192.168.1.184] [56621]
+
+[013418] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 1000) ,ERROR 10054
+
+[013418] BC SOCKET is disconnected!
+
+[013418] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[013427] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013436] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013446] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013456] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013506] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013515] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013523] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013532] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013540] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013548] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013556] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013604] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013612] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013620] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013636] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013644] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013651] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013659] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013706] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013714] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013722] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013729] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013737] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013745] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013752] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013800] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013807] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013815] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013823] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013830] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013838] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013847] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013855] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013903] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013910] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013918] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013926] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013933] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013941] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013949] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[013957] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014005] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014013] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014021] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014029] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014037] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014046] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014054] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014102] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014110] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014118] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014126] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014135] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014143] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014150] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014158] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014206] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014214] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014223] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014231] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014239] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014247] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014253] RECONNECT : [192.168.1.184] [56621]
+
+[014441] ERROR ReallySend :[BC SERVER]  size 6, type 1000(LT 1000) ,ERROR 10054
+
+[014441] BC SOCKET is disconnected!
+
+[014441] ------------------QUIT SOCKET THREAD ---------------------
+
+
+[014448] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014457] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014505] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014513] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014521] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014529] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014537] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014545] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014553] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014600] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014614] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014621] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014628] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014636] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014644] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014652] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014659] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014708] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014716] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014723] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014731] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014739] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014746] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014753] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014800] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014807] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014815] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014822] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014830] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014837] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014844] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014852] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014900] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014908] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014915] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014931] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014939] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014947] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[014955] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015003] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015011] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015019] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015027] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015035] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015042] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015050] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015058] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015105] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015113] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015121] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015130] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015139] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015146] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015155] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015203] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015212] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015220] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015228] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015236] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015244] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015252] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015300] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015308] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015316] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015325] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015333] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015342] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015351] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015359] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015408] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015417] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015425] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015434] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015442] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015451] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015500] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015508] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015516] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015525] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015533] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015540] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015549] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015557] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015605] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015612] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015620] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015628] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015636] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015644] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015652] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015701] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015709] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015717] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015725] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015734] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015742] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015750] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015759] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015807] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015815] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015823] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015831] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015839] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015847] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015855] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015903] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015912] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015919] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015927] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015935] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015943] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015950] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[015958] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020006] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020014] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020023] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020030] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020038] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020046] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020053] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020101] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020109] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020117] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020125] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020133] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020141] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020150] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020158] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020206] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020213] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020222] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020229] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020239] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020249] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020300] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020308] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020318] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020327] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020335] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020344] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020352] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020401] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020411] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020420] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020430] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020440] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020450] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020459] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020509] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020519] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020529] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020539] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020549] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020558] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020617] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020636] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020647] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020657] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020706] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020717] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020726] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020736] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020746] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020756] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020806] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020816] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020827] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020836] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020846] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020857] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020907] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020917] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020927] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020937] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020947] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[020957] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021007] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021017] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021027] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021037] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021047] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021057] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021107] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021117] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021127] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021137] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021147] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021157] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021208] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021218] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021227] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021238] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021248] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021258] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021308] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021318] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021327] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021337] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021348] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021355] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021405] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021414] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021422] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021431] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021439] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021447] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021455] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021503] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021512] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021520] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021528] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021537] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021547] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021557] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021607] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021617] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021627] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021636] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021646] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021656] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021706] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021715] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021725] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021735] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021745] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021755] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021805] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021815] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021824] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021833] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021844] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021854] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021904] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021914] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021924] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021932] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021940] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021949] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[021958] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022006] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022015] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022024] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022033] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022042] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022051] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022100] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022109] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022117] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022125] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022134] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022143] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022151] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022159] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022207] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022217] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022226] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022236] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022246] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022256] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022306] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022315] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022324] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022334] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022343] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022351] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022400] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022408] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022417] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022426] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022435] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022444] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022453] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022502] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022511] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022520] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022529] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022538] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022547] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022556] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022605] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022614] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022623] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022632] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022641] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022650] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022659] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022708] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022717] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022726] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022735] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022744] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022753] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022800] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022810] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022818] ERROR : connect [56621,192.168.1.184] Error 10061
+
+
+[022827] ERROR : connect [56621,192.168.1.184] Error 10061
+
+

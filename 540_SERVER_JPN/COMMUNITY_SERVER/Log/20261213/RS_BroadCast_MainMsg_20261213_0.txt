@@ -1,0 +1,14 @@
+Open addr  = 172.18.208.1
+
+ERROR : connect [53621,127.0.0.1] Error 10061
+
+------------------QUIT SOCKET THREAD ---------------------
+
+ERROR : connect [53621,127.0.0.1] Error 10061
+
+------------------QUIT SOCKET THREAD ---------------------
+
+Open addr  = 172.18.208.1
+
+Open addr  = 172.18.208.1
+

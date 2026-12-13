@@ -1,0 +1,155 @@
+[214941] DB Connect ip[127.0.0.1] id[redmaster] source[REDSTONE_AVATAR_SOURCE]
+
+[214943] 
+  
+ Error: -2147467259 
+ Msg: Niet nader omschreven fout 
+ Description: Cannot open database "REDSTONE_AVATAR_SOURCE" requested by the login. The login failed. Line: 413  File d:\red stone\japan_110322_0.0538_1220_new_20110915\common\common\cado_base.cpp Microsoft OLE DB Provider for SQL Server 
+
+
+[214945] AVATAR DB Connect Error !!
+
+
+[214945] Error InitSocket 
+
+
+[220340] DB Connect ip[127.0.0.1] id[redmaster] source[REDSTONE_AVATAR_SOURCE]
+
+[220341] Start    Make DB Index.....
+
+[220342] End  Make DB Index.  ListCount 14205, 0.111 Sec
+
+[220342] Start    Get Event Infomation .....
+
+[220345] End    Get Event Infomation 3.603 Sec
+
+[220346] Log Server [127.0.0.1] [59641]
+
+[220346] START WorkerThread[0] ...
+
+[220346] START WorkerThread[3] ...
+
+[220346] START WorkerThread[2] ...
+
+[220346] START WorkerThread[5] ...
+
+[220346] START WorkerThread[6] ...
+
+[220346] START WorkerThread[1] ...
+
+[220346] START WorkerThread[8] ...
+
+[220346] START WorkerThread[11] ...
+
+[220346] START WorkerThread[7] ...
+
+[220346] START WorkerThread[13] ...
+
+[220346] START WorkerThread[14] ...
+
+[220346] START WorkerThread[4] ...
+
+[220346] START WorkerThread[12] ...
+
+[220346] START Event Manager Thread ...
+
+[220346] START WorkerThread[15] ...
+
+[220346] START WorkerThread[9] ...
+
+[220346] START AdditionThread ...
+
+[220346] START WorkerThread[10] ...
+
+[220347] Wait for begin all worker thread
+
+[220347] Start Avatar DB Cache Server ... day : 20261205 - time : 220347 
+
+
+[220528] m_awGuildSkill - GUILD LIST : GUILD [174]
+
+[220909] ()0 is exit!!
+
+
+[220916] m_awGuildSkill - GUILD LIST : GUILD [174]
+
+[220917] ()1 is exit!!
+
+
+[232923] DB Connect ip[127.0.0.1] id[redmaster] source[REDSTONE_AVATAR_SOURCE]
+
+[232925] Start    Make DB Index.....
+
+[232925] End  Make DB Index.  ListCount 14205, 0.312 Sec
+
+[232925] Start    Get Event Infomation .....
+
+[232930] End    Get Event Infomation 4.398 Sec
+
+[232932] Log Server [127.0.0.1] [59641]
+
+[232932] START WorkerThread[1] ...
+
+[232932] START WorkerThread[2] ...
+
+[232932] START WorkerThread[3] ...
+
+[232932] START WorkerThread[4] ...
+
+[232932] START Event Manager Thread ...
+
+[232932] START WorkerThread[6] ...
+
+[232932] START WorkerThread[7] ...
+
+[232932] START WorkerThread[8] ...
+
+[232932] START WorkerThread[9] ...
+
+[232932] START WorkerThread[0] ...
+
+[232932] START WorkerThread[10] ...
+
+[232932] START WorkerThread[11] ...
+
+[232932] START WorkerThread[12] ...
+
+[232932] START WorkerThread[13] ...
+
+[232932] START WorkerThread[14] ...
+
+[232932] START WorkerThread[15] ...
+
+[232932] START WorkerThread[5] ...
+
+[232932] START AdditionThread ...
+
+[232933] Wait for begin all worker thread
+
+[232933] Start Avatar DB Cache Server ... day : 20261205 - time : 232933 
+
+
+[233056] m_awGuildSkill - GUILD LIST : GUILD [174]
+
+[000328] ()1 is exit!!
+
+
+[000934] ()1 is exit!!
+
+
+[010309]  Provision Rank = 0
+
+[010613] ()1 is exit!!
+
+
+[010623]  Provision Rank = 0
+
+[013415] ()2 is exit!!
+
+
+[014440] ()2 is exit!!
+
+
+[022836] ()0 is exit!!
+
+

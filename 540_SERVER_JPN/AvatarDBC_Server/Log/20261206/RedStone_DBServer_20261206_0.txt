@@ -1,0 +1,164 @@
+[105823] DB Connect ip[127.0.0.1] id[redmaster] source[REDSTONE_AVATAR_SOURCE]
+
+[105824] Start    Make DB Index.....
+
+[105824] End  Make DB Index.  ListCount 14205, 0.223 Sec
+
+[105824] Start    Get Event Infomation .....
+
+[105828] End    Get Event Infomation 3.486 Sec
+
+[105828] Log Server [127.0.0.1] [59641]
+
+[105828] START WorkerThread[0] ...
+
+[105828] START WorkerThread[1] ...
+
+[105828] START WorkerThread[7] ...
+
+[105828] START WorkerThread[12] ...
+
+[105828] START WorkerThread[3] ...
+
+[105828] START WorkerThread[9] ...
+
+[105828] START WorkerThread[14] ...
+
+[105828] START WorkerThread[5] ...
+
+[105828] START WorkerThread[2] ...
+
+[105828] START WorkerThread[11] ...
+
+[105828] START WorkerThread[6] ...
+
+[105828] START WorkerThread[4] ...
+
+[105828] START AdditionThread ...
+
+[105828] START WorkerThread[13] ...
+
+[105828] START WorkerThread[15] ...
+
+[105828] START WorkerThread[10] ...
+
+[105828] START Event Manager Thread ...
+
+[105828] START WorkerThread[8] ...
+
+[105829] Wait for begin all worker thread
+
+[105829] Start Avatar DB Cache Server ... day : 20261206 - time : 105829 
+
+
+[105832] ()0 is exit!!
+
+
+[105904] m_awGuildSkill - GUILD LIST : GUILD [174]
+
+[110211] ()1 is exit!!
+
+
+[110433] ()1 is exit!!
+
+
+[111135] ()1 is exit!!
+
+
+[112908] ()1 is exit!!
+
+
+[114819] ()1 is exit!!
+
+
+[120202]  Provision Rank = 0
+
+[120804] ()2 is exit!!
+
+
+[121533] ()2 is exit!!
+
+
+[122453] ()2 is exit!!
+
+
+[122711] getBlankPos Succ: 0.000
+
+[122711] try to make avatar : [predict] [Predict] [0]
+
+[122711] add [250057] [predict] ,[Predict], max count 14206
+
+[122711]  ADD DBINDEX : [250057] [Predict] [predict] [0],ret 14205
+
+[122711] FINISH dLDMSG_CREATEAVATAR  0.017 sec..
+[123528] cADO_BASE::GetConnection() -> return NULL 
+
+
+[124323] predict GetCarrotCountTime = 0.303 [count 0]
+
+[130947] predict GetCarrotCountTime = 0.007 [count 0]
+
+[131127] ()1 is exit!!
+
+
+[131239]  Provision Rank = 0
+
+[131533] ()1 is exit!!
+
+
+[131711]  Provision Rank = 0
+
+[132759] predict GetCarrotCountTime = 0.267 [count 0]
+
+[134038] predict GetCarrotCountTime = 0.306 [count 0]
+
+[134055] cADO_BASE::GetConnection() -> return NULL 
+
+
+[134118] ()1 is exit!!
+
+
+[150714]  Provision Rank = 0
+
+[152916] predict GetCarrotCountTime = 0.582 [count 0]
+
+[165016] ()1 is exit!!
+
+
+[165121] getBlankPos Succ: 0.000
+
+[165122] try to make avatar : [predict] [Predict] [1]
+
+[165122] FINISH dLDMSG_CREATEAVATAR  0.717 sec..
+[165130] getBlankPos Succ: 0.000
+
+[165130] try to make avatar : [predict] [Tamer] [1]
+
+[165130] FINISH dLDMSG_CREATEAVATAR  0.004 sec..
+[165132] getBlankPos Succ: 0.000
+
+[165132] try to make avatar : [predict] [Tamer1] [1]
+
+[165132] add [250058] [predict] ,[Tamer1], max count 14207
+
+[165132]  ADD DBINDEX : [250058] [Tamer1] [predict] [1],ret 14206
+
+[165132] FINISH dLDMSG_CREATEAVATAR  0.041 sec..
+[165212]  Provision Rank = 0
+
+[171136] ()0 is exit!!
+
+
+[171146] ()1 is exit!!
+
+
+[171803] m_awGuildSkill - GUILD LIST : GUILD [174]
+
+[171857]  Provision Rank = 0
+
+[205407] ()1 is exit!!
+
+
+[205416] ()0 is exit!!
+
+

@@ -1,0 +1,6 @@
+AVATARDBCINFO = 127.0.0.1;
+WORLDINFO = 127.0.0.1;
+OPENFORLOCAL = 1;
+isWriteUserConnectionInfo = 0;
+END;
+

@@ -1,0 +1,151 @@
+[213359] Open addr  [0] = 172.31.88.7
+
+[213359] START WorkerThread[0] ...
+[213359] Open addr  [1] = 192.168.0.100
+
+[213359] START WorkerThread[2] ...
+[213359] START WorkerThread[1] ...
+[213359] START WorkerThread[3] ...
+[213359] START AcceptLoop ...
+[213359] START WorkerThread[5] ...
+[213359] START AcceptLoop ...
+[213359] START WorkerThread[4] ...
+[213400] ERROR : connect [53621,192.168.0.100] Error 10061
+
+[213400] Fail Connect World !!
+
+[213402] Error InitSocket 
+
+[213825] Open addr  [0] = 172.31.88.7
+
+
+[213825] START WorkerThread[0] ...
+
+[213825] Open addr  [1] = 192.168.0.100
+
+
+[213825] START WorkerThread[1] ...
+
+[213825] START WorkerThread[2] ...
+
+[213826] START WorkerThread[3] ...
+
+[213826] START WorkerThread[4] ...
+
+[213826] START WorkerThread[5] ...
+
+[213826] START AcceptLoop ...
+
+[213826] START AcceptLoop ...
+
+[213827] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213827] START AdditionThread ...
+
+[213827] START BCControlThread ...
+
+[213827] START WorldCtlThread ...
+
+[213827] [type01] map count = 583 
+
+
+[213827]  Request the list of provision ranking
+
+[213827] Send Ip = 172.31.88.7
+
+[213827] Send Ip = 192.168.0.100
+
+[213827] 
+ Start Game Server ... day : 20120114 - time : 213827 
+
+
+[213827]  Received provision ranking
+
+[213837] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213839] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213840] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213842] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213843] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213845] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213846] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213848] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213849] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213851] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213852] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213854] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213855] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213857] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213858] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213900] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213901] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213903] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213904] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213906] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213908] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213909] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213911] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213912] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213914] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213915] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213917] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213918] ERROR : connect [56621,192.168.0.100] Error 10061
+
+
+[213920] ERROR : connect [56621,192.168.0.100] Error 10061
+
+

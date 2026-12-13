@@ -1,0 +1,40 @@
+//========================================================================================================
+Application Begin Time 2026/12/ 6  1:12:24
+Current Time           2026/12/ 6  1:12:36
+
+[version 0.0540] [date:Fri Feb 25 17:56:03 2011] [rev:1216]
+************* Application Started at [01:12:24] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+»£Ω∫∆Æ ø¨∞· ø°∑Ø!!
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+can not find item 'ÉhÉäÉÖÅ[ÇÃì˙ãLí†' in [quest 313 é∏ÁHÇµÇΩê∂ë‘äwé“]
+LoadData - g_am.close
+Error in cANM::Load - 'data/interface/game/magic_carpet06.sad' file not found
+LoadData - g_sm.init
+LoadData - g_titleManager.init
+LoadData - g_guildManager.init
+LoadData - g_itemCountWindow.init
+LoadData - g_hero.reset
+remain static memory 92.074 mb
+** Frame skip. start!! engaged fps are 62 **
+error in cSOCKET::send - The socket is not connected. 
+error in cSOCKET::send - The socket is not connected. 
+winsock closed
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+
+************* Application Closed  at [01:12:36] ************* 
+
+//========================================================================================================

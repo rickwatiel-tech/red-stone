@@ -1,0 +1,5 @@
+17:11.11.28 14.45.48
+[11년 11월 28일 14시 45분 48초] [000] [portea/AutoC] hacking CG_WARP_TO_NEAR_VILLAGE [2147483647>3264]
+[11년 11월 28일 14시 50분 50초] [000] [portea/AutoC] hacking CG_WARP_TO_NEAR_VILLAGE [27]
+[11년 11월 28일 14시 55분 11초] [000] [portea/AutoC] hacking CG_WARP_TO_NEAR_VILLAGE [477]
+[11년 11월 28일 14시 58분 31초] [000] [portea/AutoC] hacking CG_WARP_TO_NEAR_VILLAGE [2577]

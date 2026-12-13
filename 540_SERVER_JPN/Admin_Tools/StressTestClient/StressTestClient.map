@@ -1,0 +1,1652 @@
+ StressTestClient
+
+ Timestamp is 4f1416be (Mon Jan 16 20:23:26 2012)
+
+ Preferred load address is 00400000
+
+ Start         Length     Name                   Class
+ 0001:00000000 0001c042H .text                   CODE
+ 0001:0001c050 00001714H .text$x                 CODE
+ 0001:0001d764 0001000cH .textbss                CODE
+ 0002:00000000 0000566eH .rdata                  DATA
+ 0002:00005670 00000bdaH .xdata$x                DATA
+ 0002:0000624a 00000000H .edata                  DATA
+ 0003:00000000 00000104H .CRT$XCA                DATA
+ 0003:00000104 00000104H .CRT$XCL                DATA
+ 0003:00000208 0000011cH .CRT$XCU                DATA
+ 0003:00000324 00000104H .CRT$XCZ                DATA
+ 0003:00000428 00000104H .CRT$XIA                DATA
+ 0003:0000052c 00000104H .CRT$XIZ                DATA
+ 0003:00000630 000002c3H .data                   DATA
+ 0003:000008f8 000076dcH .bss                    DATA
+ 0004:00000000 000000dcH .idata$2                DATA
+ 0004:000000dc 00000014H .idata$3                DATA
+ 0004:000000f0 000006d0H .idata$4                DATA
+ 0004:000007c0 000006d0H .idata$5                DATA
+ 0004:00000e90 00000c8cH .idata$6                DATA
+ 0005:00000000 000002a6H .rsrc$01                DATA
+ 0005:000002b0 00000dc0H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base     Lib:Object
+
+ 0001:00000fa0       ??0cScript@@QAE@XZ         00401fa0 f   cScript.obj
+ 0001:00001010       ??_GcScript@@UAEPAXI@Z     00402010 f i cScript.obj
+ 0001:00001010       ??_EcScript@@UAEPAXI@Z     00402010 f i cScript.obj
+ 0001:00001080       ??_H@YGXPAXIHP6EX0@Z@Z     00402080 f i cScript.obj
+ 0001:000010f0       ??1cScript@@UAE@XZ         004020f0 f   cScript.obj
+ 0001:00001130       ?Read@cScript@@QAEHPAD@Z   00402130 f   cScript.obj
+ 0001:00001280       ?readLine@cScript@@AAEHPAU_iobuf@@@Z 00402280 f   cScript.obj
+ 0001:000013a0       ?parseLine@cScript@@AAEHPADH@Z 004023a0 f   cScript.obj
+ 0001:000017b0       ?getData@cScript@@QAEPADPADH@Z 004027b0 f   cScript.obj
+ 0001:000018b0       ?getDataCount@cScript@@QAEHPAD@Z 004028b0 f   cScript.obj
+ 0001:00001980       ??0cDynamicScript@@QAE@XZ  00402980 f   cScript.obj
+ 0001:000019d0       ??_GcDynamicScript@@UAEPAXI@Z 004029d0 f i cScript.obj
+ 0001:000019d0       ??_EcDynamicScript@@UAEPAXI@Z 004029d0 f i cScript.obj
+ 0001:00001a40       ??1cDynamicScript@@UAE@XZ  00402a40 f   cScript.obj
+ 0001:00001ad0       ?Read@cDynamicScript@@QAEHPADH@Z 00402ad0 f   cScript.obj
+ 0001:00001d30       ??0SCP@@QAE@XZ             00402d30 f i cScript.obj
+ 0001:00001d70       ?readLine@cDynamicScript@@AAEHPAU_iobuf@@@Z 00402d70 f   cScript.obj
+ 0001:00001e90       ?parseLine@cDynamicScript@@AAEHPADH@Z 00402e90 f   cScript.obj
+ 0001:000022b0       ?getData@cDynamicScript@@QAEPADPADH@Z 004032b0 f   cScript.obj
+ 0001:000023b0       ?getDataCount@cDynamicScript@@QAEHPAD@Z 004033b0 f   cScript.obj
+ 0001:00002490       ??0cSOCKET@@QAE@H@Z        00403490 f   cSOCKET.obj
+ 0001:00002590       ??_GcSOCKET@@UAEPAXI@Z     00403590 f i cSOCKET.obj
+ 0001:00002590       ??_EcSOCKET@@UAEPAXI@Z     00403590 f i cSOCKET.obj
+ 0001:00002600       ??1cSOCKET@@UAE@XZ         00403600 f   cSOCKET.obj
+ 0001:000026c0       ?init@cSOCKET@@QAEHHPADG@Z 004036c0 f   cSOCKET.obj
+ 0001:00002d70       ?kill@cSOCKET@@QAEXXZ      00403d70 f   cSOCKET.obj
+ 0001:00002e20       ?SendPacket@cSOCKET@@QAEHPADH@Z 00403e20 f   cSOCKET.obj
+ 0001:000030b0       ?ReallySend@cSOCKET@@QAEXXZ 004040b0 f   cSOCKET.obj
+ 0001:00003300       ?CoreSend@cSOCKET@@QAEHPADH@Z 00404300 f   cSOCKET.obj
+ 0001:000035b0       ??0CCritical@@QAE@PAU_RTL_CRITICAL_SECTION@@@Z 004045b0 f i cSOCKET.obj
+ 0001:00003660       ??1CCritical@@QAE@XZ       00404660 f i cSOCKET.obj
+ 0001:00003700       ?GetRecvPacket@cSOCKET@@QAEHPAD@Z 00404700 f   cSOCKET.obj
+ 0001:00003a90       ??0cPacketBuff2@@QAE@XZ    00404a90 f i cSOCKET.obj
+ 0001:00003b00       ??1cPacketBuff2@@QAE@XZ    00404b00 f i cSOCKET.obj
+ 0001:00003b60       ?SendThread@@YAXPAX@Z      00404b60 f   cSOCKET.obj
+ 0001:00003be0       ?reset@cPacketBuff2@@QAEXXZ 00404be0 f i cSOCKET.obj
+ 0001:00003c60       ?IOThread@@YAXPAX@Z        00404c60 f   cSOCKET.obj
+ 0001:00003fe0       ?getPacket@cPacketBuff2@@QAEHPAXG@Z 00404fe0 f i cSOCKET.obj
+ 0001:00004190       ?addPacket@cPacketBuff2@@QAEHPAXG@Z 00405190 f i cSOCKET.obj
+ 0001:00004310       ?GetSendBufLength@cSOCKET@@QAEHXZ 00405310 f i cSOCKET.obj
+ 0001:00004350       ?GetTime@cSRVUTIL@@SAHXZ   00405350 f   cSRVUTIL.obj
+ 0001:00004410       ?GetUTime@cSRVUTIL@@SAXPATcpUTime@@K@Z 00405410 f   cSRVUTIL.obj
+ 0001:00004870       ?GetNextTime@cSRVUTIL@@SAHXZ 00405870 f   cSRVUTIL.obj
+ 0001:000049f0       ?GetNextTime@cSRVUTIL@@SAHH@Z 004059f0 f   cSRVUTIL.obj
+ 0001:00004b40       ?GetPrevTime@cSRVUTIL@@SAHH@Z 00405b40 f   cSRVUTIL.obj
+ 0001:00004c90       ?GetPrevTime@cSRVUTIL@@SAHXZ 00405c90 f   cSRVUTIL.obj
+ 0001:00004e10       ?GetMin@cSRVUTIL@@SAHXZ    00405e10 f   cSRVUTIL.obj
+ 0001:00004ea0       ?GetHour@cSRVUTIL@@SAHXZ   00405ea0 f   cSRVUTIL.obj
+ 0001:00004f30       ?GetYear@cSRVUTIL@@SAHXZ   00405f30 f   cSRVUTIL.obj
+ 0001:00004fc0       ?GetMonth@cSRVUTIL@@SAHXZ  00405fc0 f   cSRVUTIL.obj
+ 0001:00005050       ?GetDay@cSRVUTIL@@SAHXZ    00406050 f   cSRVUTIL.obj
+ 0001:000050e0       ?GetWeekDay@cSRVUTIL@@SAHXZ 004060e0 f   cSRVUTIL.obj
+ 0001:00005170       ?GetSec@cSRVUTIL@@SAHXZ    00406170 f   cSRVUTIL.obj
+ 0001:00005200       ?GetTimes@cSRVUTIL@@SAHXZ  00406200 f   cSRVUTIL.obj
+ 0001:00005270       ?getTimeToUTime@cSRVUTIL@@SAXPADPATcpUTime@@@Z 00406270 f   cSRVUTIL.obj
+ 0001:000052a0       ?GetMSSQLDBDateNTime@cSRVUTIL@@SAXPAD@Z 004062a0 f   cSRVUTIL.obj
+ 0001:00005380       ?GetMSSQLDBDateNTime@cSRVUTIL@@SAXPADPATcpUTime@@@Z 00406380 f   cSRVUTIL.obj
+ 0001:00005430       ?CalcMin@cSRVUTIL@@SAHHHHPAH0@Z 00406430 f   cSRVUTIL.obj
+ 0001:00005510       ?CalcTermToday@cSRVUTIL@@SAHTcpUTime@@H@Z 00406510 f   cSRVUTIL.obj
+ 0001:00005750       ?CalcTermOfDayToDay@cSRVUTIL@@SAITcpUTime@@0H@Z 00406750 f   cSRVUTIL.obj
+ 0001:000059c0       ?CalcDayOnToday@cSRVUTIL@@SAHHHH@Z 004069c0 f   cSRVUTIL.obj
+ 0001:00005ae0       ?CalcHour@cSRVUTIL@@SAHHHHPAH@Z 00406ae0 f   cSRVUTIL.obj
+ 0001:00005bd0       ?GetWeekDayOfaday@cSRVUTIL@@SAHHHH@Z 00406bd0 f   cSRVUTIL.obj
+ 0001:00005cd0       ?GetHashCode@cSRVUTIL@@SAKPAE@Z 00406cd0 f   cSRVUTIL.obj
+ 0001:00005da0       ?UnicodeToAscii@cSRVUTIL@@SAPBDPBGH@Z 00406da0 f   cSRVUTIL.obj
+ 0001:00005ea0       ?AsciiToUnicode@cSRVUTIL@@SAPBGPBDH@Z 00406ea0 f   cSRVUTIL.obj
+ 0001:00005f80       ?UnicodeToAscii@cSRVUTIL@@SAHPBGPADHH@Z 00406f80 f   cSRVUTIL.obj
+ 0001:00006060       ?AsciiToUnicode@cSRVUTIL@@SAHPADPAGHH@Z 00407060 f   cSRVUTIL.obj
+ 0001:00006150       ?getIPFilterList@cSRVUTIL@@SA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@AAV23@@Z 00407150 f   cSRVUTIL.obj
+ 0001:000063e0       ?getMyIp@cSRVUTIL@@SA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ 004073e0 f   cSRVUTIL.obj
+ 0001:000065f0       ?getMacAddressByAdapter@cSRVUTIL@@SA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V23@@Z 004075f0 f   cSRVUTIL.obj
+ 0001:000066e0       ??0?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAE@ABV?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@1@@Z 004076e0 f i cSRVUTIL.obj
+ 0001:00006750       ??0?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAE@ABV01@@Z 00407750 f i cSRVUTIL.obj
+ 0001:00006800       ??1?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAE@XZ 00407800 f i cSRVUTIL.obj
+ 0001:000068b0       ?size@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QBEIXZ 004078b0 f i cSRVUTIL.obj
+ 0001:00006910       ??A?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAEAAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@I@Z 00407910 f i cSRVUTIL.obj
+ 0001:00006960       ?push_back@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAEXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@@Z 00407960 f i cSRVUTIL.obj
+ 0001:000069c0       ?SetLogFolder@@YAHXZ       004079c0 f i cSRVUTIL.obj
+ 0001:00006a10       ?IsNumberText@@YAHPAD@Z    00407a10 f i cSRVUTIL.obj
+ 0001:00006ab0       ?begin@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAEPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ 00407ab0 f i cSRVUTIL.obj
+ 0001:00006af0       ?begin@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QBEPBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ 00407af0 f i cSRVUTIL.obj
+ 0001:00006b30       ?end@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAEPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ 00407b30 f i cSRVUTIL.obj
+ 0001:00006b70       ?end@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QBEPBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ 00407b70 f i cSRVUTIL.obj
+ 0001:00006bb0       ?insert@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAEPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@PAV32@ABV32@@Z 00407bb0 f i cSRVUTIL.obj
+ 0001:00006c30       ?_Destroy@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@IAEXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@0@Z 00407c30 f i cSRVUTIL.obj
+ 0001:00006ca0       ?_Ucopy@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@IAEPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@PBV32@0PAV32@@Z 00407ca0 f i cSRVUTIL.obj
+ 0001:00006d20       ?allocate@?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@QAEPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@IPBX@Z 00407d20 f i cSRVUTIL.obj
+ 0001:00006d70       ?deallocate@?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@QAEXPAXI@Z 00407d70 f i cSRVUTIL.obj
+ 0001:00006dc0       ?insert@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAEXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@IABV32@@Z 00407dc0 f i cSRVUTIL.obj
+ 0001:000070a0       ?construct@?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@QAEXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@ABV32@@Z 004080a0 f i cSRVUTIL.obj
+ 0001:000070f0       ?destroy@?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@QAEXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@@Z 004080f0 f i cSRVUTIL.obj
+ 0001:00007140       ?_Ufill@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@IAEXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@IABV32@@Z 00408140 f i cSRVUTIL.obj
+ 0001:000071c0       ?_Allocate@std@@YAPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@HPAV21@@Z 004081c0 f i cSRVUTIL.obj
+ 0001:00007220       ?fill@std@@YAXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@0ABV21@@Z 00408220 f i cSRVUTIL.obj
+ 0001:00007290       ?copy_backward@std@@YAPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@PAV21@00@Z 00408290 f i cSRVUTIL.obj
+ 0001:00007310       ?_Construct@std@@YAXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@ABV21@@Z 00408310 f i cSRVUTIL.obj
+ 0001:000073d0       ??2@YAPAXIPAX@Z            004083d0 f i cSRVUTIL.obj
+ 0001:00007400       ??3@YAXPAX0@Z              00408400 f i cSRVUTIL.obj
+ 0001:00007430       ?_Destroy@std@@YAXPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z 00408430 f i cSRVUTIL.obj
+ 0001:00007470       ??_G?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEPAXI@Z 00408470 f i cSRVUTIL.obj
+ 0001:000074f0       ?_GetBaseMessageMap@CStressTestClientApp@@KGPBUAFX_MSGMAP@@XZ 004084f0 f   StressTestClient.obj
+ 0001:00007520       ?GetMessageMap@CStressTestClientApp@@MBEPBUAFX_MSGMAP@@XZ 00408520 f   StressTestClient.obj
+ 0001:00007560       ??0CStressTestClientApp@@QAE@XZ 00408560 f   StressTestClient.obj
+ 0001:000075c0       ??_ECStressTestClientApp@@UAEPAXI@Z 004085c0 f i StressTestClient.obj
+ 0001:000075c0       ??_GCStressTestClientApp@@UAEPAXI@Z 004085c0 f i StressTestClient.obj
+ 0001:00007630       ??1CStressTestClientApp@@UAE@XZ 00408630 f i StressTestClient.obj
+ 0001:00007790       ?InitInstance@CStressTestClientApp@@UAEHXZ 00408790 f   StressTestClient.obj
+ 0001:00007870       ??1CStressTestClientDlg@@UAE@XZ 00408870 f i StressTestClient.obj
+ 0001:00007970       ??0CStressTestClientDlg@@QAE@PAVCWnd@@@Z 00408970 f   StressTestClientDlg.obj
+ 0001:00007af0       ??_ECStressTestClientDlg@@UAEPAXI@Z 00408af0 f i StressTestClientDlg.obj
+ 0001:00007af0       ??_GCStressTestClientDlg@@UAEPAXI@Z 00408af0 f i StressTestClientDlg.obj
+ 0001:00007b60       ?DoDataExchange@CStressTestClientDlg@@MAEXPAVCDataExchange@@@Z 00408b60 f   StressTestClientDlg.obj
+ 0001:00007c60       ?_GetBaseMessageMap@CStressTestClientDlg@@KGPBUAFX_MSGMAP@@XZ 00408c60 f   StressTestClientDlg.obj
+ 0001:00007c90       ?GetMessageMap@CStressTestClientDlg@@MBEPBUAFX_MSGMAP@@XZ 00408c90 f   StressTestClientDlg.obj
+ 0001:00007cd0       ?OnInitDialog@CStressTestClientDlg@@MAEHXZ 00408cd0 f   StressTestClientDlg.obj
+ 0001:00007f00       ?OnPaint@CStressTestClientDlg@@IAEXXZ 00408f00 f   StressTestClientDlg.obj
+ 0001:00008080       ?OnQueryDragIcon@CStressTestClientDlg@@IAEPAUHICON__@@XZ 00409080 f   StressTestClientDlg.obj
+ 0001:000080c0       ?OnStart@CStressTestClientDlg@@IAEXXZ 004090c0 f   StressTestClientDlg.obj
+ 0001:00008210       ?ConnectServer@CStressTestClientDlg@@QAEHXZ 00409210 f   StressTestClientDlg.obj
+ 0001:000088a0       ?reset@CClient@@QAEXXZ     004098a0 f i StressTestClientDlg.obj
+ 0001:00008920       ?sendPacket@CClient@@QAEXPAVcMSG_BASE_TYPE@@@Z 00409920 f i StressTestClientDlg.obj
+ 0001:00008980       ??_ECClient@@UAEPAXI@Z     00409980 f i StressTestClientDlg.obj
+ 0001:00008a40       ??0CClient@@QAE@XZ         00409a40 f i StressTestClientDlg.obj
+ 0001:00008aa0       ??1CClient@@UAE@XZ         00409aa0 f i StressTestClientDlg.obj
+ 0001:00008af0       ?OnTimer@CStressTestClientDlg@@IAEXI@Z 00409af0 f   StressTestClientDlg.obj
+ 0001:000091e0       ?send@CClient@@QAEXH@Z     0040a1e0 f i StressTestClientDlg.obj
+ 0001:00009250       ?set@cMSG_BASE_TYPE@@QAEXGGG@Z 0040a250 f i StressTestClientDlg.obj
+ 0001:000092b0       ??0TracerConsole@@QAE@XZ   0040a2b0 f   Tracer.obj
+ 0001:00009310       ??_GTracerConsole@@UAEPAXI@Z 0040a310 f i Tracer.obj
+ 0001:00009310       ??_ETracerConsole@@UAEPAXI@Z 0040a310 f i Tracer.obj
+ 0001:00009380       ??1TracerConsole@@UAE@XZ   0040a380 f   Tracer.obj
+ 0001:000093d0       ?open@TracerConsole@@UAE_NPBD0@Z 0040a3d0 f   Tracer.obj
+ 0001:000094a0       ?output@TracerConsole@@UAEXPBDK@Z 0040a4a0 f   Tracer.obj
+ 0001:00009520       ?close@TracerConsole@@UAEXXZ 0040a520 f   Tracer.obj
+ 0001:00009590       ??0TracerFile@@QAE@XZ      0040a590 f   Tracer.obj
+ 0001:00009700       ??_GTracerFile@@UAEPAXI@Z  0040a700 f i Tracer.obj
+ 0001:00009700       ??_ETracerFile@@UAEPAXI@Z  0040a700 f i Tracer.obj
+ 0001:00009770       ??1TracerFile@@UAE@XZ      0040a770 f   Tracer.obj
+ 0001:000097e0       ?SetFileHandle@TracerFile@@QAEHXZ 0040a7e0 f   Tracer.obj
+ 0001:00009af0       ?open@TracerFile@@UAE_NPBD0@Z 0040aaf0 f   Tracer.obj
+ 0001:00009cb0       ?output@TracerFile@@UAEXPBDK@Z 0040acb0 f   Tracer.obj
+ 0001:00009df0       ?close@TracerFile@@UAEXXZ  0040adf0 f   Tracer.obj
+ 0001:00009e60       ??0TracerTrace@@QAE@XZ     0040ae60 f   Tracer.obj
+ 0001:00009ec0       ??_ETracerTrace@@UAEPAXI@Z 0040aec0 f i Tracer.obj
+ 0001:00009ec0       ??_GTracerTrace@@UAEPAXI@Z 0040aec0 f i Tracer.obj
+ 0001:00009f30       ??1TracerTrace@@UAE@XZ     0040af30 f   Tracer.obj
+ 0001:00009f80       ?open@TracerTrace@@UAE_NPBD0@Z 0040af80 f   Tracer.obj
+ 0001:00009fc0       ?output@TracerTrace@@UAEXPBDK@Z 0040afc0 f   Tracer.obj
+ 0001:0000a020       ?close@TracerTrace@@UAEXXZ 0040b020 f   Tracer.obj
+ 0001:0000a050       ??0TracerAll@@QAE@XZ       0040b050 f   Tracer.obj
+ 0001:0000a0c0       ??_GTracerAll@@UAEPAXI@Z   0040b0c0 f i Tracer.obj
+ 0001:0000a0c0       ??_ETracerAll@@UAEPAXI@Z   0040b0c0 f i Tracer.obj
+ 0001:0000a130       ??1TracerAll@@UAE@XZ       0040b130 f   Tracer.obj
+ 0001:0000a180       ??0ITracer@@QAE@XZ         0040b180 f i Tracer.obj
+ 0001:0000a1c0       ?open@TracerAll@@UAE_NPBD0@Z 0040b1c0 f   Tracer.obj
+ 0001:0000a410       ??1ITracer@@UAE@XZ         0040b410 f i Tracer.obj
+ 0001:0000a450       ??_EITracer@@UAEPAXI@Z     0040b450 f i Tracer.obj
+ 0001:0000a450       ??_GITracer@@UAEPAXI@Z     0040b450 f i Tracer.obj
+ 0001:0000a4c0       ?output@TracerAll@@UAEXPBDK@Z 0040b4c0 f   Tracer.obj
+ 0001:0000a6f0       ?close@TracerAll@@UAEXXZ   0040b6f0 f   Tracer.obj
+ 0001:0000a7f0       ??0DebugTracer@@QAE@XZ     0040b7f0 f   Tracer.obj
+ 0001:0000a840       ??_EDebugTracer@@UAEPAXI@Z 0040b840 f i Tracer.obj
+ 0001:0000a840       ??_GDebugTracer@@UAEPAXI@Z 0040b840 f i Tracer.obj
+ 0001:0000a8b0       ??0DebugTracer@@QAE@GPBD@Z 0040b8b0 f   Tracer.obj
+ 0001:0000a920       ??1DebugTracer@@UAE@XZ     0040b920 f   Tracer.obj
+ 0001:0000a970       ?initialize@DebugTracer@@QAE_NGPBD@Z 0040b970 f   Tracer.obj
+ 0001:0000ac60       ?close@DebugTracer@@QAEXXZ 0040bc60 f   Tracer.obj
+ 0001:0000ad20       ?outputf@DebugTracer@@QAAXPBDZZ 0040bd20 f   Tracer.obj
+ 0001:0000ae60       ?outputc@DebugTracer@@QAAXPBDZZ 0040be60 f   Tracer.obj
+ 0001:0000afa0       ?output@DebugTracer@@QAAXPBDZZ 0040bfa0 f   Tracer.obj
+ 0001:0000b130       ?output@DebugTracer@@QAAXGPBDZZ 0040c130 f   Tracer.obj
+ 0001:0000b280       ??0CTracerFromSaveLog@@QAE@XZ 0040c280 f   TracerFromSaveLog.obj
+ 0001:0000b3c0       ??_ECTracerFromSaveLog@@UAEPAXI@Z 0040c3c0 f i TracerFromSaveLog.obj
+ 0001:0000b3c0       ??_GCTracerFromSaveLog@@UAEPAXI@Z 0040c3c0 f i TracerFromSaveLog.obj
+ 0001:0000b430       ??1CTracerFromSaveLog@@UAE@XZ 0040c430 f   TracerFromSaveLog.obj
+ 0001:0000b530       ?initialize@CTracerFromSaveLog@@QAEHPAD0@Z 0040c530 f   TracerFromSaveLog.obj
+ 0001:0000b770       ?close@CTracerFromSaveLog@@QAEXXZ 0040c770 f   TracerFromSaveLog.obj
+ 0001:0000b840       ?print@CTracerFromSaveLog@@QAAXGPBDZZ 0040c840 f   TracerFromSaveLog.obj
+ 0001:0000b950       ?output@CTracerFromSaveLog@@QAEXPAD@Z 0040c950 f   TracerFromSaveLog.obj
+ 0001:0000ba20       ?outputf@CTracerFromSaveLog@@QAEXPAD@Z 0040ca20 f   TracerFromSaveLog.obj
+ 0001:0000bc20       ?SetFileHandle@CTracerFromSaveLog@@QAEHXZ 0040cc20 f   TracerFromSaveLog.obj
+ 0001:0000bfa0       ??0cSFC@@QAE@XZ            0040cfa0 f   SFC.obj
+ 0001:0000c160       ??1cSFC@@QAE@XZ            0040d160 f   SFC.obj
+ 0001:0000c2b0       ?GetLastDay@@YAHHH@Z       0040d2b0 f   SFC.obj
+ 0001:0000c3e0       ?DesCompare@@YAHPBX0@Z     0040d3e0 f   SFC.obj
+ 0001:0000c420       ?Compare@@YAHPBX0@Z        0040d420 f   SFC.obj
+ 0001:0000c460       ?memset16@@YAXPAGGI@Z      0040d460 f   SFC.obj
+ 0001:0000c4d0       ?random@@YAHH@Z            0040d4d0 f   SFC.obj
+ 0001:0000c560       ?largeRandom@@YAHH@Z       0040d560 f   SFC.obj
+ 0001:0000c6c0       ?SafeRange@@YAHHHH@Z       0040d6c0 f i SFC.obj
+ 0001:0000c710       ?RotateValue@@YAXAAHH@Z    0040d710 f i SFC.obj
+ 0001:0000c750       ?ClipValue@@YAXAAHHH@Z     0040d750 f i SFC.obj
+ 0001:0000c7b0       ?ustrncpy@@YAHPAD0H@Z      0040d7b0 f   SFC.obj
+ 0001:0000c8c0       ?EXIT@@YAXPAD0ZZ           0040d8c0 f   SFC.obj
+ 0001:0000c980       ??4cPOINT@@QAE?AV0@ABV0@@Z 0040d980 f   SFC.obj
+ 0001:0000c9f0       ??HcPOINT@@QAE?AV0@ABV0@@Z 0040d9f0 f   SFC.obj
+ 0001:0000ca70       ??GcPOINT@@QAE?AV0@ABV0@@Z 0040da70 f   SFC.obj
+ 0001:0000caf0       ?SetMousePos@cPOINT@@QAEXPAUHWND__@@@Z 0040daf0 f   SFC.obj
+ 0001:0000cb60       ?SetMousePos@cPOINT@@QAEXXZ 0040db60 f   SFC.obj
+ 0001:0000cbc0       ?AdjustScreen@cPOINT@@QAEXPAUHWND__@@@Z 0040dbc0 f   SFC.obj
+ 0001:0000cc20       ?Match@cPOINT@@QAEHPAV1@@Z 0040dc20 f   SFC.obj
+ 0001:0000cc80       ?Match@cPOINT@@QAEHHH@Z    0040dc80 f   SFC.obj
+ 0001:0000cce0       ?_ms@@YAPADPADZZ           0040dce0 f i SFC.obj
+ 0001:0000cd50       ?adjustScreen@cRECT@@QAEXPAUHWND__@@@Z 0040dd50 f   SFC.obj
+ 0001:0000ce40       ?getRange@cRECT@@QAEHHHH@Z 0040de40 f   SFC.obj
+ 0001:0000d1d0       ?GetRange@@YAHHHHH@Z       0040e1d0 f i SFC.obj
+ 0001:0000d260       ?GetOvalRange@@YAHHHHH@Z   0040e260 f i SFC.obj
+ 0001:0000d300       ?Set@cPOINT@@QAEXHH@Z      0040e300 f i SFC.obj
+ 0001:0000d350       ?Isin@cRECT@@QAEHHH@Z      0040e350 f i SFC.obj
+ 0001:0000d3d0       ?Set@cRECT@@QAEXHHHH@Z     0040e3d0 f   SFC.obj
+ 0001:0000d490       ?ClientFrame@cRECT@@QAEXPAUHWND__@@@Z 0040e490 f   SFC.obj
+ 0001:0000d4f0       ?OutFrame@cRECT@@QAEXPAUHWND__@@@Z 0040e4f0 f   SFC.obj
+ 0001:0000d550       ?Move@cRECT@@QAEXHH@Z      0040e550 f   SFC.obj
+ 0001:0000d5d0       ?Add@cRECT@@QAEXHH@Z       0040e5d0 f   SFC.obj
+ 0001:0000d650       ?Reform@cRECT@@QAEXXZ      0040e650 f   SFC.obj
+ 0001:0000d6e0       ??4cRECT@@QAE?AV0@ABV0@@Z  0040e6e0 f   SFC.obj
+ 0001:0000d770       ?Set@cRECTS@@QAEXFFFF@Z    0040e770 f   SFC.obj
+ 0001:0000d840       ?Move@cRECTS@@QAEXFF@Z     0040e840 f   SFC.obj
+ 0001:0000d8e0       ?Add@cRECTS@@QAEXFF@Z      0040e8e0 f   SFC.obj
+ 0001:0000d970       ?Reform@cRECTS@@QAEXXZ     0040e970 f   SFC.obj
+ 0001:0000da10       ??4cRECTS@@QAE?AV0@ABV0@@Z 0040ea10 f   SFC.obj
+ 0001:0000daa0       ?_makeShotcut@@YAHPAD00@Z  0040eaa0 f   SFC.obj
+ 0001:0000dda0       ?_exportFileName@@YAPADPAD@Z 0040eda0 f   SFC.obj
+ 0001:0000de60       ?_exportName@@YAPADPAD@Z   0040ee60 f   SFC.obj
+ 0001:0000df70       ?_exportFolderName@@YAPADPAD@Z 0040ef70 f   SFC.obj
+ 0001:0000e030       ?_exportExt@@YAPADPAD@Z    0040f030 f   SFC.obj
+ 0001:0000e0d0       ?_setExt@@YAXPAD0@Z        0040f0d0 f   SFC.obj
+ 0001:0000e1f0       ??0cSTRING@@QAE@XZ         0040f1f0 f   SFC.obj
+ 0001:0000e260       ??0cSTRING@@QAE@PAD@Z      0040f260 f   SFC.obj
+ 0001:0000e2f0       ??1cSTRING@@QAE@XZ         0040f2f0 f   SFC.obj
+ 0001:0000e340       ?Reset@cSTRING@@QAEXXZ     0040f340 f   SFC.obj
+ 0001:0000e3d0       ?_checkPtr@@YAXPAD@Z       0040f3d0 f i SFC.obj
+ 0001:0000e4d0       ?Set@cSTRING@@QAAPADPADZZ  0040f4d0 f   SFC.obj
+ 0001:0000e5f0       ?__new@@YAPAXIPAVcMCU@@PAD@Z 0040f5f0 f i SFC.obj
+ 0001:0000e6d0       ?SetValue@cSTRING@@QAEXH@Z 0040f6d0 f   SFC.obj
+ 0001:0000e710       ?Add@cSTRING@@QAAPADPADZZ  0040f710 f   SFC.obj
+ 0001:0000e900       ?Insert@cSTRING@@QAAPADPADZZ 0040f900 f   SFC.obj
+ 0001:0000eac0       ?Match@cSTRING@@QAEHPAD@Z  0040fac0 f   SFC.obj
+ 0001:0000eb30       ?UpperCase@cSTRING@@SAPADPAD@Z 0040fb30 f   SFC.obj
+ 0001:0000ebe0       ?LowCase@cSTRING@@SAPADPAD@Z 0040fbe0 f   SFC.obj
+ 0001:0000ec80       ??4cSTRING@@QAE?AV0@ABV0@@Z 0040fc80 f   SFC.obj
+ 0001:0000ed00       ??HcSTRING@@QAE?AV0@ABV0@@Z 0040fd00 f   SFC.obj
+ 0001:0000edb0       ?Minus@cSTRING@@QAEXPAD@Z  0040fdb0 f   SFC.obj
+ 0001:0000ee80       ?Minus@cSTRING@@SAPADPAD0@Z 0040fe80 f   SFC.obj
+ 0001:0000ef10       ?Compare@cSTRINGS@@SAHPBX0@Z 0040ff10 f   SFC.obj
+ 0001:0000ef70       ??0cSTRINGS@@QAE@H@Z       0040ff70 f   SFC.obj
+ 0001:0000efe0       ??1cSTRINGS@@QAE@XZ        0040ffe0 f   SFC.obj
+ 0001:0000f030       ?Init@cSTRINGS@@QAEXH@Z    00410030 f   SFC.obj
+ 0001:0000f080       ?Reset@cSTRINGS@@QAEXXZ    00410080 f   SFC.obj
+ 0001:0000f1b0       ??_GcSTRING@@QAEPAXI@Z     004101b0 f i SFC.obj
+ 0001:0000f220       ?Add@cSTRINGS@@QAEHPADHH@Z 00410220 f   SFC.obj
+ 0001:0000f490       ?Add@cSTRINGS@@QAEHPAV1@@Z 00410490 f   SFC.obj
+ 0001:0000f520       ?Sort@cSTRINGS@@QAEHH@Z    00410520 f   SFC.obj
+ 0001:0000f6a0       ?Remove@cSTRINGS@@QAEHH@Z  004106a0 f   SFC.obj
+ 0001:0000f750       ?Remove@cSTRINGS@@QAEHPAD@Z 00410750 f   SFC.obj
+ 0001:0000f7c0       ?Pick@cSTRINGS@@QAEPAVcSTRING@@H@Z 004107c0 f   SFC.obj
+ 0001:0000f860       ?GetStr@cSTRINGS@@QAEPADH@Z 00410860 f   SFC.obj
+ 0001:0000f8d0       ?GetIndex@cSTRINGS@@QAEHPAD@Z 004108d0 f   SFC.obj
+ 0001:0000f980       ?isFolder@@YAHPAU_WIN32_FIND_DATAA@@@Z 00410980 f   SFC.obj
+ 0001:0000fa20       ?IsFolder@@YAHPAD@Z        00410a20 f   SFC.obj
+ 0001:0000fad0       ?isFile@@YAHPAU_WIN32_FIND_DATAA@@@Z 00410ad0 f   SFC.obj
+ 0001:0000fb20       ?IsFile@@YAHPAD@Z          00410b20 f   SFC.obj
+ 0001:0000fbd0       ??0cFILE@@QAE@XZ           00410bd0 f   SFC.obj
+ 0001:0000fc40       ??1cFILE@@QAE@XZ           00410c40 f   SFC.obj
+ 0001:0000fc90       ?Open@cFILE@@QAEHPAD0H@Z   00410c90 f   SFC.obj
+ 0001:0000fd60       ?Close@cFILE@@QAEHXZ       00410d60 f   SFC.obj
+ 0001:0000fe20       ?Seek@cFILE@@QAEHHH@Z      00410e20 f   SFC.obj
+ 0001:0000ff90       ?Locate@cFILE@@QAEKXZ      00410f90 f   SFC.obj
+ 0001:0000fff0       ?Read@cFILE@@QAEHPAXKK@Z   00410ff0 f   SFC.obj
+ 0001:00010090       ?Write@cFILE@@QAEHPAXKK@Z  00411090 f   SFC.obj
+ 0001:00010160       ?writeString@cFILE@@QAEHPAD@Z 00411160 f   SFC.obj
+ 0001:00010210       ?writeStreamNP@cFILE@@QAEHPADH@Z 00411210 f   SFC.obj
+ 0001:000102f0       ?writeStream@cFILE@@QAAHPADZZ 004112f0 f   SFC.obj
+ 0001:000103d0       ?writeStreamCR@cFILE@@QAAHPADZZ 004113d0 f   SFC.obj
+ 0001:000104d0       ?Rewind@cFILE@@QAEHXZ      004114d0 f   SFC.obj
+ 0001:00010520       ?End@cFILE@@QAEHXZ         00411520 f   SFC.obj
+ 0001:00010570       ?Skip@cFILE@@QAEHH@Z       00411570 f   SFC.obj
+ 0001:000105c0       ?Set@cFILE@@QAEHPAV1@K@Z   004115c0 f   SFC.obj
+ 0001:00010660       ?Copy@cFILE@@QAEHPAD@Z     00411660 f   SFC.obj
+ 0001:00010890       ?Burn@cFILE@@SAHPAD0K@Z    00411890 f   SFC.obj
+ 0001:00010980       ?Size@cFILE@@SAKPAD@Z      00411980 f   SFC.obj
+ 0001:00010a40       ?Size@cFILE@@SAKPAU_iobuf@@@Z 00411a40 f   SFC.obj
+ 0001:00010ab0       ?SaveBox@cFILE@@SAHPAD0000K@Z 00411ab0 f   SFC.obj
+ 0001:00010bd0       ?LoadBox@cFILE@@SAHPAD0000K@Z 00411bd0 f   SFC.obj
+ 0001:00010cf0       ?BrowseCallbackProc@@YGHPAUHWND__@@IJJ@Z 00411cf0 f   SFC.obj
+ 0001:00011060       ?Compare@cFOLDER@@SAHPBX0@Z 00412060 f   SFC.obj
+ 0001:000111e0       ?Tree@cFOLDER@@SAPADPAUHWND__@@HPAD11@Z 004121e0 f   SFC.obj
+ 0001:000113c0       ?Delete@cFOLDER@@SAHPAD@Z  004123c0 f   SFC.obj
+ 0001:000115f0       ?getFolders@cFOLDER@@SAHPADPAVcSTRINGS@@@Z 004125f0 f   SFC.obj
+ 0001:000117b0       ?GetFolders@cFOLDER@@SAPAVcSTRINGS@@PAD@Z 004127b0 f   SFC.obj
+ 0001:000118d0       ??_GcSTRINGS@@QAEPAXI@Z    004128d0 f i SFC.obj
+ 0001:00011940       ?Create@cFOLDER@@SAHPADH@Z 00412940 f   SFC.obj
+ 0001:00011b10       ?Change@cFOLDER@@SAHPAD@Z  00412b10 f   SFC.obj
+ 0001:00011c20       ?GetFiles@cFOLDER@@SAPAVcSTRINGS@@PAD0HG@Z 00412c20 f   SFC.obj
+ 0001:00012230       ?Set@cFILENAME@@QAEXPADH@Z 00413230 f i SFC.obj
+ 0001:00012290       ?SetSort@cFOLDER@@SAXG@Z   00413290 f i SFC.obj
+ 0001:00012300       ?GetFiles@cFOLDER@@SAPAVcSTRINGS@@G@Z 00413300 f   SFC.obj
+ 0001:00012350       ?fileCount@@YAHPADH@Z      00413350 f   SFC.obj
+ 0001:000124b0       ?GetFileCount@cFOLDER@@SAKPAD0HH@Z 004134b0 f   SFC.obj
+ 0001:000126e0       ?GetFolderCount@cFOLDER@@SAKPAD@Z 004136e0 f   SFC.obj
+ 0001:00012830       ?getFolderSize@@YAKPAD@Z   00413830 f   SFC.obj
+ 0001:00012940       ?GetFolderSize@cFOLDER@@SAKPAD0H@Z 00413940 f   SFC.obj
+ 0001:00012b70       ??0cNUX@@QAE@XZ            00413b70 f   SFC.obj
+ 0001:00012be0       ??1cNUX@@QAE@XZ            00413be0 f   SFC.obj
+ 0001:00012c70       ?Compare_Name@cNUX@@SAHPBX0@Z 00413c70 f   SFC.obj
+ 0001:00012cd0       ?Load@cNUX@@QAEHPAD@Z      00413cd0 f   SFC.obj
+ 0001:00012f40       ?Close@cNUX@@QAEHXZ        00413f40 f   SFC.obj
+ 0001:00012fe0       ?Open@cNUX@@QAEPAVcFILE@@PAD@Z 00413fe0 f   SFC.obj
+ 0001:00013110       ?Seek@cNUX@@QAEPAVcMERGEINFO@@PAD@Z 00414110 f i SFC.obj
+ 0001:00013190       ?Open@cNUX@@QAEPAVcFILE@@K@Z 00414190 f   SFC.obj
+ 0001:000132d0       ?Export@cNUX@@QAEHPAD@Z    004142d0 f   SFC.obj
+ 0001:000133b0       ??_GcFILE@@QAEPAXI@Z       004143b0 f i SFC.obj
+ 0001:00013530       ?init@CLogFile@@QAEXPAD0H@Z 00414530 f   SFC.obj
+ 0001:000139e0       ?GetHashCode@@YAKPAE@Z     004149e0 f i SFC.obj
+ 0001:00013ab0       ?close@CLogFile@@QAEXXZ    00414ab0 f   SFC.obj
+ 0001:00013b20       ?writeLog@CLogFile@@QAAXPADZZ 00414b20 f   SFC.obj
+ 0001:00013c20       ??0CCriticalSection@@QAE@PAU_RTL_CRITICAL_SECTION@@@Z 00414c20 f i SFC.obj
+ 0001:00013c90       ??1CCriticalSection@@QAE@XZ 00414c90 f i SFC.obj
+ 0001:00013cf0       ?writeLogWithoutTime@CLogFile@@QAAXPADZZ 00414cf0 f   SFC.obj
+ 0001:00013de0       ?_writeLog@CLogFile@@QAEXPADH@Z 00414de0 f   SFC.obj
+ 0001:00013ea0       ?_writeLogWithoutTime@CLogFile@@QAEXPADH@Z 00414ea0 f   SFC.obj
+ 0001:00013f50       ??0CLogManager@@QAE@XZ     00414f50 f   SFC.obj
+ 0001:00013ff0       ??0CLogFile@@QAE@XZ        00414ff0 f i SFC.obj
+ 0001:00014040       ??1CLogFile@@QAE@XZ        00415040 f i SFC.obj
+ 0001:00014090       ??1CLogManager@@QAE@XZ     00415090 f   SFC.obj
+ 0001:00014160       ?setLogFolderName@CLogManager@@QAEXPADH@Z 00415160 f   SFC.obj
+ 0001:00014200       ?getLogFile@CLogManager@@AAEHPAD@Z 00415200 f   SFC.obj
+ 0001:000142c0       ?add@CLogManager@@QAEHPAD@Z 004152c0 f   SFC.obj
+ 0001:00014370       ?writeLog@CLogManager@@QAAHPAD0ZZ 00415370 f   SFC.obj
+ 0001:00014480       ?writeLogWithoutTime@CLogManager@@QAAHPAD0ZZ 00415480 f   SFC.obj
+ 0001:00014580       ?writeLog2@CLogManager@@QAAHPAD0ZZ 00415580 f   SFC.obj
+ 0001:000146e0       ?writeLog@CLogManager@@QAAXHPADZZ 004156e0 f   SFC.obj
+ 0001:00014a00       ?Safety@@YAHXZ             00415a00 f   SFC.obj
+ 0001:00014a80       ?Errored@@YAHXZ            00415a80 f   SFC.obj
+ 0001:00014ac0       ?Init@cMSG@@SAXXZ          00415ac0 f   SFC.obj
+ 0001:00014bf0       ?Disable@cMSG@@SAXXZ       00415bf0 f   SFC.obj
+ 0001:00014c30       ?Close@cMSG@@SAXXZ         00415c30 f   SFC.obj
+ 0001:00014c90       ?Test@cMSG@@SAXH@Z         00415c90 f   SFC.obj
+ 0001:00014d10       ?YESNO@cMSG@@SAHPAD0ZZ     00415d10 f   SFC.obj
+ 0001:00014de0       ?YESNOCANCEL@cMSG@@SAHPAD0ZZ 00415de0 f   SFC.obj
+ 0001:00014eb0       ?Output@cMSG@@SAHPADZZ     00415eb0 f   SFC.obj
+ 0001:00015110       ?Put@cMSG@@SAHPAD0ZZ       00416110 f   SFC.obj
+ 0001:00015210       ?Error@cMSG@@SAHPAD0ZZ     00416210 f   SFC.obj
+ 0001:00015420       ?Put@cMSG@@SAHPAUHWND__@@PAD@Z 00416420 f   SFC.obj
+ 0001:000154a0       ?DXERROR@cMSG@@SAPADJ@Z    004164a0 f   SFC.obj
+ 0001:00016c70       ??0CTimeInfo@@QAE@XZ       00417c70 f   SFC.obj
+ 0001:00016cc0       ?update@CTimeInfo@@QAEXXZ  00417cc0 f   SFC.obj
+ 0001:00016dc0       ?getGapDay@CTimeInfo@@QAEHPAV1@@Z 00417dc0 f   SFC.obj
+ 0001:00016ff0       ?increaseDay@CTimeInfo@@QAEXH@Z 00417ff0 f   SFC.obj
+ 0001:00017110       ?decreaseDay@CTimeInfo@@QAEXH@Z 00418110 f   SFC.obj
+ 0001:00017220       ?increaseHour@CTimeInfo@@QAEXH@Z 00418220 f   SFC.obj
+ 0001:00017300       ?decreaseHour@CTimeInfo@@QAEXH@Z 00418300 f   SFC.obj
+ 0001:000173e0       ?increaseMinute@CTimeInfo@@QAEXH@Z 004183e0 f   SFC.obj
+ 0001:000174c0       ?decreaseMinute@CTimeInfo@@QAEXH@Z 004184c0 f   SFC.obj
+ 0001:000175a0       ?increaseSecond@CTimeInfo@@QAEXH@Z 004185a0 f   SFC.obj
+ 0001:00017680       ?decreaseSecond@CTimeInfo@@QAEXH@Z 00418680 f   SFC.obj
+ 0001:00017760       ?getTime@CTimeInfo@@QAEPADHHHHHH@Z 00418760 f   SFC.obj
+ 0001:00017930       ?GetTime@CTimeInfo@@SAPADHHHHHH@Z 00418930 f   SFC.obj
+ 0001:00017b10       ?GetTimeForLog@CTimeInfo@@SAPADXZ 00418b10 f   SFC.obj
+ 0001:00017be0       ?GetTime2@CTimeInfo@@SAPADXZ 00418be0 f   SFC.obj
+ 0001:00017ce0       ?getTimeValue@CTimeInfo@@QAENXZ 00418ce0 f   SFC.obj
+ 0001:00017fb0       ?getDayOfWeek@CTimeInfo@@QAEHXZ 00418fb0 f   SFC.obj
+ 0001:00018340       ?getDayValue@CTimeInfo@@QAEHH@Z 00419340 f   SFC.obj
+ 0001:00018440       ?getMinuteValue@CTimeInfo@@QAEHH@Z 00419440 f   SFC.obj
+ 0001:00018610       ??0cTIMER@@QAE@XZ          00419610 f   SFC.obj
+ 0001:00018770       ?setFPS@cTIMER@@QAEHH@Z    00419770 f   SFC.obj
+ 0001:00018850       ?resetFrameSkip@cTIMER@@QAEXXZ 00419850 f   SFC.obj
+ 0001:00018910       ?GetTime@cTIMER@@SAHXZ     00419910 f i SFC.obj
+ 0001:00018970       ?isSkipFrame@cTIMER@@QAEHXZ 00419970 f   SFC.obj
+ 0001:00018b00       ?UpdateFPS@cTIMER@@SAHXZ   00419b00 f   SFC.obj
+ 0001:00018bc0       ?syncFrame@cTIMER@@QAEHXZ  00419bc0 f   SFC.obj
+ 0001:00018df0       ??0cMCU@@QAE@XZ            00419df0 f   SFC.obj
+ 0001:00018e90       ??1cMCU@@QAE@XZ            00419e90 f   SFC.obj
+ 0001:00018f70       ?init@cMCU@@QAEHKPAD@Z     00419f70 f   SFC.obj
+ 0001:00019120       ?initBySharedMemory@cMCU@@QAEHPAXKPAD@Z 0041a120 f   SFC.obj
+ 0001:00019200       ?reset@cMCU@@QAEXXZ        0041a200 f   SFC.obj
+ 0001:000192d0       ?check@cMCU@@QAEXK@Z       0041a2d0 f   SFC.obj
+ 0001:000193b0       ?alloc@cMCU@@QAEPAXKPAD@Z  0041a3b0 f   SFC.obj
+ 0001:000195a0       ?tempAlloc@cMCU@@QAEPAXKPAD@Z 0041a5a0 f   SFC.obj
+ 0001:00019640       ?tempFree@cMCU@@QAEXXZ     0041a640 f   SFC.obj
+ 0001:000196e0       ?getRemainMemorySize@cMCU@@QAEKXZ 0041a6e0 f   SFC.obj
+ 0001:00019720       ?getFilledMemorySize@cMCU@@QAEKXZ 0041a720 f   SFC.obj
+ 0001:00019760       ?GetTotalMemory@@YAKXZ     0041a760 f   SFC.obj
+ 0001:000197c0       ?GetAvailMemory@@YAKXZ     0041a7c0 f   SFC.obj
+ 0001:00019820       ??0cTHREAD@@QAE@XZ         0041a820 f   SFC.obj
+ 0001:00019870       ??1cTHREAD@@QAE@XZ         0041a870 f   SFC.obj
+ 0001:000198c0       ?Create@cTHREAD@@QAEXPAUHWND__@@P6AXPAX@Z@Z 0041a8c0 f   SFC.obj
+ 0001:00019930       ?Close@cTHREAD@@QAEXXZ     0041a930 f   SFC.obj
+ 0001:00019990       ?StrStr@@YAHPAD0@Z         0041a990 f   SFC.obj
+ 0001:00019a50       ?IsIncludeString@@YAHPAD0@Z 0041aa50 f i SFC.obj
+ 0001:00019b00       ?CheckName@@YAHPADH@Z      0041ab00 f   SFC.obj
+ 0001:00019e90       ?StringToCrc32@cCRC32@@SAHPADAAK@Z 0041ae90 f   SFC.obj
+ 0001:00019f20       ?CalcCrc32@cCRC32@@CAXEAAK@Z 0041af20 f i SFC.obj
+ 0001:00019f80       ?BufferToCrc32@cCRC32@@SAHPAXHAAK@Z 0041af80 f   SFC.obj
+ 0001:0001a010       ?FileToCrc32@cCRC32@@SAHPADAAK@Z 0041b010 f   SFC.obj
+ 0001:0001a160       ?swap@nsSfc@@YAXAAH0@Z     0041b160 f i SFC.obj
+ 0001:0001a1b0       ?swap@nsSfc@@YAXAAF0@Z     0041b1b0 f i SFC.obj
+ 0001:0001a200       ?swap@nsSfc@@YAXAAVCTimeInfo@@0@Z 0041b200 f i SFC.obj
+ 0001:0001a2a8       _send@16                   0041b2a8 f   ws2_32:WS2_32.dll
+ 0001:0001a2ae       _closesocket@4             0041b2ae f   ws2_32:WS2_32.dll
+ 0001:0001a2b4       _shutdown@8                0041b2b4 f   ws2_32:WS2_32.dll
+ 0001:0001a2ba       _recv@16                   0041b2ba f   ws2_32:WS2_32.dll
+ 0001:0001a2c0       _connect@12                0041b2c0 f   ws2_32:WS2_32.dll
+ 0001:0001a2c6       _htons@4                   0041b2c6 f   ws2_32:WS2_32.dll
+ 0001:0001a2cc       _inet_addr@4               0041b2cc f   ws2_32:WS2_32.dll
+ 0001:0001a2d2       _setsockopt@20             0041b2d2 f   ws2_32:WS2_32.dll
+ 0001:0001a2d8       _WSASocketA@24             0041b2d8 f   ws2_32:WS2_32.dll
+ 0001:0001a2de       _WSAStartup@8              0041b2de f   ws2_32:WS2_32.dll
+ 0001:0001a2e4       _WSAGetLastError@0         0041b2e4 f   ws2_32:WS2_32.dll
+ 0001:0001a2ea       _ioctlsocket@12            0041b2ea f   ws2_32:WS2_32.dll
+ 0001:0001a2f0       _inet_ntoa@4               0041b2f0 f   ws2_32:WS2_32.dll
+ 0001:0001a2f6       _gethostbyname@4           0041b2f6 f   ws2_32:WS2_32.dll
+ 0001:0001a2fc       _gethostname@8             0041b2fc f   ws2_32:WS2_32.dll
+ 0001:0001a302       _WSACleanup@0              0041b302 f   ws2_32:WS2_32.dll
+ 0001:0001a308       _timeGetTime@0             0041b308 f   winmm:WINMM.dll
+ 0001:0001a30e       _process_handshake         0041b30e f   ssl:ssl.dll
+ 0001:0001a314       _gen_handshake             0041b314 f   ssl:ssl.dll
+ 0001:0001a31a       _encrypt_msg               0041b31a f   ssl:ssl.dll
+ 0001:0001a320       _decrypt_msg               0041b320 f   ssl:ssl.dll
+ 0001:0001a326       __chkesp                   0041b326 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a32c       ??3@YAXPAX@Z               0041b32c f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a332       _fclose                    0041b332 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a338       _fopen                     0041b338 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a33e       _memset                    0041b33e f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a344       _fgetc                     0041b344 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a34a       _memcpy                    0041b34a f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a350       ??2@YAPAXI@Z               0041b350 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a356       ___CxxFrameHandler         0041b356 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a360       __beginthread              0041b360 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a366       _strcpy                    0041b366 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a370       __alloca_probe             0041b370 f   MSVCRTD:chkstk.obj
+ 0001:0001a370       __chkstk                   0041b370 f   MSVCRTD:chkstk.obj
+ 0001:0001a3a0       _localtime                 0041b3a0 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3a6       _time                      0041b3a6 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3ac       _sprintf                   0041b3ac f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3b2       _abs                       0041b3b2 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3b8       _mktime                    0041b3b8 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3be       _wcslen                    0041b3be f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3c4       _strlen                    0041b3c4 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3ca       _wcstombs                  0041b3ca f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3d0       _strncmp                   0041b3d0 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3d6       _printf                    0041b3d6 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a3e0       __onexit                   0041b3e0 f   MSVCRTD:atonexit.obj
+ 0001:0001a420       _atexit                    0041b420 f   MSVCRTD:atonexit.obj
+ 0001:0001a438       _fread                     0041b438 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a43e       _atoi                      0041b43e f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a444       _fwrite                    0041b444 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a450       ??_L@YGXPAXIHP6EX0@Z1@Z    0041b450 f   MSVCRTD:ehvecctr.obj
+ 0001:0001a4f0       _strcmp                    0041b4f0 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a500       ??_M@YGXPAXIHP6EX0@Z@Z     0041b500 f   MSVCRTD:ehvecdtr.obj
+ 0001:0001a5b0       ?__ArrayUnwind@@YGXPAXIHP6EX0@Z@Z 0041b5b0 f   MSVCRTD:ehvecdtr.obj
+ 0001:0001a65c       _fflush                    0041b65c f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a662       _fprintf                   0041b662 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a668       __purecall                 0041b668 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a66e       _vsprintf                  0041b66e f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a674       _strcat                    0041b674 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a67a       __strtime                  0041b67a f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a680       _srand                     0041b680 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a686       _rand                      0041b686 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a690       __alldiv                   0041b690 f   MSVCRTD:lldiv.obj
+ 0001:0001a740       __allmul                   0041b740 f   MSVCRTD:llmul.obj
+ 0001:0001a774       _free                      0041b774 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a77a       _strncpy                   0041b77a f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a780       _malloc                    0041b780 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a786       _qsort                     0041b786 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a78c       _fseek                     0041b78c f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a792       _ftell                     0041b792 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a798       _bsearch                   0041b798 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a79e       _floor                     0041b79e f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a7a4       _fabs                      0041b7a4 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a7aa       __ftol                     0041b7aa f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a7b0       _strstr                    0041b7b0 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a7c0       _WinMainCRTStartup         0041b7c0 f   MSVCRTD:crtexew.obj
+ 0001:0001a9ba       ___dllonexit               0041b9ba f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9c0       __except_handler3          0041b9c0 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9c6       ?terminate@@YAXXZ          0041b9c6 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9cc       __exit                     0041b9cc f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9d2       __XcptFilter               0041b9d2 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9d8       _exit                      0041b9d8 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9de       ___getmainargs             0041b9de f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9e4       __initterm                 0041b9e4 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001a9f0       __setdefaultprecision      0041b9f0 f   MSVCRTD:fp8.obj
+ 0001:0001aa08       ___setusermatherr          0041ba08 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001aa10       __matherr                  0041ba10 f   MSVCRTD:merr.obj
+ 0001:0001aa20       __setargv                  0041ba20 f   MSVCRTD:dllargv.obj
+ 0001:0001aa26       ___p__commode              0041ba26 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001aa2c       ___p__fmode                0041ba2c f   MSVCRTD:MSVCRTD.dll
+ 0001:0001aa32       ___set_app_type            0041ba32 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001aa38       __controlfp                0041ba38 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001aa40       ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ 0041ba40 f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa46       ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBDABV?$allocator@D@1@@Z 0041ba46 f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa4c       ?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ 0041ba4c f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa52       ?size@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEIXZ 0041ba52 f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa58       ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z 0041ba58 f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa5e       ??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@PBD@Z 0041ba5e f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa64       ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV?$allocator@D@1@@Z 0041ba64 f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa6a       ??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@ABV01@@Z 0041ba6a f   msvcprtd:MSVCP60D.dll
+ 0001:0001aa70       ?OnHelp@CWinApp@@IAEXXZ    0041ba70 f   mfc42d:MFC42D.DLL
+ 0001:0001aa76       ?WinHelpA@CWinApp@@UAEXKI@Z 0041ba76 f   mfc42d:MFC42D.DLL
+ 0001:0001aa7c       ?OnDDECommand@CWinApp@@UAEHPAD@Z 0041ba7c f   mfc42d:MFC42D.DLL
+ 0001:0001aa82       ?DoWaitCursor@CWinApp@@UAEXH@Z 0041ba82 f   mfc42d:MFC42D.DLL
+ 0001:0001aa88       ?DoMessageBox@CWinApp@@UAEHPBDII@Z 0041ba88 f   mfc42d:MFC42D.DLL
+ 0001:0001aa8e       ?SaveAllModified@CWinApp@@UAEHXZ 0041ba8e f   mfc42d:MFC42D.DLL
+ 0001:0001aa94       ?InitApplication@CWinApp@@UAEHXZ 0041ba94 f   mfc42d:MFC42D.DLL
+ 0001:0001aa9a       ?AddToRecentFileList@CWinApp@@UAEXPBD@Z 0041ba9a f   mfc42d:MFC42D.DLL
+ 0001:0001aaa0       ?OpenDocumentFile@CWinApp@@UAEPAVCDocument@@PBD@Z 0041baa0 f   mfc42d:MFC42D.DLL
+ 0001:0001aaa6       ?Delete@CWinThread@@UAEXXZ 0041baa6 f   mfc42d:MFC42D.DLL
+ 0001:0001aaac       ?GetMainWnd@CWinThread@@UAEPAVCWnd@@XZ 0041baac f   mfc42d:MFC42D.DLL
+ 0001:0001aab2       ?ProcessMessageFilter@CWinThread@@UAEHHPAUtagMSG@@@Z 0041bab2 f   mfc42d:MFC42D.DLL
+ 0001:0001aab8       ?ProcessWndProcException@CWinApp@@UAEJPAVCException@@PBUtagMSG@@@Z 0041bab8 f   mfc42d:MFC42D.DLL
+ 0001:0001aabe       ?ExitInstance@CWinApp@@UAEHXZ 0041babe f   mfc42d:MFC42D.DLL
+ 0001:0001aac4       ?IsIdleMessage@CWinThread@@UAEHPAUtagMSG@@@Z 0041bac4 f   mfc42d:MFC42D.DLL
+ 0001:0001aaca       ?OnIdle@CWinApp@@UAEHJ@Z   0041baca f   mfc42d:MFC42D.DLL
+ 0001:0001aad0       ?PumpMessage@CWinThread@@UAEHXZ 0041bad0 f   mfc42d:MFC42D.DLL
+ 0001:0001aad6       ?PreTranslateMessage@CWinThread@@UAEHPAUtagMSG@@@Z 0041bad6 f   mfc42d:MFC42D.DLL
+ 0001:0001aadc       ?Run@CWinApp@@UAEHXZ       0041badc f   mfc42d:MFC42D.DLL
+ 0001:0001aae2       ?GetConnectionHook@CCmdTarget@@MAEPAUIConnectionPoint@@ABU_GUID@@@Z 0041bae2 f   mfc42d:MFC42D.DLL
+ 0001:0001aae8       ?GetExtraConnectionPoints@CCmdTarget@@MAEHPAVCPtrArray@@@Z 0041bae8 f   mfc42d:MFC42D.DLL
+ 0001:0001aaee       ?GetInterfaceHook@CCmdTarget@@UAEPAUIUnknown@@PBX@Z 0041baee f   mfc42d:MFC42D.DLL
+ 0001:0001aaf4       ?OnCreateAggregates@CCmdTarget@@UAEHXZ 0041baf4 f   mfc42d:MFC42D.DLL
+ 0001:0001aafa       ?GetEventSinkMap@CCmdTarget@@MBEPBUAFX_EVENTSINKMAP@@XZ 0041bafa f   mfc42d:MFC42D.DLL
+ 0001:0001ab00       ?GetInterfaceMap@CCmdTarget@@MBEPBUAFX_INTERFACEMAP@@XZ 0041bb00 f   mfc42d:MFC42D.DLL
+ 0001:0001ab06       ?GetConnectionMap@CCmdTarget@@MBEPBUAFX_CONNECTIONMAP@@XZ 0041bb06 f   mfc42d:MFC42D.DLL
+ 0001:0001ab0c       ?GetDispatchMap@CCmdTarget@@MBEPBUAFX_DISPMAP@@XZ 0041bb0c f   mfc42d:MFC42D.DLL
+ 0001:0001ab12       ?GetCommandMap@CCmdTarget@@MBEPBUAFX_OLECMDMAP@@XZ 0041bb12 f   mfc42d:MFC42D.DLL
+ 0001:0001ab18       ?GetTypeLib@CCmdTarget@@UAEJKPAPAUITypeLib@@@Z 0041bb18 f   mfc42d:MFC42D.DLL
+ 0001:0001ab1e       ?GetTypeLibCache@CCmdTarget@@UAEPAVCTypeLibCache@@XZ 0041bb1e f   mfc42d:MFC42D.DLL
+ 0001:0001ab24       ?GetTypeInfoCount@CCmdTarget@@UAEIXZ 0041bb24 f   mfc42d:MFC42D.DLL
+ 0001:0001ab2a       ?GetDispatchIID@CCmdTarget@@UAEHPAU_GUID@@@Z 0041bb2a f   mfc42d:MFC42D.DLL
+ 0001:0001ab30       ?IsInvokeAllowed@CCmdTarget@@UAEHJ@Z 0041bb30 f   mfc42d:MFC42D.DLL
+ 0001:0001ab36       ?OnFinalRelease@CCmdTarget@@UAEXXZ 0041bb36 f   mfc42d:MFC42D.DLL
+ 0001:0001ab3c       ?OnCmdMsg@CCmdTarget@@UAEHIHPAXPAUAFX_CMDHANDLERINFO@@@Z 0041bb3c f   mfc42d:MFC42D.DLL
+ 0001:0001ab42       ?Dump@CWinApp@@UBEXAAVCDumpContext@@@Z 0041bb42 f   mfc42d:MFC42D.DLL
+ 0001:0001ab48       ?AssertValid@CWinApp@@UBEXXZ 0041bb48 f   mfc42d:MFC42D.DLL
+ 0001:0001ab4e       ?Serialize@CObject@@UAEXAAVCArchive@@@Z 0041bb4e f   mfc42d:MFC42D.DLL
+ 0001:0001ab54       ?GetRuntimeClass@CWinApp@@UBEPAUCRuntimeClass@@XZ 0041bb54 f   mfc42d:MFC42D.DLL
+ 0001:0001ab5a       ??0CWinApp@@QAE@PBD@Z      0041bb5a f   mfc42d:MFC42D.DLL
+ 0001:0001ab60       ??3CObject@@SGXPAX@Z       0041bb60 f   mfc42d:MFC42D.DLL
+ 0001:0001ab66       ??1CWinApp@@UAE@XZ         0041bb66 f   mfc42d:MFC42D.DLL
+ 0001:0001ab6c       ?DoModal@CDialog@@UAEHXZ   0041bb6c f   mfc42d:MFC42D.DLL
+ 0001:0001ab72       ?Enable3dControls@CWinApp@@IAEHXZ 0041bb72 f   mfc42d:MFC42D.DLL
+ 0001:0001ab78       ??1CDialog@@UAE@XZ         0041bb78 f   mfc42d:MFC42D.DLL
+ 0001:0001ab7e       ??1CStatic@@UAE@XZ         0041bb7e f   mfc42d:MFC42D.DLL
+ 0001:0001ab84       ??1CEdit@@UAE@XZ           0041bb84 f   mfc42d:MFC42D.DLL
+ 0001:0001ab8a       ?PreInitDialog@CDialog@@MAEXXZ 0041bb8a f   mfc42d:MFC42D.DLL
+ 0001:0001ab90       ?OnCancel@CDialog@@MAEXXZ  0041bb90 f   mfc42d:MFC42D.DLL
+ 0001:0001ab96       ?OnOK@CDialog@@MAEXXZ      0041bb96 f   mfc42d:MFC42D.DLL
+ 0001:0001ab9c       ?OnSetFont@CDialog@@UAEXPAVCFont@@@Z 0041bb9c f   mfc42d:MFC42D.DLL
+ 0001:0001aba2       ?SetOccDialogInfo@CDialog@@MAEHPAU_AFX_OCC_DIALOG_INFO@@@Z 0041bba2 f   mfc42d:MFC42D.DLL
+ 0001:0001aba8       ?IsFrameWnd@CWnd@@UBEHXZ   0041bba8 f   mfc42d:MFC42D.DLL
+ 0001:0001abae       ?CheckAutoCenter@CDialog@@UAEHXZ 0041bbae f   mfc42d:MFC42D.DLL
+ 0001:0001abb4       ?OnChildNotify@CWnd@@MAEHIIJPAJ@Z 0041bbb4 f   mfc42d:MFC42D.DLL
+ 0001:0001abba       ?PostNcDestroy@CWnd@@MAEXXZ 0041bbba f   mfc42d:MFC42D.DLL
+ 0001:0001abc0       ?DefWindowProcA@CWnd@@MAEJIIJ@Z 0041bbc0 f   mfc42d:MFC42D.DLL
+ 0001:0001abc6       ?OnWndMsg@CWnd@@MAEHIIJPAJ@Z 0041bbc6 f   mfc42d:MFC42D.DLL
+ 0001:0001abcc       ?WindowProc@CWnd@@MAEJIIJ@Z 0041bbcc f   mfc42d:MFC42D.DLL
+ 0001:0001abd2       ?OnAmbientProperty@CWnd@@UAEHPAVCOleControlSite@@JPAUtagVARIANT@@@Z 0041bbd2 f   mfc42d:MFC42D.DLL
+ 0001:0001abd8       ?PreTranslateMessage@CDialog@@UAEHPAUtagMSG@@@Z 0041bbd8 f   mfc42d:MFC42D.DLL
+ 0001:0001abde       ?EndModalState@CWnd@@UAEXXZ 0041bbde f   mfc42d:MFC42D.DLL
+ 0001:0001abe4       ?BeginModalState@CWnd@@UAEXXZ 0041bbe4 f   mfc42d:MFC42D.DLL
+ 0001:0001abea       ?GetSuperWndProcAddr@CWnd@@MAEPAP6GJPAUHWND__@@IIJ@ZXZ 0041bbea f   mfc42d:MFC42D.DLL
+ 0001:0001abf0       ?OnNotify@CWnd@@MAEHIJPAJ@Z 0041bbf0 f   mfc42d:MFC42D.DLL
+ 0001:0001abf6       ?OnCommand@CWnd@@MAEHIJ@Z  0041bbf6 f   mfc42d:MFC42D.DLL
+ 0001:0001abfc       ?EndModalLoop@CWnd@@UAEXH@Z 0041bbfc f   mfc42d:MFC42D.DLL
+ 0001:0001ac02       ?ContinueModal@CWnd@@UAEHXZ 0041bc02 f   mfc42d:MFC42D.DLL
+ 0001:0001ac08       ?WinHelpA@CWnd@@UAEXKI@Z   0041bc08 f   mfc42d:MFC42D.DLL
+ 0001:0001ac0e       ?GetScrollBarCtrl@CWnd@@UBEPAVCScrollBar@@H@Z 0041bc0e f   mfc42d:MFC42D.DLL
+ 0001:0001ac14       ?OnToolHitTest@CWnd@@UBEHVCPoint@@PAUtagTOOLINFOA@@@Z 0041bc14 f   mfc42d:MFC42D.DLL
+ 0001:0001ac1a       ?CalcWindowRect@CWnd@@UAEXPAUtagRECT@@I@Z 0041bc1a f   mfc42d:MFC42D.DLL
+ 0001:0001ac20       ?PreCreateWindow@CWnd@@UAEHAAUtagCREATESTRUCTA@@@Z 0041bc20 f   mfc42d:MFC42D.DLL
+ 0001:0001ac26       ?DestroyWindow@CWnd@@UAEHXZ 0041bc26 f   mfc42d:MFC42D.DLL
+ 0001:0001ac2c       ?Create@CWnd@@UAEHPBD0KABUtagRECT@@PAV1@IPAUCCreateContext@@@Z 0041bc2c f   mfc42d:MFC42D.DLL
+ 0001:0001ac32       ?PreSubclassWindow@CWnd@@UAEXXZ 0041bc32 f   mfc42d:MFC42D.DLL
+ 0001:0001ac38       ?OnFinalRelease@CWnd@@UAEXXZ 0041bc38 f   mfc42d:MFC42D.DLL
+ 0001:0001ac3e       ?OnCmdMsg@CDialog@@UAEHIHPAXPAUAFX_CMDHANDLERINFO@@@Z 0041bc3e f   mfc42d:MFC42D.DLL
+ 0001:0001ac44       ?Dump@CDialog@@UBEXAAVCDumpContext@@@Z 0041bc44 f   mfc42d:MFC42D.DLL
+ 0001:0001ac4a       ?AssertValid@CDialog@@UBEXXZ 0041bc4a f   mfc42d:MFC42D.DLL
+ 0001:0001ac50       ?GetRuntimeClass@CDialog@@UBEPAUCRuntimeClass@@XZ 0041bc50 f   mfc42d:MFC42D.DLL
+ 0001:0001ac56       ?LoadIconA@CWinApp@@QBEPAUHICON__@@I@Z 0041bc56 f   mfc42d:MFC42D.DLL
+ 0001:0001ac5c       ?AfxGetApp@@YGPAVCWinApp@@XZ 0041bc5c f   mfc42d:MFC42D.DLL
+ 0001:0001ac62       ??0CEdit@@QAE@XZ           0041bc62 f   mfc42d:MFC42D.DLL
+ 0001:0001ac68       ??0CStatic@@QAE@XZ         0041bc68 f   mfc42d:MFC42D.DLL
+ 0001:0001ac6e       ??0CDialog@@QAE@IPAVCWnd@@@Z 0041bc6e f   mfc42d:MFC42D.DLL
+ 0001:0001ac74       ?DDX_Control@@YGXPAVCDataExchange@@HAAVCWnd@@@Z 0041bc74 f   mfc42d:MFC42D.DLL
+ 0001:0001ac7a       ?DoDataExchange@CWnd@@MAEXPAVCDataExchange@@@Z 0041bc7a f   mfc42d:MFC42D.DLL
+ 0001:0001ac80       ??3@YAXPAXPBDH@Z           0041bc80 f   mfc42d:MFC42D.DLL
+ 0001:0001ac86       ?SetTimer@CWnd@@QAEIIIP6GXPAUHWND__@@IIK@Z@Z 0041bc86 f   mfc42d:MFC42D.DLL
+ 0001:0001ac8c       ?SetDlgItemInt@CWnd@@QAEXHIH@Z 0041bc8c f   mfc42d:MFC42D.DLL
+ 0001:0001ac92       ?SetDlgItemTextA@CWnd@@QAEXHPBD@Z 0041bc92 f   mfc42d:MFC42D.DLL
+ 0001:0001ac98       ??2@YAPAXIPBDH@Z           0041bc98 f   mfc42d:MFC42D.DLL
+ 0001:0001ac9e       ?SetIcon@CWnd@@QAEPAUHICON__@@PAU2@H@Z 0041bc9e f   mfc42d:MFC42D.DLL
+ 0001:0001aca4       ?OnInitDialog@CDialog@@UAEHXZ 0041bca4 f   mfc42d:MFC42D.DLL
+ 0001:0001acaa       ?OnPaint@CWnd@@IAEXXZ      0041bcaa f   mfc42d:MFC42D.DLL
+ 0001:0001acb0       ??1CPaintDC@@UAE@XZ        0041bcb0 f   mfc42d:MFC42D.DLL
+ 0001:0001acb6       ?DrawIcon@CDC@@QAEHHHPAUHICON__@@@Z 0041bcb6 f   mfc42d:MFC42D.DLL
+ 0001:0001acbc       ?Height@CRect@@QBEHXZ      0041bcbc f   mfc42d:MFC42D.DLL
+ 0001:0001acc2       ?Width@CRect@@QBEHXZ       0041bcc2 f   mfc42d:MFC42D.DLL
+ 0001:0001acc8       ?GetClientRect@CWnd@@QBEXPAUtagRECT@@@Z 0041bcc8 f   mfc42d:MFC42D.DLL
+ 0001:0001acce       ??0CRect@@QAE@XZ           0041bcce f   mfc42d:MFC42D.DLL
+ 0001:0001acd4       ?SendMessageA@CWnd@@QAEJIIJ@Z 0041bcd4 f   mfc42d:MFC42D.DLL
+ 0001:0001acda       ?GetSafeHdc@CDC@@QBEPAUHDC__@@XZ 0041bcda f   mfc42d:MFC42D.DLL
+ 0001:0001ace0       ??0CPaintDC@@QAE@PAVCWnd@@@Z 0041bce0 f   mfc42d:MFC42D.DLL
+ 0001:0001ace6       ?IsIconic@CWnd@@QBEHXZ     0041bce6 f   mfc42d:MFC42D.DLL
+ 0001:0001acec       ?MessageBoxA@CWnd@@QAEHPBD0I@Z 0041bcec f   mfc42d:MFC42D.DLL
+ 0001:0001acf2       ?GetWindowTextA@CWnd@@QBEHPADH@Z 0041bcf2 f   mfc42d:MFC42D.DLL
+ 0001:0001acf8       ?SetWindowTextA@CWnd@@QAEXPBD@Z 0041bcf8 f   mfc42d:MFC42D.DLL
+ 0001:0001acfe       ?OnTimer@CWnd@@IAEXI@Z     0041bcfe f   mfc42d:MFC42D.DLL
+ 0001:0001ad10       _WinMain@16                0041bd10 f   mfcs42d:appmodul.obj
+ 0001:0001ad30       ?AfxInitialize@@YGHHK@Z    0041bd30 f   mfcs42d:appmodul.obj
+ 0001:0001adc6       _InitializeCriticalSection@4 0041bdc6 f   kernel32:KERNEL32.dll
+ 0001:0001adcc       _DeleteCriticalSection@4   0041bdcc f   kernel32:KERNEL32.dll
+ 0001:0001add2       _Sleep@4                   0041bdd2 f   kernel32:KERNEL32.dll
+ 0001:0001add8       _GetLastError@0            0041bdd8 f   kernel32:KERNEL32.dll
+ 0001:0001adde       _EnterCriticalSection@4    0041bdde f   kernel32:KERNEL32.dll
+ 0001:0001ade4       _LeaveCriticalSection@4    0041bde4 f   kernel32:KERNEL32.dll
+ 0001:0001adea       _WideCharToMultiByte@32    0041bdea f   kernel32:KERNEL32.dll
+ 0001:0001adf0       _MultiByteToWideChar@24    0041bdf0 f   kernel32:KERNEL32.dll
+ 0001:0001adf6       _SetCurrentDirectoryA@4    0041bdf6 f   kernel32:KERNEL32.dll
+ 0001:0001adfc       _FreeConsole@0             0041bdfc f   kernel32:KERNEL32.dll
+ 0001:0001ae02       _AllocConsole@0            0041be02 f   kernel32:KERNEL32.dll
+ 0001:0001ae08       _GetStdHandle@4            0041be08 f   kernel32:KERNEL32.dll
+ 0001:0001ae0e       _WriteFile@20              0041be0e f   kernel32:KERNEL32.dll
+ 0001:0001ae14       _CloseHandle@4             0041be14 f   kernel32:KERNEL32.dll
+ 0001:0001ae1a       _CreateDirectoryA@8        0041be1a f   kernel32:KERNEL32.dll
+ 0001:0001ae20       _OutputDebugStringA@4      0041be20 f   kernel32:KERNEL32.dll
+ 0001:0001ae26       _GetCurrentDirectoryA@8    0041be26 f   kernel32:KERNEL32.dll
+ 0001:0001ae2c       _DeleteFileA@4             0041be2c f   kernel32:KERNEL32.dll
+ 0001:0001ae32       _FindClose@4               0041be32 f   kernel32:KERNEL32.dll
+ 0001:0001ae38       _FindFirstFileA@8          0041be38 f   kernel32:KERNEL32.dll
+ 0001:0001ae3e       _RemoveDirectoryA@4        0041be3e f   kernel32:KERNEL32.dll
+ 0001:0001ae44       _FindNextFileA@8           0041be44 f   kernel32:KERNEL32.dll
+ 0001:0001ae4a       _SetFileAttributesA@8      0041be4a f   kernel32:KERNEL32.dll
+ 0001:0001ae50       _MoveFileA@8               0041be50 f   kernel32:KERNEL32.dll
+ 0001:0001ae56       _GlobalUnlock@4            0041be56 f   kernel32:KERNEL32.dll
+ 0001:0001ae5c       _GlobalLock@4              0041be5c f   kernel32:KERNEL32.dll
+ 0001:0001ae62       _GlobalAlloc@8             0041be62 f   kernel32:KERNEL32.dll
+ 0001:0001ae68       _QueryPerformanceFrequency@4 0041be68 f   kernel32:KERNEL32.dll
+ 0001:0001ae6e       _QueryPerformanceCounter@4 0041be6e f   kernel32:KERNEL32.dll
+ 0001:0001ae74       _GlobalMemoryStatus@4      0041be74 f   kernel32:KERNEL32.dll
+ 0001:0001ae7a       _CreateThread@24           0041be7a f   kernel32:KERNEL32.dll
+ 0001:0001ae80       _TerminateThread@8         0041be80 f   kernel32:KERNEL32.dll
+ 0001:0001ae86       _GetModuleHandleA@4        0041be86 f   kernel32:KERNEL32.dll
+ 0001:0001ae8c       _GetStartupInfoA@4         0041be8c f   kernel32:KERNEL32.dll
+ 0001:0001ae92       _MessageBoxA@16            0041be92 f   user32:USER32.dll
+ 0001:0001ae98       _GetSystemMetrics@4        0041be98 f   user32:USER32.dll
+ 0001:0001ae9e       _PostQuitMessage@4         0041be9e f   user32:USER32.dll
+ 0001:0001aea4       _ScreenToClient@8          0041bea4 f   user32:USER32.dll
+ 0001:0001aeaa       _GetCursorPos@4            0041beaa f   user32:USER32.dll
+ 0001:0001aeb0       _ClientToScreen@8          0041beb0 f   user32:USER32.dll
+ 0001:0001aeb6       _GetClientRect@8           0041beb6 f   user32:USER32.dll
+ 0001:0001aebc       _GetWindowRect@8           0041bebc f   user32:USER32.dll
+ 0001:0001aec2       _GetActiveWindow@0         0041bec2 f   user32:USER32.dll
+ 0001:0001aec8       _MoveWindow@24             0041bec8 f   user32:USER32.dll
+ 0001:0001aece       _SetWindowTextA@8          0041bece f   user32:USER32.dll
+ 0001:0001aed4       _GetDlgItem@8              0041bed4 f   user32:USER32.dll
+ 0001:0001aeda       _SendMessageA@16           0041beda f   user32:USER32.dll
+ 0001:0001aee0       _FindWindowA@8             0041bee0 f   user32:USER32.dll
+ 0001:0001aee6       _CloseClipboard@0          0041bee6 f   user32:USER32.dll
+ 0001:0001aeec       _SetClipboardData@8        0041beec f   user32:USER32.dll
+ 0001:0001aef2       _EmptyClipboard@0          0041bef2 f   user32:USER32.dll
+ 0001:0001aef8       _OpenClipboard@4           0041bef8 f   user32:USER32.dll
+ 0001:0001aefe       _GetSaveFileNameA@4        0041befe f   comdlg32:comdlg32.dll
+ 0001:0001af04       _GetOpenFileNameA@4        0041bf04 f   comdlg32:comdlg32.dll
+ 0001:0001af0a       _SHGetPathFromIDListA@8    0041bf0a f   shell32:SHELL32.dll
+ 0001:0001af10       _SHBrowseForFolderA@4      0041bf10 f   shell32:SHELL32.dll
+ 0001:0001af16       _CoUninitialize@0          0041bf16 f   ole32:ole32.dll
+ 0001:0001af1c       _CoCreateInstance@20       0041bf1c f   ole32:ole32.dll
+ 0001:0001af22       _CoInitialize@4            0041bf22 f   ole32:ole32.dll
+ 0001:0001af28       __stricmp                  0041bf28 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001af2e       __filelength               0041bf2e f   MSVCRTD:MSVCRTD.dll
+ 0001:0001af34       __fileno                   0041bf34 f   MSVCRTD:MSVCRTD.dll
+ 0001:0001af3a       __setmbcp                  0041bf3a f   MSVCRTD:MSVCRTD.dll
+ 0001:0001af40       ?AfxWinMain@@YGHPAUHINSTANCE__@@0PADH@Z 0041bf40 f   mfc42d:MFC42D.DLL
+ 0001:0001af46       ?AfxAssertFailedLine@@YGHPBDH@Z 0041bf46 f   mfc42d:MFC42D.DLL
+ 0001:0001af4c       ?AfxGetModuleState@@YGPAVAFX_MODULE_STATE@@XZ 0041bf4c f   mfc42d:MFC42D.DLL
+ 0001:0001d770       __enc$textbss$begin        0041e770     <linker-defined>
+ 0001:0002d770       __enc$textbss$end          0042e770     <linker-defined>
+ 0002:0000001c       ??_7cScript@@6B@           0042f01c     cScript.obj
+ 0002:00000020       ??_C@_0P@CNKE@NOT?5FOUND?5FILE?$AA@ 0042f020     cScript.obj
+ 0002:00000034       ??_C@_01LHO@r?$AA@         0042f034     cScript.obj
+ 0002:00000038       ??_7cDynamicScript@@6B@    0042f038     cScript.obj
+ 0002:0000003c       ??_7cSOCKET@@6B@           0042f03c     cSOCKET.obj
+ 0002:00000040       ??_C@_0BI@EFBJ@ERROR?5?3?5thread?5create?5?6?$AA@ 0042f040     cSOCKET.obj
+ 0002:0000005c       ??_C@_0BA@IMMJ@handShake?5Error?$AA@ 0042f05c     cSOCKET.obj
+ 0002:00000070       ??_C@_0P@PPKA@rsize?5?$DM?536?5?4?4?4?$AA@ 0042f070     cSOCKET.obj
+ 0002:00000084       ??_C@_0BJ@KCHB@ERROR?5?3?5connect?5?$FL?$CFd?0?$CFs?$FN?6?$AA@ 0042f084     cSOCKET.obj
+ 0002:000000a4       ??_C@_0BM@HOHM@?5set?5socket?5option?5error?53?5?$AA@ 0042f0a4     cSOCKET.obj
+ 0002:000000c8       ??_C@_0BM@GING@?5set?5socket?5option?5error?52?5?$AA@ 0042f0c8     cSOCKET.obj
+ 0002:000000ec       ??_C@_0BM@FDCJ@?5set?5socket?5option?5error?51?5?$AA@ 0042f0ec     cSOCKET.obj
+ 0002:00000110       ??_C@_0BE@GCAO@ERROR?5?3?5WSASocket?5?6?$AA@ 0042f110     cSOCKET.obj
+ 0002:00000128       ??_C@_0BF@BGGB@ERROR?5?3?5WSAStartUp?5?6?$AA@ 0042f128     cSOCKET.obj
+ 0002:00000144       ??_C@_00A@?$AA@            0042f144     cSOCKET.obj
+ 0002:00000148       ??_C@_0CF@JKOA@?5_wType?5?$FL0x?$CFx?$FN?5_wSize?5?$FL?$CFd?$FN?5size?5@ 0042f148     cSOCKET.obj
+ 0002:00000174       ??_C@_0DG@DOHP@MAX?5Packet?5BUFFER?3?5size?$FL?$CFd?$FN?5type@ 0042f174     cSOCKET.obj
+ 0002:000001b4       ??_C@_0EB@DMDA@?$KB?$NO?$KB?$NO?$KB?$NO?$KB?$NO?$KB?$NO?5?$LM?R?D?O?5?$LJ?$NN?$LK?$LJ?5?5?$KB?$NO?$KB?$NO?$KB?$NO?$KB?$NO?$KB?$NO@ 0042f1b4     cSOCKET.obj
+ 0002:00000204       ??_C@_0CO@KJFJ@ERROR?5ReallySend?5?3?5size?5?$CFd?0?5type@ 0042f204     cSOCKET.obj
+ 0002:0000023c       ??_C@_0BH@DKHO@ERROR?5?3?5Size?5Over?5?$FL?$CFd?$FN?$AA@ 0042f23c     cSOCKET.obj
+ 0002:00000258       ??_C@_0BK@JIOB@?$MA?L?$LL?s?G?Q?5?F?P?E?$LG?5?4?4?5?$FL0x?$CFx?$FN?$FL?$CFd?$FN?$AA@ 0042f258     cSOCKET.obj
+ 0002:00000278       ??_C@_0DD@GBOE@SERRRO?5?G?d?$LG?$NP?5?$HO?$HO?$HO?5recvbuf?4size?$CI?$CFd?$CJ@ 0042f278     cSOCKET.obj
+ 0002:000002b8       ??_C@_0EB@CEKO@?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NP?$KB?$NPSOCKET?5THR@ 0042f2b8     cSOCKET.obj
+ 0002:00000308       ??_C@_0BH@LOLK@IOTHREAD?5?$CFd?5?$CL?5?$CFd?5?$DO?5?$CFd?5?$AA@ 0042f308     cSOCKET.obj
+ 0002:00000324       ??_C@_0CM@DKNJ@?$KB?$NO?$KB?$NO?$KB?$NO?$KB?$NO?$KB?$NO?5?$KE?Q?$KE?Q?$CL?5in?5socket?5threa@ 0042f324     cSOCKET.obj
+ 0002:000006e0       ??_C@_0BM@LBCJ@?$CFd?9?$CF02d?9?$CF02d?5?$CF02d?3?$CF02d?3?$CF02d?$AA@ 0042f6e0     cSRVUTIL.obj
+ 0002:00000704       ??_C@_05NKBI@?5?$CFs?5?6?$AA@ 0042f704     cSRVUTIL.obj
+ 0002:00000710       ?messageMap@CStressTestClientApp@@1UAFX_MSGMAP@@B 0042f710     StressTestClient.obj
+ 0002:00000718       ?_messageEntries@CStressTestClientApp@@0QBUAFX_MSGMAP_ENTRY@@B 0042f718     StressTestClient.obj
+ 0002:00000754       ??_7CStressTestClientApp@@6B@ 0042f754     StressTestClient.obj
+ 0002:00000818       ?messageMap@CStressTestClientDlg@@1UAFX_MSGMAP@@B 0042f818     StressTestClientDlg.obj
+ 0002:00000820       ?_messageEntries@CStressTestClientDlg@@0QBUAFX_MSGMAP_ENTRY@@B 0042f820     StressTestClientDlg.obj
+ 0002:000008b4       ??_7CStressTestClientDlg@@6B@ 0042f8b4     StressTestClientDlg.obj
+ 0002:000009b8       ??_C@_0L@LFIN@config?4dat?$AA@ 0042f9b8     StressTestClientDlg.obj
+ 0002:000009c8       ??_C@_02JKAF@rb?$AA@       0042f9c8     StressTestClientDlg.obj
+ 0002:000009cc       ??_C@_0BD@BFKN@Stress?5Test?5Client?$AA@ 0042f9cc     StressTestClientDlg.obj
+ 0002:000009e4       ??_C@_0BA@GKGM@CONNECT?5FAIL?5?$CB?$CB?$AA@ 0042f9e4     StressTestClientDlg.obj
+ 0002:000009f8       ??_C@_0BK@GEEM@Do?5you?5start?5Stress?5Test?$DP?$AA@ 0042f9f8     StressTestClientDlg.obj
+ 0002:00000a18       ??_C@_07GOGD@START?$CB?$CB?$AA@ 0042fa18     StressTestClientDlg.obj
+ 0002:00000a24       ??_C@_02NGAF@wb?$AA@       0042fa24     StressTestClientDlg.obj
+ 0002:00000a28       ??_C@_02MECO@?$CFd?$AA@    0042fa28     StressTestClientDlg.obj
+ 0002:00000a2c       ??_C@_0BF@EPJF@Input?5Port?5Number?4?4?5?$AA@ 0042fa2c     StressTestClientDlg.obj
+ 0002:00000a48       ??_C@_0BF@HEB@Input?5IP?5Address?4?4?4?5?$AA@ 0042fa48     StressTestClientDlg.obj
+ 0002:00000a64       ??_7CClient@@6B@           0042fa64     StressTestClientDlg.obj
+ 0002:00000a68       ??_C@_0BH@NADP@?$CFd?3?$CFd?$FLevery?510?5second?$FN?$AA@ 0042fa68     StressTestClientDlg.obj
+ 0002:00000a84       ??_7TracerConsole@@6B@     0042fa84     Tracer.obj
+ 0002:00000a98       ??_7TracerFile@@6B@        0042fa98     Tracer.obj
+ 0002:00000aac       ??_C@_02JALM@a?$CL?$AA@    0042faac     Tracer.obj
+ 0002:00000ab0       ??_C@_0BC@FHB@?$CFs?2?$CFs_?$CF02d_?$CFd?4txt?$AA@ 0042fab0     Tracer.obj
+ 0002:00000ac8       ??_C@_05FIAL@?$CFs?2?$CFd?$AA@ 0042fac8     Tracer.obj
+ 0002:00000ad0       ??_C@_0BE@LDAD@current?5dir?5?$DN?5?$FL?$CFs?$FN?6?$AA@ 0042fad0     Tracer.obj
+ 0002:00000ae8       ??_C@_06HCOK@?$CFs?2Log?$AA@ 0042fae8     Tracer.obj
+ 0002:00000af0       ??_C@_03FEHG@Log?$AA@      0042faf0     Tracer.obj
+ 0002:00000af4       ??_7TracerTrace@@6B@       0042faf4     Tracer.obj
+ 0002:00000b08       ??_7TracerAll@@6B@         0042fb08     Tracer.obj
+ 0002:00000b1c       ??_7ITracer@@6B@           0042fb1c     Tracer.obj
+ 0002:00000b30       ??_C@_07POOI@?$FL?$CF06d?$FN?5?$AA@ 0042fb30     Tracer.obj
+ 0002:00000b3c       ??_C@_01BJG@?6?$AA@        0042fb3c     Tracer.obj
+ 0002:00000b40       ??_7DebugTracer@@6B@       0042fb40     Tracer.obj
+ 0002:00000b44       ??_C@_0BO@ILKK@Error?5in?5DebugTracer?3?3outputf?$AA@ 0042fb44     Tracer.obj
+ 0002:00000b68       ??_C@_0BO@ILGB@Error?5in?5DebugTracer?3?3outputc?$AA@ 0042fb68     Tracer.obj
+ 0002:00000b8c       ??_C@_0BN@PIOJ@Error?5in?5DebugTracer?3?3output?$AA@ 0042fb8c     Tracer.obj
+ 0002:00000bb0       ??_C@_05BEIB@?$FL?$CFd?$FN?5?$AA@ 0042fbb0     Tracer.obj
+ 0002:00000bb8       ??_7CTracerFromSaveLog@@6B@ 0042fbb8     TracerFromSaveLog.obj
+ 0002:00000bbc       ??_C@_08EIFL@?$CFs?2?$CFd_?$CFd?$AA@ 0042fbbc     TracerFromSaveLog.obj
+ 0002:00000bc8       ??_C@_0L@LKKK@?$CFs?2SaveLog?$AA@ 0042fbc8     TracerFromSaveLog.obj
+ 0002:00000bd8       ??_C@_08CLMG@?$FL?$CFd?$FN?5?$CFs?6?$AA@ 0042fbd8     TracerFromSaveLog.obj
+ 0002:000010b0       ??_C@_0BE@FJJP@Avail?5Memory?5?3?5?$CFfMB?$AA@ 004300b0     SFC.obj
+ 0002:000010c8       ??_C@_0BE@DDDK@Total?5Memory?5?3?5?$CFfMB?$AA@ 004300c8     SFC.obj
+ 0002:000010e0       __real@8@40098000000000000000 004300e0     SFC.obj
+ 0002:000010ec       ??_C@_0DL@JIHJ@?6?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?5Application?5Start@ 004300ec     SFC.obj
+ 0002:00001134       ??_C@_0O@MLDP@?$CFs?2result?4txt?$AA@ 00430134     SFC.obj
+ 0002:00001144       ??_C@_0DL@GOEJ@?6?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?$CK?5Application?5Close@ 00430144     SFC.obj
+ 0002:0000118c       ??_C@_0BF@KLDG@?6Total?5Memory?5?3?5?$CFfMB?$AA@ 0043018c     SFC.obj
+ 0002:000011a8       ??_C@_09GNHK@?$CFs?2?$CFs?4lnk?$AA@ 004301a8     SFC.obj
+ 0002:000011b4       ??_C@_0CL@POPG@Error?$CB?$CB?5pointer?5?$CFs?8s?5TAIL?5offset@ 004301b4     SFC.obj
+ 0002:000011e8       ??_C@_0CL@GJCP@Error?$CB?$CB?5pointer?5?$CFs?8s?5HEAD?5offset@ 004301e8     SFC.obj
+ 0002:0000121c       ??_C@_0CH@MHFE@Error?$CB?$CB?5pointer?5?$CFs?5are?5cMCU?8s?5Cl@ 0043021c     SFC.obj
+ 0002:0000124c       ??_C@_0BA@OPNK@cSTRING?3?3String?$AA@ 0043024c     SFC.obj
+ 0002:00001260       ??_C@_0O@FIAP@String?5Buffer?$AA@ 00430260     SFC.obj
+ 0002:00001270       ??_C@_0BJ@EKDD@cSTRING?3?3Add?5temp?5buffer?$AA@ 00430270     SFC.obj
+ 0002:00001290       ??_C@_0M@POCK@temp?5buffer?$AA@ 00430290     SFC.obj
+ 0002:000012a0       ??_C@_0BF@NPPG@cSTRINGS?3?3Sort?5Files?$AA@ 004302a0     SFC.obj
+ 0002:000012bc       ??_C@_02OOND@?4?4?$AA@     004302bc     SFC.obj
+ 0002:000012c0       ??_C@_01PJCK@?4?$AA@       004302c0     SFC.obj
+ 0002:000012c4       ??_C@_03HHKO@?$CFs?6?$AA@  004302c4     SFC.obj
+ 0002:000012c8       ??_C@_0BB@IBOE@cFILE?3?3Copt?5temp?$AA@ 004302c8     SFC.obj
+ 0002:000012dc       ??_C@_05KEJO@?$CFs?2?$CFs?$AA@ 004302dc     SFC.obj
+ 0002:000012e4       ??_C@_03DCMC@?$CK?4?$CK?$AA@ 004302e4     SFC.obj
+ 0002:000012e8       ??_C@_0L@NDPF@file?5names?$AA@ 004302e8     SFC.obj
+ 0002:000012f8       ??_C@_0BE@OLKP@merge?5file?$FL?$CFs?$FN?5info?$AA@ 004302f8     SFC.obj
+ 0002:00001310       ??_C@_0CC@FKKI@?8?$CFs?8?H?$KN?$MA?O?$MA?G?5?G?$PM?$LN?D?$MA?$LL?5?$LO?K?5?$LM?v?5?$LO?x?$LN?$MA?$LE?O?$LE?Y@ 00430310     SFC.obj
+ 0002:00001338       ??_C@_0BO@GFLH@?8?$CFs?8?5?H?$KN?$MA?O?$MA?$LL?5?C?$KD?$LP?o?5?$LM?v?5?$LO?x?$LN?$MA?$LE?O?$LE?Y?4?$AA@ 00430338     SFC.obj
+ 0002:0000135c       ??_C@_0BG@FCAG@Error?$CB?$CB?5in?5cNUX?3?3Open?$AA@ 0043035c     SFC.obj
+ 0002:00001378       ??_C@_0CK@MBEH@Error?5in?5cNUX?3?3Open?5?9?5?8?$CFs?8?5file?5@ 00430378     SFC.obj
+ 0002:000013ac       ??_C@_0CN@JPPN@Error?5in?5cNUX?3?3Open?5?9?5out?5of?5ran@ 004303ac     SFC.obj
+ 0002:000013e4       ??_C@_05IPJG@?$CFs?3?$CFs?$AA@ 004303e4     SFC.obj
+ 0002:000013ec       ??_C@_04OLJN@?$CF?42d?$AA@ 004303ec     SFC.obj
+ 0002:000013f4       ??_C@_02IAAH@wt?$AA@       004303f4     SFC.obj
+ 0002:000013f8       ??_C@_02JNFB@at?$AA@       004303f8     SFC.obj
+ 0002:000013fc       ??_C@_0BI@NADC@?$CFs?1backUp?1?$CFs?$FL?$CFs?$HO?$CFs?$FN?4txt?$AA@ 004303fc     SFC.obj
+ 0002:00001418       ??_C@_0BL@HIHH@?$CFs?1?$CFs?1backUp?1?$CFs?$FL?$CFs?$HO?$CFs?$FN?4txt?$AA@ 00430418     SFC.obj
+ 0002:00001438       ??_C@_0N@KPIH@?$CFs?1?$CFs?1?$CFs?4txt?$AA@ 00430438     SFC.obj
+ 0002:00001448       ??_C@_09IEOG@?$CFs?1?$CFs?4txt?$AA@ 00430448     SFC.obj
+ 0002:00001454       ??_C@_07CAGE@?$CD?$CD?$FL?$CFs?$FN?5?$AA@ 00430454     SFC.obj
+ 0002:00001460       ??_C@_07CBGD@_common?$AA@  00430460     SFC.obj
+ 0002:0000146c       ??_C@_0BE@LKAC@?$CFd?5Errors?5occured?$CB?$CB?$AA@ 0043046c     SFC.obj
+ 0002:00001484       ??_C@_0BH@CPFP@Please?5Check?5?$CC?$CFs?$CC?5File?$AA@ 00430484     SFC.obj
+ 0002:000014a0       ??_C@_0DC@OFJF@log?5?9?5?$CFd?$LD?b?5?$CF?42d?$LP?y?5?$CF?42d?$MA?O?5?$CF?42d?$LN?C?5@ 004304a0     SFC.obj
+ 0002:000014dc       ??_C@_0M@OLJN@DEBUGWINDOW?$AA@ 004304dc     SFC.obj
+ 0002:000014ec       ??_C@_0N@CKEH@Debug?5Window?$AA@ 004304ec     SFC.obj
+ 0002:000014fc       ??_C@_0BM@JBLB@Message?5from?5Message?5Hadler?$AA@ 004304fc     SFC.obj
+ 0002:00001520       ??_C@_0CA@HLKI@Test?$CB?$CB?5It?8s?5Check?5Point?5No?4?$CFd?$CB?$CB?$AA@ 00430520     SFC.obj
+ 0002:00001548       ??_C@_06ONKE@?$CInull?$CJ?$AA@ 00430548     SFC.obj
+ 0002:00001550       ??_C@_07NNP@Message?$AA@   00430550     SFC.obj
+ 0002:0000155c       ??_C@_07DAJE@?$CFs?5?9?5?$CFs?$AA@ 0043055c     SFC.obj
+ 0002:00001568       ??_C@_0BD@NFME@Error?5Message?5?9?5?$CFs?$AA@ 00430568     SFC.obj
+ 0002:00001580       ??_C@_0O@KIFD@Error?5Message?$AA@ 00430580     SFC.obj
+ 0002:00001590       ??_C@_0BK@INFJ@Message?5Handler?5Message?$CB?$CB?$AA@ 00430590     SFC.obj
+ 0002:000015b0       ??_C@_0O@NKPL@Unknown?5Error?$AA@ 004305b0     SFC.obj
+ 0002:000015c0       ??_C@_02HAGF@OK?$AA@       004305c0     SFC.obj
+ 0002:000015c4       ??_C@_0BI@PEFM@D3DERR_SCENE_END_FAILED?$AA@ 004305c4     SFC.obj
+ 0002:000015e0       ??_C@_0BK@MFPI@D3DERR_SCENE_BEGIN_FAILED?$AA@ 004305e0     SFC.obj
+ 0002:00001600       ??_C@_0BK@MACG@D3DERR_SCENE_NOT_IN_SCENE?$AA@ 00430600     SFC.obj
+ 0002:00001620       ??_C@_0BG@NLAI@D3DERR_SCENE_IN_SCENE?$AA@ 00430620     SFC.obj
+ 0002:0000163c       ??_C@_0BP@NABA@D3DERR_MATERIAL_GETDATA_FAILED?$AA@ 0043063c     SFC.obj
+ 0002:00001664       ??_C@_0BN@GEGP@D3DERR_MATRIX_GETDATA_FAILED?$AA@ 00430664     SFC.obj
+ 0002:00001688       ??_C@_0BO@NIBM@D3DERR_TEXTURE_GETSURF_FAILED?$AA@ 00430688     SFC.obj
+ 0002:000016ac       ??_C@_0BL@FKPD@D3DERR_TEXTURE_SWAP_FAILED?$AA@ 004306ac     SFC.obj
+ 0002:000016cc       ??_C@_0BK@DGHD@D3DRMERR_UNABLETOEXECUTE?$AA?$AA@ 004306cc     SFC.obj
+ 0002:000016ec       ??_C@_0BK@BFFH@D3DRMERR_BADMINORVERSION?$AA?$AA@ 004306ec     SFC.obj
+ 0002:0000170c       ??_C@_0BK@NADM@D3DRMERR_BADMAJORVERSION?$AA?$AA@ 0043070c     SFC.obj
+ 0002:0000172c       ??_C@_0BD@BLMP@D3DRMERR_BADVALUE?$AA?$AA@ 0043072c     SFC.obj
+ 0002:00001744       ??_C@_0BE@GKPE@D3DRMERR_BADDEVICE?$AA?$AA@ 00430744     SFC.obj
+ 0002:0000175c       ??_C@_0BC@CICJ@D3DRMERR_BADFILE?$AA?$AA@ 0043075c     SFC.obj
+ 0002:00001774       ??_C@_0BJ@KHBB@The?5file?5was?5not?5found?4?$AA?$AA@ 00430774     SFC.obj
+ 0002:00001794       ??_C@_0BF@CKLP@D3DRMERR_NOTDONEYET?$AA?$AA@ 00430794     SFC.obj
+ 0002:000017b0       ??_C@_0BD@IIDN@D3DRMERR_NOTFOUND?$AA?$AA@ 004307b0     SFC.obj
+ 0002:000017c8       ??_C@_0BD@POK@D3DRMERR_FACEUSED?$AA?$AA@ 004307c8     SFC.obj
+ 0002:000017e0       ??_C@_0BD@OKDK@D3DRMERR_BADALLOC?$AA?$AA@ 004307e0     SFC.obj
+ 0002:000017f8       ??_C@_0BC@MGJC@D3DRMERR_BADTYPE?$AA?$AA@ 004307f8     SFC.obj
+ 0002:00001810       ??_C@_0BE@MFLG@D3DRMERR_BADOBJECT?$AA?$AA@ 00430810     SFC.obj
+ 0002:00001828       ??_C@_0BJ@NKIN@D3DERR_LIGHT_SET_FAILED?$AA?$AA@ 00430828     SFC.obj
+ 0002:00001848       ??_C@_0CA@NDFE@D3DERR_MATERIAL_SETDATA_FAILED?$AA?$AA@ 00430848     SFC.obj
+ 0002:00001870       ??_C@_0CA@GPEG@D3DERR_MATERIAL_DESTROY_FAILED?$AA?$AA@ 00430870     SFC.obj
+ 0002:00001898       ??_C@_0BP@OKIA@D3DERR_MATERIAL_CREATE_FAILED?$AA?$AA@ 00430898     SFC.obj
+ 0002:000018c0       ??_C@_0BP@BIDG@D3DERR_SETVIEWPORTDATA_FAILED?$AA?$AA@ 004308c0     SFC.obj
+ 0002:000018e8       ??_C@_0BO@HJOA@D3DERR_MATRIX_SETDATA_FAILED?$AA?$AA@ 004308e8     SFC.obj
+ 0002:0000190c       ??_C@_0BO@MFPC@D3DERR_MATRIX_DESTROY_FAILED?$AA?$AA@ 0043090c     SFC.obj
+ 0002:00001930       ??_C@_0BN@FOPP@D3DERR_MATRIX_CREATE_FAILED?$AA?$AA@ 00430930     SFC.obj
+ 0002:00001954       ??_C@_0BM@CEBD@D3DERR_TEXTURE_LOAD_FAILED?$AA?$AA@ 00430954     SFC.obj
+ 0002:00001978       ??_C@_0BO@JAAG@D3DERR_TEXTURE_UNLOCK_FAILED?$AA?$AA@ 00430978     SFC.obj
+ 0002:0000199c       ??_C@_0BM@GGCO@D3DERR_TEXTURE_LOCK_FAILED?$AA?$AA@ 0043099c     SFC.obj
+ 0002:000019c0       ??_C@_0BP@IEMF@D3DERR_TEXTURE_DESTROY_FAILED?$AA?$AA@ 004309c0     SFC.obj
+ 0002:000019e8       ??_C@_0BO@GJIL@D3DERR_TEXTURE_CREATE_FAILED?$AA?$AA@ 004309e8     SFC.obj
+ 0002:00001a0c       ??_C@_0BG@EJNG@D3DERR_TEXTURELOCKED?$AA?$AA@ 00430a0c     SFC.obj
+ 0002:00001a28       ??_C@_0BL@EBJO@D3DERR_TEXTURE_NOT_LOCKED?$AA?$AA@ 00430a28     SFC.obj
+ 0002:00001a48       ??_C@_0BL@FKBI@D3DERR_TEXTURE_NO_SUPPORT?$AA?$AA@ 00430a48     SFC.obj
+ 0002:00001a68       ??_C@_0BP@GGPH@D3DERR_EXECUTE_CLIPPED_FAILED?$AA?$AA@ 00430a68     SFC.obj
+ 0002:00001a90       ??_C@_0BH@FPMN@D3DERR_EXECUTE_FAILED?$AA?$AA@ 00430a90     SFC.obj
+ 0002:00001aac       ??_C@_0BO@PLBL@D3DERR_EXECUTE_UNLOCK_FAILED?$AA?$AA@ 00430aac     SFC.obj
+ 0002:00001ad0       ??_C@_0BM@LOHM@D3DERR_EXECUTE_LOCK_FAILED?$AA?$AA@ 00430ad0     SFC.obj
+ 0002:00001af4       ??_C@_0BP@EIKO@D3DERR_EXECUTE_DESTROY_FAILED?$AA?$AA@ 00430af4     SFC.obj
+ 0002:00001b1c       ??_C@_0BO@CJG@D3DERR_EXECUTE_CREATE_FAILED?$AA?$AA@ 00430b1c     SFC.obj
+ 0002:00001b40       ??_C@_0BL@BDCH@D3DERR_EXECUTE_NOT_LOCKED?$AA?$AA@ 00430b40     SFC.obj
+ 0002:00001b60       ??_C@_0BH@BNFE@D3DERR_EXECUTE_LOCKED?$AA?$AA@ 00430b60     SFC.obj
+ 0002:00001b7c       ??_C@_0BI@DABC@D3DERR_BADMINORVERSION?$AA?$AA@ 00430b7c     SFC.obj
+ 0002:00001b98       ??_C@_0BI@PFHJ@D3DERR_BADMAJORVERSION?$AA?$AA@ 00430b98     SFC.obj
+ 0002:00001bb4       ??_C@_0EH@KEBA@Rectangle?5provided?5was?5not?5horiz@ 00430bb4     SFC.obj
+ 0002:00001c0c       ??_C@_0EO@BJGI@This?5surface?5can?5not?5be?5restored@ 00430c0c     SFC.obj
+ 0002:00001c6c       ??_C@_0HC@IMEL@Informs?5DirectDraw?5that?5the?5prev@ 00430c6c     SFC.obj
+ 0002:00001cf4       ??_C@_0CA@IJBK@Vertical?5blank?5is?5in?5progress?4?$AA?$AA@ 00430cf4     SFC.obj
+ 0002:00001d1c       ??_C@_0EF@FEKI@Bitmask?5in?5the?5pixel?5format?5requ@ 00430d1c     SFC.obj
+ 0002:00001d70       ??_C@_0DH@OHPK@FOURCC?5format?5requested?5is?5unsup@ 00430d70     SFC.obj
+ 0002:00001db4       ??_C@_0BH@OIBG@Action?5not?5supported?4?$AA?$AA@ 00430db4     SFC.obj
+ 0002:00001dd0       ??_C@_0CN@KJJG@Width?5requested?5by?5DirectDraw?5is@ 00430dd0     SFC.obj
+ 0002:00001e08       ??_C@_0FI@JDHA@Size?5requested?5by?5DirectDraw?5is?5@ 00430e08     SFC.obj
+ 0002:00001e74       ??_C@_0CO@JGCA@Height?5requested?5by?5DirectDraw?5i@ 00430e74     SFC.obj
+ 0002:00001eac       ??_C@_0CI@ENBM@The?5requested?5surface?5is?5not?5att@ 00430eac     SFC.obj
+ 0002:00001edc       ??_C@_0KG@HAEB@Access?5to?5this?5surface?5is?5being?5@ 00430edc     SFC.obj
+ 0002:00001fa4       ??_C@_0DM@FHGC@Access?5to?5surface?5refused?5becaus@ 00430fa4     SFC.obj
+ 0002:00001fec       ??_C@_0GC@NAKB@Access?5to?5this?5surface?5is?5being?5@ 00430fec     SFC.obj
+ 0002:00002064       ??_C@_0FH@MKKD@This?5surface?5is?5already?5a?5depend@ 00431064     SFC.obj
+ 0002:000020cc       ??_C@_0EK@FCAH@This?5surface?5is?5already?5attached@ 004310cc     SFC.obj
+ 0002:00002124       ??_C@_0DF@ECGF@Region?5passed?5to?5Clipper?3?3GetCli@ 00431124     SFC.obj
+ 0002:00002164       ??_C@_0DF@MFPM@This?5process?5already?5has?5created@ 00431164     SFC.obj
+ 0002:000021a4       ??_C@_0GC@JCLK@Access?5to?5this?5palette?5is?5being?5@ 004311a4     SFC.obj
+ 0002:0000221c       ??_C@_0EB@MNHN@Returned?5when?5GetOverlayPosition@ 0043121c     SFC.obj
+ 0002:0000226c       ??_C@_0DO@LOID@Can?5only?5have?5ony?5color?5key?5acti@ 0043126c     SFC.obj
+ 0002:000022b8       ??_C@_0DB@IBGK@The?5hardware?5does?5not?5support?5cl@ 004312b8     SFC.obj
+ 0002:000022f4       ??_C@_0EC@BCMK@DirectDraw?5does?5not?5have?5enough?5@ 004312f4     SFC.obj
+ 0002:00002344       ??_C@_0EN@OPCP@The?5hardware?5needed?5for?5the?5requ@ 00431344     SFC.obj
+ 0002:000023a0       ??_C@_0HP@OBII@Overlay?5surfaces?5could?5not?5be?5z?5@ 004313a0     SFC.obj
+ 0002:00002438       ??_C@_0FP@PCHK@Operation?5could?5not?5be?5carried?5o@ 00431438     SFC.obj
+ 0002:000024ac       ??_C@_0HF@PPAF@Operation?5could?5not?5be?5carried?5o@ 004314ac     SFC.obj
+ 0002:00002538       ??_C@_0DI@NFLD@The?5surface?5being?5used?5is?5not?5a?5@ 00431538     SFC.obj
+ 0002:0000257c       ??_C@_0HN@FFJN@Surface?5was?5not?5locked?4?5?5An?5atte@ 0043157c     SFC.obj
+ 0002:00002614       ??_C@_0BP@GACL@Requested?5item?5was?5not?5found?4?$AA?$AA@ 00431614     SFC.obj
+ 0002:0000263c       ??_C@_0ED@DNBA@An?5attempt?5has?5been?5made?5to?5flip@ 0043163c     SFC.obj
+ 0002:0000268c       ??_C@_0GH@JAAN@Operation?5could?5not?5be?5carried?5o@ 0043168c     SFC.obj
+ 0002:00002708       ??_C@_0EG@PNII@Returned?5when?5an?5overlay?5member?5@ 00431708     SFC.obj
+ 0002:0000275c       ??_C@_0GA@JDIF@DirectDrawSurface?5is?5not?5in?58?5bi@ 0043175c     SFC.obj
+ 0002:000027d0       ??_C@_0HH@KIKF@DirectDrawSurface?5is?5not?5in?54?5bi@ 004317d0     SFC.obj
+ 0002:00002860       ??_C@_0GL@MKDM@DirectDrawSurface?5is?5not?5in?54?5bi@ 00431860     SFC.obj
+ 0002:000028e0       ??_C@_0FJ@IKND@Operation?5could?5not?5be?5carried?5o@ 004318e0     SFC.obj
+ 0002:0000294c       ??_C@_0GA@DDDK@Operation?5could?5not?5be?5carried?5o@ 0043194c     SFC.obj
+ 0002:000029c0       ??_C@_0GN@LFJM@Operation?5could?5not?5be?5carried?5o@ 004319c0     SFC.obj
+ 0002:00002a44       ??_C@_0DD@DCCL@No?5hardware?5support?5for?516?5or?525@ 00431a44     SFC.obj
+ 0002:00002a84       ??_C@_0CN@CAME@No?5palette?5object?5attached?5to?5th@ 00431a84     SFC.obj
+ 0002:00002abc       ??_C@_0FP@DBCG@Operation?5could?5not?5be?5carried?5o@ 00431abc     SFC.obj
+ 0002:00002b30       ??_C@_0IC@PNEC@Returned?5when?5GetOverlayPosition@ 00431b30     SFC.obj
+ 0002:00002bcc       ??_C@_0FH@MFFK@Operation?5could?5not?5be?5carried?5o@ 00431bcc     SFC.obj
+ 0002:00002c34       ??_C@_0GI@HHHM@Clipper?5notification?5requires?5an@ 00431c34     SFC.obj
+ 0002:00002cb0       ??_C@_0BK@NIFJ@There?5is?5no?5GDI?5present?4?$AA?$AA@ 00431cb0     SFC.obj
+ 0002:00002cd0       ??_C@_0CN@JCJA@Flipping?5visible?5surfaces?5is?5not@ 00431cd0     SFC.obj
+ 0002:00002d08       ??_C@_0GN@NGG@Operation?5requires?5the?5applicati@ 00431d08     SFC.obj
+ 0002:00002d8c       ??_C@_0CD@IDMB@Software?5emulation?5not?5available@ 00431d8c     SFC.obj
+ 0002:00002db8       ??_C@_0GH@BMAJ@A?5hardware?9only?5DirectDraw?5objec@ 00431db8     SFC.obj
+ 0002:00002e34       ??_C@_0BN@GPP@No?5DirectDraw?5ROP?5hardware?4?$AA?$AA@ 00431e34     SFC.obj
+ 0002:00002e58       ??_C@_0CK@CDKH@No?5DC?5was?5ever?5created?5for?5this?5@ 00431e58     SFC.obj
+ 0002:00002e8c       ??_C@_0FL@FGLB@Create?5function?5called?5without?5D@ 00431e8c     SFC.obj
+ 0002:00002efc       ??_C@_0GH@POMM@Operation?5could?5not?5be?5carried?5o@ 00431efc     SFC.obj
+ 0002:00002f78       ??_C@_0CM@OMAB@Surface?5doesn?8t?5currently?5have?5a@ 00431f78     SFC.obj
+ 0002:00002fac       ??_C@_0GI@BDAL@Operation?5could?5not?5be?5carried?5o@ 00431fac     SFC.obj
+ 0002:00003028       ??_C@_0CP@OGMA@No?5clipper?5object?5attached?5to?5su@ 00432028     SFC.obj
+ 0002:00003060       ??_C@_0BI@FOAO@No?5cliplist?5available?4?$AA?$AA@ 00432060     SFC.obj
+ 0002:0000307c       ??_C@_0BO@OIGG@No?5blitter?5hardware?5present?4?$AA?$AA@ 0043207c     SFC.obj
+ 0002:000030a0       ??_C@_0GJ@FDHB@Operation?5could?5not?5be?5carried?5o@ 004320a0     SFC.obj
+ 0002:00003120       ??_C@_0BJ@BMEE@There?5is?5no?53D?5present?4?$AA?$AA@ 00432120     SFC.obj
+ 0002:00003140       ??_C@_0EN@ELIH@Operation?5could?5not?5be?5carried?5o@ 00432140     SFC.obj
+ 0002:0000319c       ??_C@_0CB@MLLB@Rectangle?5provided?5was?5invalid?4?$AA@ 0043219c     SFC.obj
+ 0002:000031c4       ??_C@_0GH@DDBN@Returned?5when?5the?5position?5of?5th@ 004321c4     SFC.obj
+ 0002:00003240       ??_C@_0CM@MBGD@The?5pixel?5format?5was?5invalid?5as?5@ 00432240     SFC.obj
+ 0002:00003274       ??_C@_0EF@ODHN@One?5or?5more?5of?5the?5parameters?5pa@ 00432274     SFC.obj
+ 0002:000032c8       ??_C@_0EG@NLJ@DirectDraw?5received?5a?5pointer?5th@ 004322c8     SFC.obj
+ 0002:0000331c       ??_C@_0DB@HCNM@DirectDraw?5does?5not?5support?5the?5@ 0043231c     SFC.obj
+ 0002:00003358       ??_C@_0FC@OPDP@The?5GUID?5passed?5to?5DirectDrawCre@ 00432358     SFC.obj
+ 0002:000033bc       ??_C@_0DE@LCDA@DirectDraw?5does?5not?5support?5the?5@ 004323bc     SFC.obj
+ 0002:000033fc       ??_C@_0EE@IPJK@One?5or?5more?5of?5the?5caps?5bits?5pas@ 004323fc     SFC.obj
+ 0002:00003450       ??_C@_0FB@ENCE@Unable?5to?5match?5primary?5surface?5@ 00432450     SFC.obj
+ 0002:000034b4       ??_C@_0EP@JFNC@This?5surface?5can?5not?5be?5restored@ 004324b4     SFC.obj
+ 0002:00003514       ??_C@_0GO@OLEA@HWND?5used?5by?5DirectDraw?5Cooperat@ 00432514     SFC.obj
+ 0002:00003598       ??_C@_0HJ@NBFH@The?5CooperativeLevel?5HWND?5has?5al@ 00432598     SFC.obj
+ 0002:0000362c       ??_C@_0ED@MID@Height?5of?5rectangle?5provided?5is?5@ 0043262c     SFC.obj
+ 0002:0000367c       ??_C@_0BC@FPFN@Generic?5failure?4?$AA?$AA@ 0043267c     SFC.obj
+ 0002:00003694       ??_C@_0FI@OPNG@An?5attempt?5was?5made?5to?5set?5the?5c@ 00432694     SFC.obj
+ 0002:00003700       ??_C@_0EI@DJDL@An?5exception?5was?5encountered?5whi@ 00432700     SFC.obj
+ 0002:00003758       ??_C@_0FJ@LIA@A?5DirectDraw?5object?5representing@ 00432758     SFC.obj
+ 0002:000037c4       ??_C@_0CF@KJPN@Support?5is?5currently?5not?5availab@ 004327c4     SFC.obj
+ 0002:000037f0       ??_C@_0DA@NDND@No?5src?5color?5key?5specified?5for?5t@ 004327f0     SFC.obj
+ 0002:0000382c       ??_C@_0GA@NADG@An?5attempt?5was?5made?5to?5set?5a?5cli@ 0043282c     SFC.obj
+ 0002:000038a0       ??_C@_0FB@FKBN@Can?8t?5duplicate?5primary?5?$CG?53D?5sur@ 004328a0     SFC.obj
+ 0002:00003904       ??_C@_0CG@BCBM@Windows?5can?5not?5create?5any?5more?5@ 00432904     SFC.obj
+ 0002:00003934       ??_C@_0DO@BGNF@This?5surface?5can?5not?5be?5detached@ 00432934     SFC.obj
+ 0002:00003980       ??_C@_0DM@MBHG@This?5surface?5can?5not?5be?5attached@ 00432980     SFC.obj
+ 0002:000039c8       ??_C@_0FK@LIIM@Return?5if?5a?5clipper?5object?5is?5at@ 004329c8     SFC.obj
+ 0002:00003a34       ??_C@_0CF@NPLB@This?5object?5is?5already?5initializ@ 00432a34     SFC.obj
+ 0002:00003a60       ??_C@_06KDFO@?$CF?42d?C?J?$AA@ 00432a60     SFC.obj
+ 0002:00003a68       ??_C@_07JEFN@?$CF?42d?$LK?P?5?$AA@ 00432a68     SFC.obj
+ 0002:00003a74       ??_C@_07HLGK@?$CF?42d?$LN?C?5?$AA@ 00432a74     SFC.obj
+ 0002:00003a80       ??_C@_07PIHI@?$CF?42d?$MA?O?5?$AA@ 00432a80     SFC.obj
+ 0002:00003a8c       ??_C@_07PILN@?$CF?42d?$LP?y?5?$AA@ 00432a8c     SFC.obj
+ 0002:00003a98       ??_C@_07MEFA@?$CF?42d?$LD?b?5?$AA@ 00432a98     SFC.obj
+ 0002:00003aa4       ??_C@_0CN@NPGB@?$FL?$CF?42d?$LD?b?5?$CF?42d?$LP?y?5?$CF?42d?$MA?O?5?$CF?42d?$LN?C?5?$CF?42@ 00432aa4     SFC.obj
+ 0002:00003adc       ??_C@_0BO@IMAJ@?$CF?42d?4?$CF?42d?4?$CF?42d?5?$CF?42d?4?$CF?42d?4?$CF?42d?$AA@ 00432adc     SFC.obj
+ 0002:00003b00       __real@8@400fa8c0000000000000 00432b00     SFC.obj
+ 0002:00003b10       __real@8@00000000000000000000 00432b10     SFC.obj
+ 0002:00003b1c       ??_C@_0BM@LHEI@Error?$CB?$CB?5in?5cTIMER?5?3?3?5cTIMER?$AA@ 00432b1c     SFC.obj
+ 0002:00003b40       ??_C@_0CM@JFEF@system?5not?5surpport?5QueryPerform@ 00432b40     SFC.obj
+ 0002:00003b74       ??_C@_0CN@EHPB@?$CK?$CK?5Frame?5skip?4?5start?$CB?$CB?5engaged?5f@ 00432b74     SFC.obj
+ 0002:00003bac       ??_C@_0BI@JNNO@?$CK?$CK?5Don?8t?5Frame?5skip?4?5?$CK?$CK?$AA@ 00432bac     SFC.obj
+ 0002:00003bc8       ??_C@_0BE@EEMF@Error?5in?5cMCU?3?3init?$AA@ 00432bc8     SFC.obj
+ 0002:00003be0       ??_C@_0BK@OFDB@Memory?5allocation?5Error?$CB?$CB?$AA@ 00432be0     SFC.obj
+ 0002:00003c00       ??_C@_0BD@BBAE@MCU?5?$CFs?8s?5m_pMemory?$AA@ 00432c00     SFC.obj
+ 0002:00003c18       ??_C@_0CO@NABK@MCU?5?$CFs?8s?5follow?5pointer?5TAIL?5off@ 00432c18     SFC.obj
+ 0002:00003c50       ??_C@_0CO@EHMD@MCU?5?$CFs?8s?5follow?5pointer?5HEAD?5off@ 00432c50     SFC.obj
+ 0002:00003c88       ??_C@_0BF@LBN@Error?5in?5cMCU?3?3alloc?$AA@ 00432c88     SFC.obj
+ 0002:00003ca4       ??_C@_0CA@GKFC@There?5are?5Exist?5Template?5Memory?$AA@ 00432ca4     SFC.obj
+ 0002:00003ccc       ??_C@_0BJ@OCLG@Error?5in?5cMCU?3?3TempAlloc?$AA@ 00432ccc     SFC.obj
+ 0002:00003cec       ??_C@_0CI@HMPJ@There?5are?5Already?5Exist?5Template@ 00432cec     SFC.obj
+ 0002:00003d1c       ??_C@_06OIHP@?$LP?n?$LP?$LF?$MA?Z?$AA@ 00432d1c     SFC.obj
+ 0002:00003d24       ??_C@_06FCFL@?$LA?$PM?$LI?$KO?$MA?Z?$AA@ 00432d24     SFC.obj
+ 0002:00003d2c       ??_C@_02OIMG@?$KC?N?$AA@   00432d2c     SFC.obj
+ 0002:00003d30       ??_C@_02ECFB@?$KC?O?$AA@   00432d30     SFC.obj
+ 0002:00003d34       ??_C@_02CFEE@?$KB?$KB?$AA@ 00432d34     SFC.obj
+ 0002:00003d38       ??_C@_07NPLF@dummy?$CB?$CB?$AA@ 00432d38     SFC.obj
+ 0002:00003d44       ??_C@_05CLBC@EMPTY?$AA@    00432d44     SFC.obj
+ 0002:00003d4c       _IID_IInitializeSpy        00432d4c     uuid:objidl_i.obj
+ 0002:00003d5c       _IID_IProcessInitControl   00432d5c     uuid:objidl_i.obj
+ 0002:00003d6c       _IID_IComThreadingInfo     00432d6c     uuid:objidl_i.obj
+ 0002:00003d7c       _IID_ISurrogateService     00432d7c     uuid:objidl_i.obj
+ 0002:00003d8c       _IID_IProcessLock          00432d8c     uuid:objidl_i.obj
+ 0002:00003d9c       _IID_IObjContext           00432d9c     uuid:objidl_i.obj
+ 0002:00003dac       _IID_IContext              00432dac     uuid:objidl_i.obj
+ 0002:00003dbc       _IID_IEnumContextProps     00432dbc     uuid:objidl_i.obj
+ 0002:00003dcc       _IID_IDummyHICONIncluder   00432dcc     uuid:objidl_i.obj
+ 0002:00003ddc       _IID_IThumbnailExtractor   00432ddc     uuid:objidl_i.obj
+ 0002:00003dec       _IID_AsyncIPipeDouble      00432dec     uuid:objidl_i.obj
+ 0002:00003dfc       _IID_IPipeDouble           00432dfc     uuid:objidl_i.obj
+ 0002:00003e0c       _IID_AsyncIPipeLong        00432e0c     uuid:objidl_i.obj
+ 0002:00003e1c       _IID_IPipeLong             00432e1c     uuid:objidl_i.obj
+ 0002:00003e2c       _IID_AsyncIPipeByte        00432e2c     uuid:objidl_i.obj
+ 0002:00003e3c       _IID_IPipeByte             00432e3c     uuid:objidl_i.obj
+ 0002:00003e4c       _IID_IAddrExclusionControl 00432e4c     uuid:objidl_i.obj
+ 0002:00003e5c       _IID_IAddrTrackingControl  00432e5c     uuid:objidl_i.obj
+ 0002:00003e6c       _IID_IForegroundTransfer   00432e6c     uuid:objidl_i.obj
+ 0002:00003e7c       _IID_IUrlMon               00432e7c     uuid:objidl_i.obj
+ 0002:00003e8c       _IID_IWaitMultiple         00432e8c     uuid:objidl_i.obj
+ 0002:00003e9c       _IID_IReleaseMarshalBuffers 00432e9c     uuid:objidl_i.obj
+ 0002:00003eac       _IID_IRpcHelper            00432eac     uuid:objidl_i.obj
+ 0002:00003ebc       _IID_ICallFactory          00432ebc     uuid:objidl_i.obj
+ 0002:00003ecc       _IID_IAsyncManager         00432ecc     uuid:objidl_i.obj
+ 0002:00003edc       _IID_ICancelMethodCalls    00432edc     uuid:objidl_i.obj
+ 0002:00003eec       _IID_ISynchronizeMutex     00432eec     uuid:objidl_i.obj
+ 0002:00003efc       _IID_ISynchronizeContainer 00432efc     uuid:objidl_i.obj
+ 0002:00003f0c       _IID_ISynchronizeEvent     00432f0c     uuid:objidl_i.obj
+ 0002:00003f1c       _IID_ISynchronizeHandle    00432f1c     uuid:objidl_i.obj
+ 0002:00003f2c       _IID_ISynchronize          00432f2c     uuid:objidl_i.obj
+ 0002:00003f3c       _IID_IDirectWriterLock     00432f3c     uuid:objidl_i.obj
+ 0002:00003f4c       _IID_IGlobalInterfaceTable 00432f4c     uuid:objidl_i.obj
+ 0002:00003f5c       _IID_ISurrogate            00432f5c     uuid:objidl_i.obj
+ 0002:00003f6c       _IID_IOplockStorage        00432f6c     uuid:objidl_i.obj
+ 0002:00003f7c       _IID_ITimeAndNoticeControl 00432f7c     uuid:objidl_i.obj
+ 0002:00003f8c       _IID_IBlockingLock         00432f8c     uuid:objidl_i.obj
+ 0002:00003f9c       _IID_ILayoutStorage        00432f9c     uuid:objidl_i.obj
+ 0002:00003fac       _IID_IProgressNotify       00432fac     uuid:objidl_i.obj
+ 0002:00003fbc       _IID_IFillLockBytes        00432fbc     uuid:objidl_i.obj
+ 0002:00003fcc       _IID_IRpcOptions           00432fcc     uuid:objidl_i.obj
+ 0002:00003fdc       _IID_IClassActivator       00432fdc     uuid:objidl_i.obj
+ 0002:00003fec       _IID_IServerSecurity       00432fec     uuid:objidl_i.obj
+ 0002:00003ffc       _IID_IClientSecurity       00432ffc     uuid:objidl_i.obj
+ 0002:0000400c       _IID_IChannelHook          0043300c     uuid:objidl_i.obj
+ 0002:0000401c       _IID_IPSFactoryBuffer      0043301c     uuid:objidl_i.obj
+ 0002:0000402c       _IID_IRpcStubBuffer        0043302c     uuid:objidl_i.obj
+ 0002:0000403c       _IID_IRpcProxyBuffer       0043303c     uuid:objidl_i.obj
+ 0002:0000404c       _IID_IRpcSyntaxNegotiate   0043304c     uuid:objidl_i.obj
+ 0002:0000405c       _IID_IRpcChannelBuffer3    0043305c     uuid:objidl_i.obj
+ 0002:0000406c       _IID_IAsyncRpcChannelBuffer 0043306c     uuid:objidl_i.obj
+ 0002:0000407c       _IID_IRpcChannelBuffer2    0043307c     uuid:objidl_i.obj
+ 0002:0000408c       _IID_IRpcChannelBuffer     0043308c     uuid:objidl_i.obj
+ 0002:0000409c       _IID_IMessageFilter        0043309c     uuid:objidl_i.obj
+ 0002:000040ac       _IID_IDataAdviseHolder     004330ac     uuid:objidl_i.obj
+ 0002:000040bc       _IID_IDataObject           004330bc     uuid:objidl_i.obj
+ 0002:000040cc       _IID_AsyncIAdviseSink2     004330cc     uuid:objidl_i.obj
+ 0002:000040dc       _IID_IAdviseSink2          004330dc     uuid:objidl_i.obj
+ 0002:000040ec       _IID_AsyncIAdviseSink      004330ec     uuid:objidl_i.obj
+ 0002:000040fc       _IID_IAdviseSink           004330fc     uuid:objidl_i.obj
+ 0002:0000410c       _IID_IRootStorage          0043310c     uuid:objidl_i.obj
+ 0002:0000411c       _IID_IEnumSTATDATA         0043311c     uuid:objidl_i.obj
+ 0002:0000412c       _IID_IEnumFORMATETC        0043312c     uuid:objidl_i.obj
+ 0002:0000413c       _IID_ILockBytes            0043313c     uuid:objidl_i.obj
+ 0002:0000414c       _IID_IPersistStorage       0043314c     uuid:objidl_i.obj
+ 0002:0000415c       _IID_IPersistFile          0043315c     uuid:objidl_i.obj
+ 0002:0000416c       _IID_IStorage              0043316c     uuid:objidl_i.obj
+ 0002:0000417c       _IID_IEnumSTATSTG          0043317c     uuid:objidl_i.obj
+ 0002:0000418c       _IID_IStream               0043318c     uuid:objidl_i.obj
+ 0002:0000419c       _IID_ISequentialStream     0043319c     uuid:objidl_i.obj
+ 0002:000041ac       _IID_IEnumString           004331ac     uuid:objidl_i.obj
+ 0002:000041bc       _IID_IROTData              004331bc     uuid:objidl_i.obj
+ 0002:000041cc       _IID_IMoniker              004331cc     uuid:objidl_i.obj
+ 0002:000041dc       _IID_IPersistStream        004331dc     uuid:objidl_i.obj
+ 0002:000041ec       _IID_IPersist              004331ec     uuid:objidl_i.obj
+ 0002:000041fc       _IID_IRunningObjectTable   004331fc     uuid:objidl_i.obj
+ 0002:0000420c       _IID_IRunnableObject       0043320c     uuid:objidl_i.obj
+ 0002:0000421c       _IID_IEnumMoniker          0043321c     uuid:objidl_i.obj
+ 0002:0000422c       _IID_IBindCtx              0043322c     uuid:objidl_i.obj
+ 0002:0000423c       _IID_IEnumUnknown          0043323c     uuid:objidl_i.obj
+ 0002:0000424c       _IID_IInternalUnknown      0043324c     uuid:objidl_i.obj
+ 0002:0000425c       _IID_AsyncIMultiQI         0043325c     uuid:objidl_i.obj
+ 0002:0000426c       _IID_IMultiQI              0043326c     uuid:objidl_i.obj
+ 0002:0000427c       _IID_IExternalConnection   0043327c     uuid:objidl_i.obj
+ 0002:0000428c       _IID_IStdMarshalInfo       0043328c     uuid:objidl_i.obj
+ 0002:0000429c       _IID_IMallocSpy            0043329c     uuid:objidl_i.obj
+ 0002:000042ac       _IID_IMalloc               004332ac     uuid:objidl_i.obj
+ 0002:000042bc       _IID_IMarshal2             004332bc     uuid:objidl_i.obj
+ 0002:000042cc       _IID_IMarshal              004332cc     uuid:objidl_i.obj
+ 0002:000042dc       _IID_IDsQueryColumnHandler 004332dc     uuid:shguids.obj
+ 0002:000042ec       _CLSID_DsFindFrsMembers    004332ec     uuid:shguids.obj
+ 0002:000042fc       _CLSID_DsFindDomainController 004332fc     uuid:shguids.obj
+ 0002:0000430c       _CLSID_DsFindAdvanced      0043330c     uuid:shguids.obj
+ 0002:0000431c       _CLSID_DsFindContainer     0043331c     uuid:shguids.obj
+ 0002:0000432c       _CLSID_DsFindVolume        0043332c     uuid:shguids.obj
+ 0002:0000433c       _CLSID_DsFindComputer      0043333c     uuid:shguids.obj
+ 0002:0000434c       _CLSID_DsFindPrinter       0043334c     uuid:shguids.obj
+ 0002:0000435c       _CLSID_DsFindPeople        0043335c     uuid:shguids.obj
+ 0002:0000436c       _CLSID_DsFindObjects       0043336c     uuid:shguids.obj
+ 0002:0000437c       _CLSID_DsQuery             0043337c     uuid:shguids.obj
+ 0002:0000438c       _IID_IQueryHandler         0043338c     uuid:shguids.obj
+ 0002:0000439c       _IID_IQueryFrame           0043339c     uuid:shguids.obj
+ 0002:000043ac       _IID_ICommonQuery          004333ac     uuid:shguids.obj
+ 0002:000043bc       _CLSID_CommonQuery         004333bc     uuid:shguids.obj
+ 0002:000043cc       _IID_IPersistQuery         004333cc     uuid:shguids.obj
+ 0002:000043dc       _IID_IQueryForm            004333dc     uuid:shguids.obj
+ 0002:000043ec       _CLSID_DsFolderProperties  004333ec     uuid:shguids.obj
+ 0002:000043fc       _CLSID_DsDisplaySpecifier  004333fc     uuid:shguids.obj
+ 0002:0000440c       _IID_IDsBrowseDomainTree   0043340c     uuid:shguids.obj
+ 0002:0000441c       _CLSID_DsDomainTreeBrowser 0043341c     uuid:shguids.obj
+ 0002:0000442c       _CLSID_DsPropertyPages     0043342c     uuid:shguids.obj
+ 0002:0000443c       _CLSID_MicrosoftDS         0043343c     uuid:shguids.obj
+ 0002:0000444c       _IID_IPrintDialogServices  0043344c     uuid:shguids.obj
+ 0002:0000445c       _IID_IPrintDialogCallback  0043345c     uuid:shguids.obj
+ 0002:0000446c       _SID_SCommDlgBrowser       0043346c     uuid:shguids.obj
+ 0002:0000447c       _CLSID_MenuBandSite        0043347c     uuid:shguids.obj
+ 0002:0000448c       _IID_IBanneredBar          0043348c     uuid:shguids.obj
+ 0002:0000449c       _CLSID_MenuToolbarBase     0043349c     uuid:shguids.obj
+ 0002:000044ac       _SID_SMenuBandTop          004334ac     uuid:shguids.obj
+ 0002:000044bc       _CGID_MENUDESKBAR          004334bc     uuid:shguids.obj
+ 0002:000044cc       _SID_MenuShellFolder       004334cc     uuid:shguids.obj
+ 0002:000044dc       _SID_SMenuBandBottom       004334dc     uuid:shguids.obj
+ 0002:000044ec       _SID_SMenuBandBottomSelected 004334ec     uuid:shguids.obj
+ 0002:000044fc       _SID_SMenuPopup            004334fc     uuid:shguids.obj
+ 0002:0000450c       _SID_SMenuBandParent       0043350c     uuid:shguids.obj
+ 0002:0000451c       _SID_SMenuBandChild        0043351c     uuid:shguids.obj
+ 0002:0000452c       _CLSID_ShellFldSetExt      0043352c     uuid:shguids.obj
+ 0002:0000453c       _IID_CDefView              0043353c     uuid:shguids.obj
+ 0002:0000454c       _CLSID_ISFBand             0043354c     uuid:shguids.obj
+ 0002:0000455c       _CLSID_QuickLinks          0043355c     uuid:shguids.obj
+ 0002:0000456c       _IID_IDocViewSite          0043356c     uuid:shguids.obj
+ 0002:0000457c       _SID_CtxQueryAssociations  0043357c     uuid:shguids.obj
+ 0002:0000458c       _BHID_StorageEnum          0043358c     uuid:shguids.obj
+ 0002:0000459c       _BHID_LinkTargetItem       0043359c     uuid:shguids.obj
+ 0002:000045ac       _BHID_Stream               004335ac     uuid:shguids.obj
+ 0002:000045bc       _BHID_Storage              004335bc     uuid:shguids.obj
+ 0002:000045cc       _BHID_SFViewObject         004335cc     uuid:shguids.obj
+ 0002:000045dc       _BHID_SFUIObject           004335dc     uuid:shguids.obj
+ 0002:000045ec       _BHID_SFObject             004335ec     uuid:shguids.obj
+ 0002:000045fc       _CLSID_NewMenu             004335fc     uuid:shguids.obj
+ 0002:0000460c       _CLSID_FolderItemsFDF      0043360c     uuid:shguids.obj
+ 0002:0000461c       _CLSID_FolderItem          0043361c     uuid:shguids.obj
+ 0002:0000462c       _SID_SGetViewFromViewDual  0043362c     uuid:shguids.obj
+ 0002:0000463c       _SID_STopWindow            0043363c     uuid:shguids.obj
+ 0002:0000464c       _IID_IFileSystemBindData   0043364c     uuid:shguids.obj
+ 0002:0000465c       _CLSID_CDocBrowsePropertyPage 0043365c     uuid:shguids.obj
+ 0002:0000466c       _CLSID_CImageBrowsePropertyPage 0043366c     uuid:shguids.obj
+ 0002:0000467c       _CLSID_CAnchorBrowsePropertyPage 0043367c     uuid:shguids.obj
+ 0002:0000468c       _IID_IDragSourceHelper     0043368c     uuid:shguids.obj
+ 0002:0000469c       _IID_IDropTargetHelper     0043369c     uuid:shguids.obj
+ 0002:000046ac       _CLSID_DragDropHelper      004336ac     uuid:shguids.obj
+ 0002:000046bc       _IID_IMountedVolume        004336bc     uuid:shguids.obj
+ 0002:000046cc       _CLSID_HWShellExecute      004336cc     uuid:shguids.obj
+ 0002:000046dc       _CLSID_MountedVolume       004336dc     uuid:shguids.obj
+ 0002:000046ec       _IID_IEnumExtraSearch      004336ec     uuid:shguids.obj
+ 0002:000046fc       _FMTID_Query               004336fc     uuid:shguids.obj
+ 0002:0000470c       _FMTID_Volume              0043370c     uuid:shguids.obj
+ 0002:0000471c       _FMTID_DRM                 0043371c     uuid:shguids.obj
+ 0002:0000472c       _FMTID_MUSIC               0043372c     uuid:shguids.obj
+ 0002:0000473c       _FMTID_WebView             0043373c     uuid:shguids.obj
+ 0002:0000474c       _FMTID_Misc                0043374c     uuid:shguids.obj
+ 0002:0000475c       _FMTID_Briefcase           0043375c     uuid:shguids.obj
+ 0002:0000476c       _FMTID_Displaced           0043376c     uuid:shguids.obj
+ 0002:0000477c       _FMTID_ImageProperties     0043377c     uuid:shguids.obj
+ 0002:0000478c       _FMTID_Storage             0043378c     uuid:shguids.obj
+ 0002:0000479c       _FMTID_ShellDetails        0043379c     uuid:shguids.obj
+ 0002:000047ac       _IID_IShellFolder2         004337ac     uuid:shguids.obj
+ 0002:000047bc       _CLSID_DocHostUIHandler    004337bc     uuid:shguids.obj
+ 0002:000047cc       _CLSID_DarwinAppPublisher  004337cc     uuid:shguids.obj
+ 0002:000047dc       _CLSID_ToolbarExtButtons   004337dc     uuid:shguids.obj
+ 0002:000047ec       _CLSID_MSOButtons          004337ec     uuid:shguids.obj
+ 0002:000047fc       _CLSID_InternetButtons     004337fc     uuid:shguids.obj
+ 0002:0000480c       _IID_INamedPropertyBag     0043380c     uuid:shguids.obj
+ 0002:0000481c       _CGID_ShortCut             0043381c     uuid:shguids.obj
+ 0002:0000482c       _CLSID_FileSysColumnProvider 0043382c     uuid:shguids.obj
+ 0002:0000483c       _CLSID_LinkColumnProvider  0043383c     uuid:shguids.obj
+ 0002:0000484c       _CLSID_DocFileColumnProvider 0043384c     uuid:shguids.obj
+ 0002:0000485c       _IID_IColumnProvider       0043385c     uuid:shguids.obj
+ 0002:0000486c       _CLSID_QueryAssociations   0043386c     uuid:shguids.obj
+ 0002:0000487c       _IID_IQueryAssociations    0043387c     uuid:shguids.obj
+ 0002:0000488c       _IID_IShellDetails3        0043388c     uuid:shguids.obj
+ 0002:0000489c       _IID_ISynchronizedCallBack 0043389c     uuid:shguids.obj
+ 0002:000048ac       _IID_IADesktopP2           004338ac     uuid:shguids.obj
+ 0002:000048bc       _IID_IActiveDesktopP       004338bc     uuid:shguids.obj
+ 0002:000048cc       _IID_IActiveDesktop        004338cc     uuid:shguids.obj
+ 0002:000048dc       _CLSID_ActiveDesktop       004338dc     uuid:shguids.obj
+ 0002:000048ec       _CLSID_FileTypes           004338ec     uuid:shguids.obj
+ 0002:000048fc       _SID_STopLevelBrowser      004338fc     uuid:shguids.obj
+ 0002:0000490c       _IID_IProgressDialog       0043390c     uuid:shguids.obj
+ 0002:0000491c       _CLSID_ProgressDialog      0043391c     uuid:shguids.obj
+ 0002:0000492c       _CLSID_ACLCustomMRU        0043392c     uuid:shguids.obj
+ 0002:0000493c       _CLSID_ACLMulti            0043393c     uuid:shguids.obj
+ 0002:0000494c       _CLSID_ACLMRU              0043394c     uuid:shguids.obj
+ 0002:0000495c       _CLSID_ACListISF           0043395c     uuid:shguids.obj
+ 0002:0000496c       _CLSID_ACLHistory          0043396c     uuid:shguids.obj
+ 0002:0000497c       _CLSID_AutoComplete        0043397c     uuid:shguids.obj
+ 0002:0000498c       _IID_ICurrentWorkingDirectory 0043398c     uuid:shguids.obj
+ 0002:0000499c       _IID_IACList2              0043399c     uuid:shguids.obj
+ 0002:000049ac       _IID_IACList               004339ac     uuid:shguids.obj
+ 0002:000049bc       _IID_IObjMgr               004339bc     uuid:shguids.obj
+ 0002:000049cc       _IID_IAutoCompList         004339cc     uuid:shguids.obj
+ 0002:000049dc       _CLSID_CURLSearchHook      004339dc     uuid:shguids.obj
+ 0002:000049ec       _CLSID_CUrlHistory         004339ec     uuid:shguids.obj
+ 0002:000049fc       _IID_IUniformResourceLocatorW 004339fc     uuid:shguids.obj
+ 0002:00004a0c       _IID_IUniformResourceLocatorA 00433a0c     uuid:shguids.obj
+ 0002:00004a1c       _CLSID_InternetShortcut    00433a1c     uuid:shguids.obj
+ 0002:00004a2c       _IID_IShellChangeNotify    00433a2c     uuid:shguids.obj
+ 0002:00004a3c       _IID_IDiscardableBrowserProperty 00433a3c     uuid:shguids.obj
+ 0002:00004a4c       _VID_ThumbStrip            00433a4c     uuid:shguids.obj
+ 0002:00004a5c       _VID_Thumbnails            00433a5c     uuid:shguids.obj
+ 0002:00004a6c       _VID_Tile                  00433a6c     uuid:shguids.obj
+ 0002:00004a7c       _VID_Details               00433a7c     uuid:shguids.obj
+ 0002:00004a8c       _VID_List                  00433a8c     uuid:shguids.obj
+ 0002:00004a9c       _VID_SmallIcons            00433a9c     uuid:shguids.obj
+ 0002:00004aac       _VID_LargeIcons            00433aac     uuid:shguids.obj
+ 0002:00004abc       _IID_IDefViewFrame         00433abc     uuid:shguids.obj
+ 0002:00004acc       _IID_IShellFolderBand      00433acc     uuid:shguids.obj
+ 0002:00004adc       _CLSID_MenuBand            00433adc     uuid:shguids.obj
+ 0002:00004aec       _CGID_DefView              00433aec     uuid:shguids.obj
+ 0002:00004afc       _SID_DefView               00433afc     uuid:shguids.obj
+ 0002:00004b0c       _IID_IContextMenu3         00433b0c     uuid:shguids.obj
+ 0002:00004b1c       _CLSID_ShellThumbnailDiskCache 00433b1c     uuid:shguids.obj
+ 0002:00004b2c       _IID_IEnumShellImageStore  00433b2c     uuid:shguids.obj
+ 0002:00004b3c       _IID_IShellImageStore      00433b3c     uuid:shguids.obj
+ 0002:00004b4c       _IID_IThumbnailCapture     00433b4c     uuid:shguids.obj
+ 0002:00004b5c       _IID_IRunnableTask         00433b5c     uuid:shguids.obj
+ 0002:00004b6c       _IID_IShellIconOverlayManager 00433b6c     uuid:shguids.obj
+ 0002:00004b7c       _CLSID_CFSIconOverlayManager 00433b7c     uuid:shguids.obj
+ 0002:00004b8c       _IID_IPersistFolder3       00433b8c     uuid:shguids.obj
+ 0002:00004b9c       _IID_IShellFolderViewCB    00433b9c     uuid:shguids.obj
+ 0002:00004bac       _IID_ICommDlgBrowser2      00433bac     uuid:shguids.obj
+ 0002:00004bbc       _IID_IShellIconOverlayIdentifier 00433bbc     uuid:shguids.obj
+ 0002:00004bcc       _IID_IShellIconOverlay     00433bcc     uuid:shguids.obj
+ 0002:00004bdc       _IID_IDockingWindowFrame   00433bdc     uuid:shguids.obj
+ 0002:00004bec       _IID_IDockingWindowSite    00433bec     uuid:shguids.obj
+ 0002:00004bfc       _IID_IInputObjectSite      00433bfc     uuid:shguids.obj
+ 0002:00004c0c       _IID_IInputObject          00433c0c     uuid:shguids.obj
+ 0002:00004c1c       _CLSID_StgFolder           00433c1c     uuid:shguids.obj
+ 0002:00004c2c       _CLSID_FolderShortcut      00433c2c     uuid:shguids.obj
+ 0002:00004c3c       _IID_IDefViewID            00433c3c     uuid:shguids.obj
+ 0002:00004c4c       _IID_IURLSearchHook2       00433c4c     uuid:shguids.obj
+ 0002:00004c5c       _IID_ISearchContext        00433c5c     uuid:shguids.obj
+ 0002:00004c6c       _IID_IURLSearchHook        00433c6c     uuid:shguids.obj
+ 0002:00004c7c       _IID_IResolveShellLink     00433c7c     uuid:shguids.obj
+ 0002:00004c8c       _IID_IShellLinkDataList    00433c8c     uuid:shguids.obj
+ 0002:00004c9c       _IID_IShellView2           00433c9c     uuid:shguids.obj
+ 0002:00004cac       _IID_IBriefcaseStg         00433cac     uuid:shguids.obj
+ 0002:00004cbc       _IID_IQueryInfo            00433cbc     uuid:shguids.obj
+ 0002:00004ccc       _IID_IRemoteComputer       00433ccc     uuid:shguids.obj
+ 0002:00004cdc       _IID_IShellCopyHookW       00433cdc     uuid:shguids.obj
+ 0002:00004cec       _IID_IShellExecuteHookW    00433cec     uuid:shguids.obj
+ 0002:00004cfc       _IID_IExtractIconW         00433cfc     uuid:shguids.obj
+ 0002:00004d0c       _IID_IShellLinkW           00433d0c     uuid:shguids.obj
+ 0002:00004d1c       _IID_IFileViewerW          00433d1c     uuid:shguids.obj
+ 0002:00004d2c       _IID_INewShortcutHookW     00433d2c     uuid:shguids.obj
+ 0002:00004d3c       _IID_IPropSheetPage        00433d3c     uuid:shguids.obj
+ 0002:00004d4c       _IID_IShellExecuteHookA    00433d4c     uuid:shguids.obj
+ 0002:00004d5c       _IID_IContextMenu2         00433d5c     uuid:shguids.obj
+ 0002:00004d6c       _IID_IFileViewerSite       00433d6c     uuid:shguids.obj
+ 0002:00004d7c       _IID_IEnumIDList           00433d7c     uuid:shguids.obj
+ 0002:00004d8c       _IID_ICommDlgBrowser       00433d8c     uuid:shguids.obj
+ 0002:00004d9c       _IID_IFileViewerA          00433d9c     uuid:shguids.obj
+ 0002:00004dac       _IID_IShellCopyHookA       00433dac     uuid:shguids.obj
+ 0002:00004dbc       _IID_IShellLinkA           00433dbc     uuid:shguids.obj
+ 0002:00004dcc       _IID_IDelayedRelease       00433dcc     uuid:shguids.obj
+ 0002:00004ddc       _IID_IShellDetails         00433ddc     uuid:shguids.obj
+ 0002:00004dec       _IID_IExtractIconA         00433dec     uuid:shguids.obj
+ 0002:00004dfc       _IID_IPersistFolder        00433dfc     uuid:shguids.obj
+ 0002:00004e0c       _IID_IShellPropSheetExt    00433e0c     uuid:shguids.obj
+ 0002:00004e1c       _IID_IShellExtInit         00433e1c     uuid:shguids.obj
+ 0002:00004e2c       _IID_IShellFolder          00433e2c     uuid:shguids.obj
+ 0002:00004e3c       _IID_IShellIcon            00433e3c     uuid:shguids.obj
+ 0002:00004e4c       _IID_IContextMenu          00433e4c     uuid:shguids.obj
+ 0002:00004e5c       _IID_IShellView            00433e5c     uuid:shguids.obj
+ 0002:00004e6c       _IID_IShellBrowser         00433e6c     uuid:shguids.obj
+ 0002:00004e7c       _IID_INewShortcutHookA     00433e7c     uuid:shguids.obj
+ 0002:00004e8c       _CGID_ExplorerBarDoc       00433e8c     uuid:shguids.obj
+ 0002:00004e9c       _CGID_ShellServiceObject   00433e9c     uuid:shguids.obj
+ 0002:00004eac       _CGID_ShellDocView         00433eac     uuid:shguids.obj
+ 0002:00004ebc       _CGID_Explorer             00433ebc     uuid:shguids.obj
+ 0002:00004ecc       _FMTID_InternetSite        00433ecc     uuid:shguids.obj
+ 0002:00004edc       _FMTID_Intshcut            00433edc     uuid:shguids.obj
+ 0002:00004eec       _CATID_CommBand            00433eec     uuid:shguids.obj
+ 0002:00004efc       _CATID_InfoBand            00433efc     uuid:shguids.obj
+ 0002:00004f0c       _CATID_DeskBand            00433f0c     uuid:shguids.obj
+ 0002:00004f1c       _CATID_BrowseInPlace       00433f1c     uuid:shguids.obj
+ 0002:00004f2c       _CATID_BrowsableShellExt   00433f2c     uuid:shguids.obj
+ 0002:00004f3c       _CLSID_MyDocuments         00433f3c     uuid:shguids.obj
+ 0002:00004f4c       _CLSID_Printers            00433f4c     uuid:shguids.obj
+ 0002:00004f5c       _CLSID_ControlPanel        00433f5c     uuid:shguids.obj
+ 0002:00004f6c       _CLSID_RecycleBin          00433f6c     uuid:shguids.obj
+ 0002:00004f7c       _CLSID_ShellFSFolder       00433f7c     uuid:shguids.obj
+ 0002:00004f8c       _CLSID_Internet            00433f8c     uuid:shguids.obj
+ 0002:00004f9c       _CLSID_MyComputer          00433f9c     uuid:shguids.obj
+ 0002:00004fac       _CLSID_NetworkShare        00433fac     uuid:shguids.obj
+ 0002:00004fbc       _CLSID_NetworkServer       00433fbc     uuid:shguids.obj
+ 0002:00004fcc       _CLSID_NetworkDomain       00433fcc     uuid:shguids.obj
+ 0002:00004fdc       _CLSID_NetworkPlaces       00433fdc     uuid:shguids.obj
+ 0002:00004fec       _CLSID_ShellLink           00433fec     uuid:shguids.obj
+ 0002:00004ffc       _CLSID_ShellDesktop        00433ffc     uuid:shguids.obj
+ 0002:00005050       _IID_IDocHostUIHandlerDispatch 00434050     mfcs42d:stdafx.obj
+ 0002:00005060       _IID_IInternalConnection   00434060     mfcs42d:stdafx.obj
+ 0002:00005070       _IID_IAxWinAmbientDispatch 00434070     mfcs42d:stdafx.obj
+ 0002:00005080       _IID_IAxWinHostWindow      00434080     mfcs42d:stdafx.obj
+ 0002:00005090       _IID_IRegistrar            00434090     mfcs42d:stdafx.obj
+ 0002:000050a0       _CLSID_Registrar           004340a0     mfcs42d:stdafx.obj
+ 0002:000050b0       _LIBID_ATLLib              004340b0     mfcs42d:stdafx.obj
+ 0003:00000000       ___xc_a                    00436000     MSVCRTD:cinitexe.obj
+ 0003:00000324       ___xc_z                    00436324     MSVCRTD:cinitexe.obj
+ 0003:00000428       ___xi_a                    00436428     MSVCRTD:cinitexe.obj
+ 0003:0000052c       ___xi_z                    0043652c     MSVCRTD:cinitexe.obj
+ 0003:00000748       ?l_iPort@@3HA              00436748     StressTestClientDlg.obj
+ 0003:00000760       ?__LINE__Var@?1??OnInitDialog@CStressTestClientDlg@@MAEHXZ@4FA 00436760     StressTestClientDlg.obj
+ 0003:00000764       ?__LINE__Var@?1??ConnectServer@CStressTestClientDlg@@QAEHXZ@4FA 00436764     StressTestClientDlg.obj
+ 0003:00000768       ?bRUNAPPLICATION@@3HA      00436768     SFC.obj
+ 0003:0000076c       ?bACTIVEAPP@@3HA           0043676c     SFC.obj
+ 0003:00000770       ?s_bIsActive@cMSG@@2HA     00436770     SFC.obj
+ 0003:00000774       ?l_aiMonthDays@@3PAHA      00436774     SFC.obj
+ 0003:000007c0       ___defaultmatherr          004367c0     MSVCRTD:merr.obj
+ 0003:000007c8       ?GUID_ATLVer30@ATL@@3U_GUID@@A 004367c8     mfcs42d:stdafx.obj
+ 0003:00000914       ?m_pStrChar@cSRVUTIL@@2PADA 00436914     cSRVUTIL.obj
+ 0003:00000d14       ?m_pStrWChar@cSRVUTIL@@2PAGA 00436d14     cSRVUTIL.obj
+ 0003:00001780       ?theApp@@3VCStressTestClientApp@@A 00437780     StressTestClient.obj
+ 0003:00001870       ?cLOG@@3PAVDebugTracer@@A  00437870     StressTestClientDlg.obj
+ 0003:00001874       ?m_pClient@@3PAVCClient@@A 00437874     StressTestClientDlg.obj
+ 0003:00001880       ?s_csLogFile@cMSG@@2U_RTL_CRITICAL_SECTION@@A 00437880     SFC.obj
+ 0003:00001898       ?g_strLogFolder@@3PADA     00437898     SFC.obj
+ 0003:00001c98       ?msgBuffer@cMSG@@2PADA     00437c98     SFC.obj
+ 0003:00002498       ?s_strText2@CTimeInfo@@2PADA 00438498     SFC.obj
+ 0003:000024d4       ?SortTerm@cFOLDER@@2GA     004384d4     SFC.obj
+ 0003:000028d8       ?s_strLogFile@cMSG@@2PADA  004388d8     SFC.obj
+ 0003:00002cd8       ?s_llTps@cTIMER@@0_JA      00438cd8     SFC.obj
+ 0003:000030e0       ?templateTimer@@3VcTIMER@@A 004390e0     SFC.obj
+ 0003:00003710       ?tempsfc@@3VcSFC@@A        00439710     SFC.obj
+ 0003:00003718       ?s_fileCLog@cMSG@@2VcFILE@@A 00439718     SFC.obj
+ 0003:00003730       ?s_strText@CTimeInfo@@2PADA 00439730     SFC.obj
+ 0003:00003b70       ?s_fileLog@cMSG@@2VcFILE@@A 00439b70     SFC.obj
+ 0003:00003b88       ?g_log@@3VCLogManager@@A   00439b88     SFC.obj
+ 0003:00006a10       ?g_iFrameCounter@@3HA      0043ca10     SFC.obj
+ 0003:00006a14       ?g_iScreenWidth@@3HA       0043ca14     SFC.obj
+ 0003:00006a18       ?g_iScreenHeight@@3HA      0043ca18     SFC.obj
+ 0003:00006a1c       ?destFolder@@3PADA         0043ca1c     SFC.obj
+ 0003:00006a20       ?hDEBUGWND@cMSG@@2PAUHWND__@@A 0043ca20     SFC.obj
+ 0003:00006a28       ?s_iTps@cTIMER@@0HA        0043ca28     SFC.obj
+ 0003:00006a2c       ?s_iFps@cTIMER@@0HA        0043ca2c     SFC.obj
+ 0003:00006a30       ?s_iFrameCounter@cTIMER@@0HA 0043ca30     SFC.obj
+ 0003:00006a34       ?s_iLastTime@cTIMER@@0HA   0043ca34     SFC.obj
+ 0003:00007a90       __dowildcard               0043da90     MSVCRTD:wildcard.obj
+ 0003:00007a94       __newmode                  0043da94     MSVCRTD:_newmode.obj
+ 0003:00007a98       __commode                  0043da98     MSVCRTD:xncommod.obj
+ 0003:00007a9c       __fmode                    0043da9c     MSVCRTD:xtxtmode.obj
+ 0003:00007aa0       __afxForceEXCLUDE          0043daa0     mfcs42d:nolib.obj
+ 0003:00007aa4       ?ATL_CREATE_OBJECT@CComApartment@ATL@@2IA 0043daa4     mfcs42d:stdafx.obj
+ 0003:00007aa8       ?m_libid@CComModule@ATL@@2U_GUID@@A 0043daa8     mfcs42d:stdafx.obj
+ 0003:00007ab8       ?_pModule@ATL@@3PAVCComModule@1@A 0043dab8     mfcs42d:stdafx.obj
+ 0003:00007abc       __afxForceSTDAFX           0043dabc     mfcs42d:stdafx.obj
+ 0003:00007ac0       ?_afxInitAppState@@3DA     0043dac0     mfcs42d:appmodul.obj
+ 0003:00007ae0       ?s_tempStr@?1??_ms@@YAPADPADZZ@4PADA 0043dae0     <common>
+ 0003:00007fb4       __adjust_fdiv              0043dfb4     <common>
+ 0003:00007fc0       ___onexitend               0043dfc0     <common>
+ 0003:00007fd0       ___onexitbegin             0043dfd0     <common>
+ 0004:00000000       __IMPORT_DESCRIPTOR_WS2_32 0043e000     ws2_32:WS2_32.dll
+ 0004:00000014       __IMPORT_DESCRIPTOR_WINMM  0043e014     winmm:WINMM.dll
+ 0004:00000028       __IMPORT_DESCRIPTOR_ssl    0043e028     ssl:ssl.dll
+ 0004:0000003c       __IMPORT_DESCRIPTOR_MSVCRTD 0043e03c     MSVCRTD:MSVCRTD.dll
+ 0004:00000050       __IMPORT_DESCRIPTOR_MSVCP60D 0043e050     msvcprtd:MSVCP60D.dll
+ 0004:00000064       __IMPORT_DESCRIPTOR_MFC42D 0043e064     mfc42d:MFC42D.DLL
+ 0004:00000078       __IMPORT_DESCRIPTOR_KERNEL32 0043e078     kernel32:KERNEL32.dll
+ 0004:0000008c       __IMPORT_DESCRIPTOR_USER32 0043e08c     user32:USER32.dll
+ 0004:000000a0       __IMPORT_DESCRIPTOR_comdlg32 0043e0a0     comdlg32:comdlg32.dll
+ 0004:000000b4       __IMPORT_DESCRIPTOR_SHELL32 0043e0b4     shell32:SHELL32.dll
+ 0004:000000c8       __IMPORT_DESCRIPTOR_ole32  0043e0c8     ole32:ole32.dll
+ 0004:000000dc       __NULL_IMPORT_DESCRIPTOR   0043e0dc     ws2_32:WS2_32.dll
+ 0004:000007c0       __imp__FindClose@4         0043e7c0     kernel32:KERNEL32.dll
+ 0004:000007c4       __imp__DeleteCriticalSection@4 0043e7c4     kernel32:KERNEL32.dll
+ 0004:000007c8       __imp__Sleep@4             0043e7c8     kernel32:KERNEL32.dll
+ 0004:000007cc       __imp__GetStartupInfoA@4   0043e7cc     kernel32:KERNEL32.dll
+ 0004:000007d0       __imp__GetModuleHandleA@4  0043e7d0     kernel32:KERNEL32.dll
+ 0004:000007d4       __imp__TerminateThread@8   0043e7d4     kernel32:KERNEL32.dll
+ 0004:000007d8       __imp__CreateThread@24     0043e7d8     kernel32:KERNEL32.dll
+ 0004:000007dc       __imp__GlobalMemoryStatus@4 0043e7dc     kernel32:KERNEL32.dll
+ 0004:000007e0       __imp__QueryPerformanceCounter@4 0043e7e0     kernel32:KERNEL32.dll
+ 0004:000007e4       __imp__QueryPerformanceFrequency@4 0043e7e4     kernel32:KERNEL32.dll
+ 0004:000007e8       __imp__GlobalAlloc@8       0043e7e8     kernel32:KERNEL32.dll
+ 0004:000007ec       __imp__GlobalLock@4        0043e7ec     kernel32:KERNEL32.dll
+ 0004:000007f0       __imp__GlobalUnlock@4      0043e7f0     kernel32:KERNEL32.dll
+ 0004:000007f4       __imp__MoveFileA@8         0043e7f4     kernel32:KERNEL32.dll
+ 0004:000007f8       __imp__SetFileAttributesA@8 0043e7f8     kernel32:KERNEL32.dll
+ 0004:000007fc       __imp__FindNextFileA@8     0043e7fc     kernel32:KERNEL32.dll
+ 0004:00000800       __imp__RemoveDirectoryA@4  0043e800     kernel32:KERNEL32.dll
+ 0004:00000804       __imp__FindFirstFileA@8    0043e804     kernel32:KERNEL32.dll
+ 0004:00000808       __imp__InitializeCriticalSection@4 0043e808     kernel32:KERNEL32.dll
+ 0004:0000080c       __imp__DeleteFileA@4       0043e80c     kernel32:KERNEL32.dll
+ 0004:00000810       __imp__GetCurrentDirectoryA@8 0043e810     kernel32:KERNEL32.dll
+ 0004:00000814       __imp__OutputDebugStringA@4 0043e814     kernel32:KERNEL32.dll
+ 0004:00000818       __imp__CreateDirectoryA@8  0043e818     kernel32:KERNEL32.dll
+ 0004:0000081c       __imp__CloseHandle@4       0043e81c     kernel32:KERNEL32.dll
+ 0004:00000820       __imp__WriteFile@20        0043e820     kernel32:KERNEL32.dll
+ 0004:00000824       __imp__GetStdHandle@4      0043e824     kernel32:KERNEL32.dll
+ 0004:00000828       __imp__AllocConsole@0      0043e828     kernel32:KERNEL32.dll
+ 0004:0000082c       __imp__FreeConsole@0       0043e82c     kernel32:KERNEL32.dll
+ 0004:00000830       __imp__SetCurrentDirectoryA@4 0043e830     kernel32:KERNEL32.dll
+ 0004:00000834       __imp__MultiByteToWideChar@24 0043e834     kernel32:KERNEL32.dll
+ 0004:00000838       __imp__WideCharToMultiByte@32 0043e838     kernel32:KERNEL32.dll
+ 0004:0000083c       __imp__LeaveCriticalSection@4 0043e83c     kernel32:KERNEL32.dll
+ 0004:00000840       __imp__EnterCriticalSection@4 0043e840     kernel32:KERNEL32.dll
+ 0004:00000844       __imp__GetLastError@0      0043e844     kernel32:KERNEL32.dll
+ 0004:00000848       \177KERNEL32_NULL_THUNK_DATA 0043e848     kernel32:KERNEL32.dll
+ 0004:0000088c       __imp_?AfxAssertFailedLine@@YGHPBDH@Z 0043e88c     mfc42d:MFC42D.DLL
+ 0004:00000890       __imp_??1CDialog@@UAE@XZ   0043e890     mfc42d:MFC42D.DLL
+ 0004:00000894       __imp_?AfxWinMain@@YGHPAUHINSTANCE__@@0PADH@Z 0043e894     mfc42d:MFC42D.DLL
+ 0004:00000898       __imp_?OnTimer@CWnd@@IAEXI@Z 0043e898     mfc42d:MFC42D.DLL
+ 0004:0000089c       __imp_?SetWindowTextA@CWnd@@QAEXPBD@Z 0043e89c     mfc42d:MFC42D.DLL
+ 0004:000008a0       __imp_?GetWindowTextA@CWnd@@QBEHPADH@Z 0043e8a0     mfc42d:MFC42D.DLL
+ 0004:000008a4       __imp_?MessageBoxA@CWnd@@QAEHPBD0I@Z 0043e8a4     mfc42d:MFC42D.DLL
+ 0004:000008a8       __imp_?IsIconic@CWnd@@QBEHXZ 0043e8a8     mfc42d:MFC42D.DLL
+ 0004:000008ac       __imp_??0CPaintDC@@QAE@PAVCWnd@@@Z 0043e8ac     mfc42d:MFC42D.DLL
+ 0004:000008b0       __imp_?GetSafeHdc@CDC@@QBEPAUHDC__@@XZ 0043e8b0     mfc42d:MFC42D.DLL
+ 0004:000008b4       __imp_?SendMessageA@CWnd@@QAEJIIJ@Z 0043e8b4     mfc42d:MFC42D.DLL
+ 0004:000008b8       __imp_??0CRect@@QAE@XZ     0043e8b8     mfc42d:MFC42D.DLL
+ 0004:000008bc       __imp_?GetClientRect@CWnd@@QBEXPAUtagRECT@@@Z 0043e8bc     mfc42d:MFC42D.DLL
+ 0004:000008c0       __imp_?Width@CRect@@QBEHXZ 0043e8c0     mfc42d:MFC42D.DLL
+ 0004:000008c4       __imp_?Height@CRect@@QBEHXZ 0043e8c4     mfc42d:MFC42D.DLL
+ 0004:000008c8       __imp_?DrawIcon@CDC@@QAEHHHPAUHICON__@@@Z 0043e8c8     mfc42d:MFC42D.DLL
+ 0004:000008cc       __imp_??1CPaintDC@@UAE@XZ  0043e8cc     mfc42d:MFC42D.DLL
+ 0004:000008d0       __imp_?OnPaint@CWnd@@IAEXXZ 0043e8d0     mfc42d:MFC42D.DLL
+ 0004:000008d4       __imp_?OnInitDialog@CDialog@@UAEHXZ 0043e8d4     mfc42d:MFC42D.DLL
+ 0004:000008d8       __imp_?SetIcon@CWnd@@QAEPAUHICON__@@PAU2@H@Z 0043e8d8     mfc42d:MFC42D.DLL
+ 0004:000008dc       __imp_??2@YAPAXIPBDH@Z     0043e8dc     mfc42d:MFC42D.DLL
+ 0004:000008e0       __imp_?SetDlgItemTextA@CWnd@@QAEXHPBD@Z 0043e8e0     mfc42d:MFC42D.DLL
+ 0004:000008e4       __imp_?SetDlgItemInt@CWnd@@QAEXHIH@Z 0043e8e4     mfc42d:MFC42D.DLL
+ 0004:000008e8       __imp_?SetTimer@CWnd@@QAEIIIP6GXPAUHWND__@@IIK@Z@Z 0043e8e8     mfc42d:MFC42D.DLL
+ 0004:000008ec       __imp_??3@YAXPAXPBDH@Z     0043e8ec     mfc42d:MFC42D.DLL
+ 0004:000008f0       __imp_?messageMap@CDialog@@1UAFX_MSGMAP@@B 0043e8f0     mfc42d:MFC42D.DLL
+ 0004:000008f4       __imp_?DoDataExchange@CWnd@@MAEXPAVCDataExchange@@@Z 0043e8f4     mfc42d:MFC42D.DLL
+ 0004:000008f8       __imp_?DDX_Control@@YGXPAVCDataExchange@@HAAVCWnd@@@Z 0043e8f8     mfc42d:MFC42D.DLL
+ 0004:000008fc       __imp_??0CDialog@@QAE@IPAVCWnd@@@Z 0043e8fc     mfc42d:MFC42D.DLL
+ 0004:00000900       __imp_??0CStatic@@QAE@XZ   0043e900     mfc42d:MFC42D.DLL
+ 0004:00000904       __imp_??0CEdit@@QAE@XZ     0043e904     mfc42d:MFC42D.DLL
+ 0004:00000908       __imp_?AfxGetApp@@YGPAVCWinApp@@XZ 0043e908     mfc42d:MFC42D.DLL
+ 0004:0000090c       __imp_?LoadIconA@CWinApp@@QBEPAUHICON__@@I@Z 0043e90c     mfc42d:MFC42D.DLL
+ 0004:00000910       __imp_?GetRuntimeClass@CDialog@@UBEPAUCRuntimeClass@@XZ 0043e910     mfc42d:MFC42D.DLL
+ 0004:00000914       __imp_?AssertValid@CDialog@@UBEXXZ 0043e914     mfc42d:MFC42D.DLL
+ 0004:00000918       __imp_?Dump@CDialog@@UBEXAAVCDumpContext@@@Z 0043e918     mfc42d:MFC42D.DLL
+ 0004:0000091c       __imp_?OnCmdMsg@CDialog@@UAEHIHPAXPAUAFX_CMDHANDLERINFO@@@Z 0043e91c     mfc42d:MFC42D.DLL
+ 0004:00000920       __imp_?OnFinalRelease@CWnd@@UAEXXZ 0043e920     mfc42d:MFC42D.DLL
+ 0004:00000924       __imp_?PreSubclassWindow@CWnd@@UAEXXZ 0043e924     mfc42d:MFC42D.DLL
+ 0004:00000928       __imp_?Create@CWnd@@UAEHPBD0KABUtagRECT@@PAV1@IPAUCCreateContext@@@Z 0043e928     mfc42d:MFC42D.DLL
+ 0004:0000092c       __imp_?DestroyWindow@CWnd@@UAEHXZ 0043e92c     mfc42d:MFC42D.DLL
+ 0004:00000930       __imp_?PreCreateWindow@CWnd@@UAEHAAUtagCREATESTRUCTA@@@Z 0043e930     mfc42d:MFC42D.DLL
+ 0004:00000934       __imp_?CalcWindowRect@CWnd@@UAEXPAUtagRECT@@I@Z 0043e934     mfc42d:MFC42D.DLL
+ 0004:00000938       __imp_?OnToolHitTest@CWnd@@UBEHVCPoint@@PAUtagTOOLINFOA@@@Z 0043e938     mfc42d:MFC42D.DLL
+ 0004:0000093c       __imp_?GetScrollBarCtrl@CWnd@@UBEPAVCScrollBar@@H@Z 0043e93c     mfc42d:MFC42D.DLL
+ 0004:00000940       __imp_?WinHelpA@CWnd@@UAEXKI@Z 0043e940     mfc42d:MFC42D.DLL
+ 0004:00000944       __imp_?ContinueModal@CWnd@@UAEHXZ 0043e944     mfc42d:MFC42D.DLL
+ 0004:00000948       __imp_?EndModalLoop@CWnd@@UAEXH@Z 0043e948     mfc42d:MFC42D.DLL
+ 0004:0000094c       __imp_?OnCommand@CWnd@@MAEHIJ@Z 0043e94c     mfc42d:MFC42D.DLL
+ 0004:00000950       __imp_?OnNotify@CWnd@@MAEHIJPAJ@Z 0043e950     mfc42d:MFC42D.DLL
+ 0004:00000954       __imp_?GetSuperWndProcAddr@CWnd@@MAEPAP6GJPAUHWND__@@IIJ@ZXZ 0043e954     mfc42d:MFC42D.DLL
+ 0004:00000958       __imp_?BeginModalState@CWnd@@UAEXXZ 0043e958     mfc42d:MFC42D.DLL
+ 0004:0000095c       __imp_?EndModalState@CWnd@@UAEXXZ 0043e95c     mfc42d:MFC42D.DLL
+ 0004:00000960       __imp_?PreTranslateMessage@CDialog@@UAEHPAUtagMSG@@@Z 0043e960     mfc42d:MFC42D.DLL
+ 0004:00000964       __imp_?OnAmbientProperty@CWnd@@UAEHPAVCOleControlSite@@JPAUtagVARIANT@@@Z 0043e964     mfc42d:MFC42D.DLL
+ 0004:00000968       __imp_?WindowProc@CWnd@@MAEJIIJ@Z 0043e968     mfc42d:MFC42D.DLL
+ 0004:0000096c       __imp_?OnWndMsg@CWnd@@MAEHIIJPAJ@Z 0043e96c     mfc42d:MFC42D.DLL
+ 0004:00000970       __imp_?DefWindowProcA@CWnd@@MAEJIIJ@Z 0043e970     mfc42d:MFC42D.DLL
+ 0004:00000974       __imp_?OnHelp@CWinApp@@IAEXXZ 0043e974     mfc42d:MFC42D.DLL
+ 0004:00000978       __imp_?messageMap@CWinApp@@1UAFX_MSGMAP@@B 0043e978     mfc42d:MFC42D.DLL
+ 0004:0000097c       __imp_?WinHelpA@CWinApp@@UAEXKI@Z 0043e97c     mfc42d:MFC42D.DLL
+ 0004:00000980       __imp_?OnDDECommand@CWinApp@@UAEHPAD@Z 0043e980     mfc42d:MFC42D.DLL
+ 0004:00000984       __imp_?DoWaitCursor@CWinApp@@UAEXH@Z 0043e984     mfc42d:MFC42D.DLL
+ 0004:00000988       __imp_?DoMessageBox@CWinApp@@UAEHPBDII@Z 0043e988     mfc42d:MFC42D.DLL
+ 0004:0000098c       __imp_?SaveAllModified@CWinApp@@UAEHXZ 0043e98c     mfc42d:MFC42D.DLL
+ 0004:00000990       __imp_?InitApplication@CWinApp@@UAEHXZ 0043e990     mfc42d:MFC42D.DLL
+ 0004:00000994       __imp_?AddToRecentFileList@CWinApp@@UAEXPBD@Z 0043e994     mfc42d:MFC42D.DLL
+ 0004:00000998       __imp_?OpenDocumentFile@CWinApp@@UAEPAVCDocument@@PBD@Z 0043e998     mfc42d:MFC42D.DLL
+ 0004:0000099c       __imp_?Delete@CWinThread@@UAEXXZ 0043e99c     mfc42d:MFC42D.DLL
+ 0004:000009a0       __imp_?GetMainWnd@CWinThread@@UAEPAVCWnd@@XZ 0043e9a0     mfc42d:MFC42D.DLL
+ 0004:000009a4       __imp_?ProcessMessageFilter@CWinThread@@UAEHHPAUtagMSG@@@Z 0043e9a4     mfc42d:MFC42D.DLL
+ 0004:000009a8       __imp_?ProcessWndProcException@CWinApp@@UAEJPAVCException@@PBUtagMSG@@@Z 0043e9a8     mfc42d:MFC42D.DLL
+ 0004:000009ac       __imp_?ExitInstance@CWinApp@@UAEHXZ 0043e9ac     mfc42d:MFC42D.DLL
+ 0004:000009b0       __imp_?IsIdleMessage@CWinThread@@UAEHPAUtagMSG@@@Z 0043e9b0     mfc42d:MFC42D.DLL
+ 0004:000009b4       __imp_?OnIdle@CWinApp@@UAEHJ@Z 0043e9b4     mfc42d:MFC42D.DLL
+ 0004:000009b8       __imp_?PumpMessage@CWinThread@@UAEHXZ 0043e9b8     mfc42d:MFC42D.DLL
+ 0004:000009bc       __imp_?PreTranslateMessage@CWinThread@@UAEHPAUtagMSG@@@Z 0043e9bc     mfc42d:MFC42D.DLL
+ 0004:000009c0       __imp_?Run@CWinApp@@UAEHXZ 0043e9c0     mfc42d:MFC42D.DLL
+ 0004:000009c4       __imp_?GetConnectionHook@CCmdTarget@@MAEPAUIConnectionPoint@@ABU_GUID@@@Z 0043e9c4     mfc42d:MFC42D.DLL
+ 0004:000009c8       __imp_?GetExtraConnectionPoints@CCmdTarget@@MAEHPAVCPtrArray@@@Z 0043e9c8     mfc42d:MFC42D.DLL
+ 0004:000009cc       __imp_?GetInterfaceHook@CCmdTarget@@UAEPAUIUnknown@@PBX@Z 0043e9cc     mfc42d:MFC42D.DLL
+ 0004:000009d0       __imp_?OnCreateAggregates@CCmdTarget@@UAEHXZ 0043e9d0     mfc42d:MFC42D.DLL
+ 0004:000009d4       __imp_?GetEventSinkMap@CCmdTarget@@MBEPBUAFX_EVENTSINKMAP@@XZ 0043e9d4     mfc42d:MFC42D.DLL
+ 0004:000009d8       __imp_?GetInterfaceMap@CCmdTarget@@MBEPBUAFX_INTERFACEMAP@@XZ 0043e9d8     mfc42d:MFC42D.DLL
+ 0004:000009dc       __imp_?GetConnectionMap@CCmdTarget@@MBEPBUAFX_CONNECTIONMAP@@XZ 0043e9dc     mfc42d:MFC42D.DLL
+ 0004:000009e0       __imp_?GetDispatchMap@CCmdTarget@@MBEPBUAFX_DISPMAP@@XZ 0043e9e0     mfc42d:MFC42D.DLL
+ 0004:000009e4       __imp_?GetCommandMap@CCmdTarget@@MBEPBUAFX_OLECMDMAP@@XZ 0043e9e4     mfc42d:MFC42D.DLL
+ 0004:000009e8       __imp_?GetTypeLib@CCmdTarget@@UAEJKPAPAUITypeLib@@@Z 0043e9e8     mfc42d:MFC42D.DLL
+ 0004:000009ec       __imp_?GetTypeLibCache@CCmdTarget@@UAEPAVCTypeLibCache@@XZ 0043e9ec     mfc42d:MFC42D.DLL
+ 0004:000009f0       __imp_?GetTypeInfoCount@CCmdTarget@@UAEIXZ 0043e9f0     mfc42d:MFC42D.DLL
+ 0004:000009f4       __imp_?GetDispatchIID@CCmdTarget@@UAEHPAU_GUID@@@Z 0043e9f4     mfc42d:MFC42D.DLL
+ 0004:000009f8       __imp_?IsInvokeAllowed@CCmdTarget@@UAEHJ@Z 0043e9f8     mfc42d:MFC42D.DLL
+ 0004:000009fc       __imp_?OnFinalRelease@CCmdTarget@@UAEXXZ 0043e9fc     mfc42d:MFC42D.DLL
+ 0004:00000a00       __imp_?OnCmdMsg@CCmdTarget@@UAEHIHPAXPAUAFX_CMDHANDLERINFO@@@Z 0043ea00     mfc42d:MFC42D.DLL
+ 0004:00000a04       __imp_?Dump@CWinApp@@UBEXAAVCDumpContext@@@Z 0043ea04     mfc42d:MFC42D.DLL
+ 0004:00000a08       __imp_?AssertValid@CWinApp@@UBEXXZ 0043ea08     mfc42d:MFC42D.DLL
+ 0004:00000a0c       __imp_?Serialize@CObject@@UAEXAAVCArchive@@@Z 0043ea0c     mfc42d:MFC42D.DLL
+ 0004:00000a10       __imp_?GetRuntimeClass@CWinApp@@UBEPAUCRuntimeClass@@XZ 0043ea10     mfc42d:MFC42D.DLL
+ 0004:00000a14       __imp_??0CWinApp@@QAE@PBD@Z 0043ea14     mfc42d:MFC42D.DLL
+ 0004:00000a18       __imp_??3CObject@@SGXPAX@Z 0043ea18     mfc42d:MFC42D.DLL
+ 0004:00000a1c       __imp_??1CWinApp@@UAE@XZ   0043ea1c     mfc42d:MFC42D.DLL
+ 0004:00000a20       __imp_?DoModal@CDialog@@UAEHXZ 0043ea20     mfc42d:MFC42D.DLL
+ 0004:00000a24       __imp_?Enable3dControls@CWinApp@@IAEHXZ 0043ea24     mfc42d:MFC42D.DLL
+ 0004:00000a28       __imp_?AfxGetModuleState@@YGPAVAFX_MODULE_STATE@@XZ 0043ea28     mfc42d:MFC42D.DLL
+ 0004:00000a2c       __imp_??1CStatic@@UAE@XZ   0043ea2c     mfc42d:MFC42D.DLL
+ 0004:00000a30       __imp_??1CEdit@@UAE@XZ     0043ea30     mfc42d:MFC42D.DLL
+ 0004:00000a34       __imp_?PreInitDialog@CDialog@@MAEXXZ 0043ea34     mfc42d:MFC42D.DLL
+ 0004:00000a38       __imp_?OnCancel@CDialog@@MAEXXZ 0043ea38     mfc42d:MFC42D.DLL
+ 0004:00000a3c       __imp_?OnOK@CDialog@@MAEXXZ 0043ea3c     mfc42d:MFC42D.DLL
+ 0004:00000a40       __imp_?OnSetFont@CDialog@@UAEXPAVCFont@@@Z 0043ea40     mfc42d:MFC42D.DLL
+ 0004:00000a44       __imp_?SetOccDialogInfo@CDialog@@MAEHPAU_AFX_OCC_DIALOG_INFO@@@Z 0043ea44     mfc42d:MFC42D.DLL
+ 0004:00000a48       __imp_?IsFrameWnd@CWnd@@UBEHXZ 0043ea48     mfc42d:MFC42D.DLL
+ 0004:00000a4c       __imp_?CheckAutoCenter@CDialog@@UAEHXZ 0043ea4c     mfc42d:MFC42D.DLL
+ 0004:00000a50       __imp_?OnChildNotify@CWnd@@MAEHIIJPAJ@Z 0043ea50     mfc42d:MFC42D.DLL
+ 0004:00000a54       __imp_?PostNcDestroy@CWnd@@MAEXXZ 0043ea54     mfc42d:MFC42D.DLL
+ 0004:00000a58       \177MFC42D_NULL_THUNK_DATA 0043ea58     mfc42d:MFC42D.DLL
+ 0004:00000ae0       __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@ABV01@@Z 0043eae0     msvcprtd:MSVCP60D.dll
+ 0004:00000ae4       __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV?$allocator@D@1@@Z 0043eae4     msvcprtd:MSVCP60D.dll
+ 0004:00000ae8       __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@PBD@Z 0043eae8     msvcprtd:MSVCP60D.dll
+ 0004:00000aec       __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z 0043eaec     msvcprtd:MSVCP60D.dll
+ 0004:00000af0       __imp_?size@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEIXZ 0043eaf0     msvcprtd:MSVCP60D.dll
+ 0004:00000af4       __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ 0043eaf4     msvcprtd:MSVCP60D.dll
+ 0004:00000af8       __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBDABV?$allocator@D@1@@Z 0043eaf8     msvcprtd:MSVCP60D.dll
+ 0004:00000afc       __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ 0043eafc     msvcprtd:MSVCP60D.dll
+ 0004:00000b00       \177MSVCP60D_NULL_THUNK_DATA 0043eb00     msvcprtd:MSVCP60D.dll
+ 0004:00000b30       __imp___controlfp          0043eb30     MSVCRTD:MSVCRTD.dll
+ 0004:00000b34       __imp____set_app_type      0043eb34     MSVCRTD:MSVCRTD.dll
+ 0004:00000b38       __imp____p__fmode          0043eb38     MSVCRTD:MSVCRTD.dll
+ 0004:00000b3c       __imp____p__commode        0043eb3c     MSVCRTD:MSVCRTD.dll
+ 0004:00000b40       __imp___adjust_fdiv        0043eb40     MSVCRTD:MSVCRTD.dll
+ 0004:00000b44       __imp____setusermatherr    0043eb44     MSVCRTD:MSVCRTD.dll
+ 0004:00000b48       __imp___initterm           0043eb48     MSVCRTD:MSVCRTD.dll
+ 0004:00000b4c       __imp____getmainargs       0043eb4c     MSVCRTD:MSVCRTD.dll
+ 0004:00000b50       __imp___acmdln             0043eb50     MSVCRTD:MSVCRTD.dll
+ 0004:00000b54       __imp__exit                0043eb54     MSVCRTD:MSVCRTD.dll
+ 0004:00000b58       __imp___XcptFilter         0043eb58     MSVCRTD:MSVCRTD.dll
+ 0004:00000b5c       __imp___exit               0043eb5c     MSVCRTD:MSVCRTD.dll
+ 0004:00000b60       __imp_?terminate@@YAXXZ    0043eb60     MSVCRTD:MSVCRTD.dll
+ 0004:00000b64       __imp___except_handler3    0043eb64     MSVCRTD:MSVCRTD.dll
+ 0004:00000b68       __imp___onexit             0043eb68     MSVCRTD:MSVCRTD.dll
+ 0004:00000b6c       __imp____dllonexit         0043eb6c     MSVCRTD:MSVCRTD.dll
+ 0004:00000b70       __imp__strstr              0043eb70     MSVCRTD:MSVCRTD.dll
+ 0004:00000b74       __imp___ftol               0043eb74     MSVCRTD:MSVCRTD.dll
+ 0004:00000b78       __imp__fabs                0043eb78     MSVCRTD:MSVCRTD.dll
+ 0004:00000b7c       __imp__floor               0043eb7c     MSVCRTD:MSVCRTD.dll
+ 0004:00000b80       __imp__bsearch             0043eb80     MSVCRTD:MSVCRTD.dll
+ 0004:00000b84       __imp__ftell               0043eb84     MSVCRTD:MSVCRTD.dll
+ 0004:00000b88       __imp__fseek               0043eb88     MSVCRTD:MSVCRTD.dll
+ 0004:00000b8c       __imp__qsort               0043eb8c     MSVCRTD:MSVCRTD.dll
+ 0004:00000b90       __imp__malloc              0043eb90     MSVCRTD:MSVCRTD.dll
+ 0004:00000b94       __imp__strncpy             0043eb94     MSVCRTD:MSVCRTD.dll
+ 0004:00000b98       __imp__free                0043eb98     MSVCRTD:MSVCRTD.dll
+ 0004:00000b9c       __imp__rand                0043eb9c     MSVCRTD:MSVCRTD.dll
+ 0004:00000ba0       __imp__srand               0043eba0     MSVCRTD:MSVCRTD.dll
+ 0004:00000ba4       __imp___strtime            0043eba4     MSVCRTD:MSVCRTD.dll
+ 0004:00000ba8       __imp__strcat              0043eba8     MSVCRTD:MSVCRTD.dll
+ 0004:00000bac       __imp__vsprintf            0043ebac     MSVCRTD:MSVCRTD.dll
+ 0004:00000bb0       __imp___purecall           0043ebb0     MSVCRTD:MSVCRTD.dll
+ 0004:00000bb4       __imp__fprintf             0043ebb4     MSVCRTD:MSVCRTD.dll
+ 0004:00000bb8       __imp__fflush              0043ebb8     MSVCRTD:MSVCRTD.dll
+ 0004:00000bbc       __imp__strcmp              0043ebbc     MSVCRTD:MSVCRTD.dll
+ 0004:00000bc0       __imp__fwrite              0043ebc0     MSVCRTD:MSVCRTD.dll
+ 0004:00000bc4       __imp__atoi                0043ebc4     MSVCRTD:MSVCRTD.dll
+ 0004:00000bc8       __imp__fread               0043ebc8     MSVCRTD:MSVCRTD.dll
+ 0004:00000bcc       __imp__printf              0043ebcc     MSVCRTD:MSVCRTD.dll
+ 0004:00000bd0       __imp__strncmp             0043ebd0     MSVCRTD:MSVCRTD.dll
+ 0004:00000bd4       __imp__wcstombs            0043ebd4     MSVCRTD:MSVCRTD.dll
+ 0004:00000bd8       __imp__strlen              0043ebd8     MSVCRTD:MSVCRTD.dll
+ 0004:00000bdc       __imp__wcslen              0043ebdc     MSVCRTD:MSVCRTD.dll
+ 0004:00000be0       __imp__mktime              0043ebe0     MSVCRTD:MSVCRTD.dll
+ 0004:00000be4       __imp__abs                 0043ebe4     MSVCRTD:MSVCRTD.dll
+ 0004:00000be8       __imp__sprintf             0043ebe8     MSVCRTD:MSVCRTD.dll
+ 0004:00000bec       __imp__time                0043ebec     MSVCRTD:MSVCRTD.dll
+ 0004:00000bf0       __imp__localtime           0043ebf0     MSVCRTD:MSVCRTD.dll
+ 0004:00000bf4       __imp__strcpy              0043ebf4     MSVCRTD:MSVCRTD.dll
+ 0004:00000bf8       __imp___beginthread        0043ebf8     MSVCRTD:MSVCRTD.dll
+ 0004:00000bfc       __imp____CxxFrameHandler   0043ebfc     MSVCRTD:MSVCRTD.dll
+ 0004:00000c00       __imp_??2@YAPAXI@Z         0043ec00     MSVCRTD:MSVCRTD.dll
+ 0004:00000c04       __imp__memcpy              0043ec04     MSVCRTD:MSVCRTD.dll
+ 0004:00000c08       __imp__fgetc               0043ec08     MSVCRTD:MSVCRTD.dll
+ 0004:00000c0c       __imp__memset              0043ec0c     MSVCRTD:MSVCRTD.dll
+ 0004:00000c10       __imp__fopen               0043ec10     MSVCRTD:MSVCRTD.dll
+ 0004:00000c14       __imp__fclose              0043ec14     MSVCRTD:MSVCRTD.dll
+ 0004:00000c18       __imp_??3@YAXPAX@Z         0043ec18     MSVCRTD:MSVCRTD.dll
+ 0004:00000c1c       __imp___chkesp             0043ec1c     MSVCRTD:MSVCRTD.dll
+ 0004:00000c20       __imp___setmbcp            0043ec20     MSVCRTD:MSVCRTD.dll
+ 0004:00000c24       __imp__fileno              0043ec24     MSVCRTD:MSVCRTD.dll
+ 0004:00000c24       __imp___fileno             0043ec24     MSVCRTD:MSVCRTD.dll
+ 0004:00000c28       __imp___filelength         0043ec28     MSVCRTD:MSVCRTD.dll
+ 0004:00000c28       __imp__filelength          0043ec28     MSVCRTD:MSVCRTD.dll
+ 0004:00000c2c       __imp___stricmp            0043ec2c     MSVCRTD:MSVCRTD.dll
+ 0004:00000c2c       __imp__stricmp             0043ec2c     MSVCRTD:MSVCRTD.dll
+ 0004:00000c30       \177MSVCRTD_NULL_THUNK_DATA 0043ec30     MSVCRTD:MSVCRTD.dll
+ 0004:00000c8c       __imp__SHGetPathFromIDListA@8 0043ec8c     shell32:SHELL32.dll
+ 0004:00000c90       __imp__SHBrowseForFolderA@4 0043ec90     shell32:SHELL32.dll
+ 0004:00000c94       \177SHELL32_NULL_THUNK_DATA 0043ec94     shell32:SHELL32.dll
+ 0004:00000cc0       __imp__OpenClipboard@4     0043ecc0     user32:USER32.dll
+ 0004:00000cc4       __imp__EmptyClipboard@0    0043ecc4     user32:USER32.dll
+ 0004:00000cc8       __imp__SetClipboardData@8  0043ecc8     user32:USER32.dll
+ 0004:00000ccc       __imp__CloseClipboard@0    0043eccc     user32:USER32.dll
+ 0004:00000cd0       __imp__FindWindowA@8       0043ecd0     user32:USER32.dll
+ 0004:00000cd4       __imp__SendMessageA@16     0043ecd4     user32:USER32.dll
+ 0004:00000cd8       __imp__GetDlgItem@8        0043ecd8     user32:USER32.dll
+ 0004:00000cdc       __imp__SetWindowTextA@8    0043ecdc     user32:USER32.dll
+ 0004:00000ce0       __imp__GetActiveWindow@0   0043ece0     user32:USER32.dll
+ 0004:00000ce4       __imp__GetWindowRect@8     0043ece4     user32:USER32.dll
+ 0004:00000ce8       __imp__GetClientRect@8     0043ece8     user32:USER32.dll
+ 0004:00000cec       __imp__ClientToScreen@8    0043ecec     user32:USER32.dll
+ 0004:00000cf0       __imp__GetCursorPos@4      0043ecf0     user32:USER32.dll
+ 0004:00000cf4       __imp__MessageBoxA@16      0043ecf4     user32:USER32.dll
+ 0004:00000cf8       __imp__GetSystemMetrics@4  0043ecf8     user32:USER32.dll
+ 0004:00000cfc       __imp__PostQuitMessage@4   0043ecfc     user32:USER32.dll
+ 0004:00000d00       __imp__ScreenToClient@8    0043ed00     user32:USER32.dll
+ 0004:00000d04       __imp__MoveWindow@24       0043ed04     user32:USER32.dll
+ 0004:00000d08       \177USER32_NULL_THUNK_DATA 0043ed08     user32:USER32.dll
+ 0004:00000d40       __imp__timeGetTime@0       0043ed40     winmm:WINMM.dll
+ 0004:00000d44       \177WINMM_NULL_THUNK_DATA  0043ed44     winmm:WINMM.dll
+ 0004:00000d70       __imp__inet_addr@4         0043ed70     ws2_32:WS2_32.dll
+ 0004:00000d74       __imp__setsockopt@20       0043ed74     ws2_32:WS2_32.dll
+ 0004:00000d78       __imp__send@16             0043ed78     ws2_32:WS2_32.dll
+ 0004:00000d7c       __imp__WSASocketA@24       0043ed7c     ws2_32:WS2_32.dll
+ 0004:00000d80       __imp__WSAStartup@8        0043ed80     ws2_32:WS2_32.dll
+ 0004:00000d84       __imp__WSAGetLastError@0   0043ed84     ws2_32:WS2_32.dll
+ 0004:00000d88       __imp__htons@4             0043ed88     ws2_32:WS2_32.dll
+ 0004:00000d8c       __imp__inet_ntoa@4         0043ed8c     ws2_32:WS2_32.dll
+ 0004:00000d90       __imp__gethostbyname@4     0043ed90     ws2_32:WS2_32.dll
+ 0004:00000d94       __imp__gethostname@8       0043ed94     ws2_32:WS2_32.dll
+ 0004:00000d98       __imp__WSACleanup@0        0043ed98     ws2_32:WS2_32.dll
+ 0004:00000d9c       __imp__closesocket@4       0043ed9c     ws2_32:WS2_32.dll
+ 0004:00000da0       __imp__shutdown@8          0043eda0     ws2_32:WS2_32.dll
+ 0004:00000da4       __imp__connect@12          0043eda4     ws2_32:WS2_32.dll
+ 0004:00000da8       __imp__ioctlsocket@12      0043eda8     ws2_32:WS2_32.dll
+ 0004:00000dac       __imp__recv@16             0043edac     ws2_32:WS2_32.dll
+ 0004:00000db0       \177WS2_32_NULL_THUNK_DATA 0043edb0     ws2_32:WS2_32.dll
+ 0004:00000de8       __imp__GetOpenFileNameA@4  0043ede8     comdlg32:comdlg32.dll
+ 0004:00000dec       __imp__GetSaveFileNameA@4  0043edec     comdlg32:comdlg32.dll
+ 0004:00000df0       \177comdlg32_NULL_THUNK_DATA 0043edf0     comdlg32:comdlg32.dll
+ 0004:00000e1c       __imp__CoCreateInstance@20 0043ee1c     ole32:ole32.dll
+ 0004:00000e20       __imp__CoUninitialize@0    0043ee20     ole32:ole32.dll
+ 0004:00000e24       __imp__CoInitialize@4      0043ee24     ole32:ole32.dll
+ 0004:00000e28       \177ole32_NULL_THUNK_DATA  0043ee28     ole32:ole32.dll
+ 0004:00000e54       __imp__decrypt_msg         0043ee54     ssl:ssl.dll
+ 0004:00000e58       __imp__gen_handshake       0043ee58     ssl:ssl.dll
+ 0004:00000e5c       __imp__encrypt_msg         0043ee5c     ssl:ssl.dll
+ 0004:00000e60       __imp__process_handshake   0043ee60     ssl:ssl.dll
+ 0004:00000e64       \177ssl_NULL_THUNK_DATA    0043ee64     ssl:ssl.dll
+
+ entry point at        0001:0001a7c0
+

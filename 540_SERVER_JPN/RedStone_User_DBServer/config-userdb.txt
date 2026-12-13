@@ -1,0 +1,7 @@
+IP = 127.0.0.1;
+ID = RedMaster;
+SOURCE = REDSTONE_ID_SOURCE;
+UPDATE_WEEKLY_RANKIG_WEEK_DAY = 1; //  주간 랭킹 퍊E� 요일. 일요일=0,월요일=1,화요일=2,수요일=3,목요일=4,금요일=5,토요일=6
+
+END;
+

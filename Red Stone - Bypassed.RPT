@@ -1,0 +1,258 @@
+//========================================================================================================
+Application Begin Time          2026/12/ 6 11:22:20
+Exception Handler Activate Time 2026/12/ 6 11:22:22
+
+[version 0.0524] [date:Mon Nov  1 15:06:22 2010] [rev:863]
+===== normal log
+
+************* Application Started at [11:22:20] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  0056DF73 01:0016CF73 C:\RED STONE\Red Stone - Bypassed.exe
+
+Registers:
+EAX:055BCA40
+EBX:00000000
+ECX:000003FE
+EDX:00000000
+ESI:055BBA48
+EDI:00000000
+CS:EIP:0023:0056DF73
+SS:ESP:002B:22FCC9A4  EBP:22FCC9AC
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010206
+
+Call stack:
+Address   Frame
+0056DF73  22FCC9AC  memcpy+33
+00568CA5  22FCC9D0  _fread_lk+63
+00568C30  22FCC9F0  fread+1D
+
+//========================================================================================================
+Application Begin Time          2026/12/ 6 11:24:59
+Exception Handler Activate Time 2026/12/ 6 11:25: 0
+
+[version 0.0524] [date:Mon Nov  1 15:06:22 2010] [rev:863]
+===== normal log
+
+************* Application Started at [11:24:59] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  0056DF73 01:0016CF73 C:\RED STONE\Red Stone - Bypassed.exe
+
+Registers:
+EAX:05DCC640
+EBX:00000000
+ECX:000003FE
+EDX:00000000
+ESI:05DCB648
+EDI:00000000
+CS:EIP:0023:0056DF73
+SS:ESP:002B:22FCC9A4  EBP:22FCC9AC
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010206
+
+Call stack:
+Address   Frame
+0056DF73  22FCC9AC  memcpy+33
+00568CA5  22FCC9D0  _fread_lk+63
+00568C30  22FCC9F0  fread+1D
+
+//========================================================================================================
+Application Begin Time          2026/12/ 6 11:30:27
+Exception Handler Activate Time 2026/12/ 6 11:30:28
+
+[version 0.0524] [date:Mon Nov  1 15:06:22 2010] [rev:863]
+===== normal log
+
+************* Application Started at [11:30:27] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  0056DF73 01:0016CF73 C:\RED STONE\Red Stone - Bypassed.exe
+
+Registers:
+EAX:05DBC640
+EBX:00000000
+ECX:000003FE
+EDX:00000000
+ESI:05DBB648
+EDI:00000000
+CS:EIP:0023:0056DF73
+SS:ESP:002B:22FBC9A4  EBP:22FBC9AC
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010206
+
+Call stack:
+Address   Frame
+0056DF73  22FBC9AC  memcpy+33
+00568CA5  22FBC9D0  _fread_lk+63
+00568C30  22FBC9F0  fread+1D
+
+//========================================================================================================
+Application Begin Time          2026/12/ 6 11:50:25
+Exception Handler Activate Time 2026/12/ 6 11:50:27
+
+[version 0.0524] [date:Mon Nov  1 15:06:22 2010] [rev:863]
+===== normal log
+
+************* Application Started at [11:50:25] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  0056DF73 01:0016CF73 C:\RED STONE\Red Stone - Bypassed.exe
+
+Registers:
+EAX:05DAC640
+EBX:00000000
+ECX:000003FE
+EDX:00000000
+ESI:05DAB648
+EDI:00000000
+CS:EIP:0023:0056DF73
+SS:ESP:002B:22FCC9A4  EBP:22FCC9AC
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010206
+
+Call stack:
+Address   Frame
+0056DF73  22FCC9AC  memcpy+33
+00568CA5  22FCC9D0  _fread_lk+63
+00568C30  22FCC9F0  fread+1D
+
+//========================================================================================================
+Application Begin Time          2026/12/ 6 12: 8:47
+Exception Handler Activate Time 2026/12/ 6 12: 8:48
+
+[version 0.0524] [date:Mon Nov  1 15:06:22 2010] [rev:863]
+===== normal log
+
+************* Application Started at [12:08:47] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  0056DF73 01:0016CF73 C:\RED STONE\Red Stone - Bypassed.exe
+
+Registers:
+EAX:05E7C640
+EBX:00000000
+ECX:000003FE
+EDX:00000000
+ESI:05E7B648
+EDI:00000000
+CS:EIP:0023:0056DF73
+SS:ESP:002B:22FBC9A4  EBP:22FBC9AC
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010206
+
+Call stack:
+Address   Frame
+0056DF73  22FBC9AC  memcpy+33
+00568CA5  22FBC9D0  _fread_lk+63
+00568C30  22FBC9F0  fread+1D
+
+//========================================================================================================
+Application Begin Time          2026/12/13 15:39:33
+Exception Handler Activate Time 2026/12/13 15:39:34
+
+[version 0.0524] [date:Mon Nov  1 15:06:22 2010] [rev:863]
+===== normal log
+
+************* Application Started at [15:39:33] ************* 
+
+Total Memory : 2048.000000MB
+Avail Memory : 2048.000000MB
+winsock initialized
+dUSE_MCU
+s_sprLoadImage.Load
+g_sprLoading.Load
+BSC
+s_thLoading.Create
+LoadData - begin
+LoadData - LoadCheckObjectInfo
+LoadData - g_sprInterface.Load
+LoadData - g_project.load
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  0056DF73 01:0016CF73 C:\RED STONE\Red Stone - Bypassed.exe
+
+Registers:
+EAX:05DBB6B0
+EBX:00000000
+ECX:000003FE
+EDX:00000000
+ESI:05DBA6B8
+EDI:00000000
+CS:EIP:0023:0056DF73
+SS:ESP:002B:2306C9A4  EBP:2306C9AC
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010206
+
+Call stack:
+Address   Frame
+0056DF73  2306C9AC  memcpy+33
+00568CA5  2306C9D0  _fread_lk+63
+00568C30  2306C9F0  fread+1D
+
